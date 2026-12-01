@@ -50,10 +50,27 @@ for (const f of polices) {
 const familles = new Set(polices.map((f) => f.family)).size;
 const glyphes = polices.reduce((s, f) => s + f.glyphs, 0);
 await writeFile(join(racine, 'index.json'), JSON.stringify({ updated: new Date().toISOString().slice(0, 10), count: polices.length, families: familles, glyphs: glyphes, fonts: polices }, null, 1));
-const lignes = polices.map((f) => `| [${f.name}](fonts/${f.slug}/) | ${f.author} | ${f.height} px | ${f.glyphs} | ${f.license} | ${f.commercial ? 'yes' : 'no'} |`).join('\n');
+// README: the numbers, then one row per family with its specimen (tools/specimens.mjs)
+const parFam = new Map();
+for (const f of polices) { if (!parFam.has(f.family)) parFam.set(f.family, []); parFam.get(f.family).push(f); }
+const nb = (n) => n.toLocaleString('en-US');
+const slugFam = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const licences = {}; for (const f of polices) licences[f.license] = (licences[f.license] || 0) + 1;
+const ecritures = {}; for (const [, vs] of parFam) for (const sc of new Set(vs.flatMap((f) => f.scripts))) ecritures[sc] = (ecritures[sc] || 0) + 1;
+const stats = `**${polices.length} fonts in ${parFam.size} families, ${nb(glyphes)} glyphs**, from ${Math.min(...polices.map((f) => f.height))} to ${Math.max(...polices.map((f) => f.height))} pixels tall.\n\n` +
+  `| License | Fonts |\n|---|---|\n${Object.entries(licences).sort((a, b) => b[1] - a[1]).map(([l, n]) => `| ${l} | ${n} |`).join('\n')}\n\n` +
+  `Writing systems (families): ${Object.entries(ecritures).sort((a, b) => b[1] - a[1]).map(([e, n]) => `${e} ${n}`).join(', ')}.`;
+const catalogue = [...parFam].sort((a, b) => a[0].localeCompare(b[0])).map(([nom, vs]) => {
+  vs.sort((a, b) => a.height - b.height || /Bold/.test(a.variant) - /Bold/.test(b.variant));
+  const h = vs[0].height === vs[vs.length - 1].height ? `${vs[0].height} px` : `${vs[0].height} to ${vs[vs.length - 1].height} px`;
+  const sc = [...new Set(vs.flatMap((f) => f.scripts))].filter((x) => x !== 'Latin');
+  const styles = vs.length > 1 ? vs.map((f) => `[${f.variant}](fonts/${f.slug}/)`).join(' · ') : `[folder](fonts/${vs[0].slug}/)`;
+  return `| <img src="specimens/${slugFam(nom)}.png" alt="${nom}" width="420"> | **${nom}**<br>${vs[0].author}<br>${vs[0].license}, ${vs.length > 1 ? vs.length + ' styles, ' : ''}${h}, ${nb(Math.max(...vs.map((f) => f.glyphs)))} glyphs${sc.length ? '<br>' + sc.join(', ') : ''}<br>${styles} |`;
+}).join('\n');
 const readme = await readFile(join(racine, 'README.md'), 'utf8').catch(() => '');
-const debut = '<!-- catalogue -->', fin = '<!-- /catalogue -->';
-const tableau = `${debut}\n| Font | Author | Height | Glyphs | License | Commercial use |\n|---|---|---|---|---|---|\n${lignes}\n${fin}`;
-if (readme.includes(debut)) await writeFile(join(racine, 'README.md'), readme.replace(new RegExp(`${debut}[\\s\\S]*${fin}`), tableau));
+const remplacer = (t, cle, contenu) => t.replace(new RegExp(`<!-- ${cle} -->[\\s\\S]*<!-- /${cle} -->`), `<!-- ${cle} -->\n${contenu}\n<!-- /${cle} -->`);
+let r2 = remplacer(readme, 'stats', stats);
+r2 = remplacer(r2, 'catalogue', `| Specimen | Family |\n|---|---|\n${catalogue}`);
+if (r2 !== readme) await writeFile(join(racine, 'README.md'), r2);
 console.log(`${polices.length} fonts in ${familles} families, ${glyphes} glyphs, ${erreurs} errors`);
 process.exit(erreurs ? 1 : 0);
