@@ -1,0 +1,20 @@
+{
+  "name": "Ark Pixel 12",
+  "author": "TakWolf",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Ark Pixel 12 by TakWolf, SIL Open Font License 1.1",
+  "source": "https://github.com/TakWolf/ark-pixel-font",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "ui",
+    "cjk",
+    "monospace",
+    "multiscript"
+  ],
+  "added": "2026-12-01",
+  "family": "Ark Pixel",
+  "variant": "12 px"
+}

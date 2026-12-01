@@ -1,0 +1,17 @@
+{
+  "name": "Eldur",
+  "author": "Benjamin Pang",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Eldur by Benjamin Pang, SIL Open Font License 1.1",
+  "source": "https://github.com/molarmanful/eldur",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "terminal",
+    "monospace",
+    "small"
+  ],
+  "added": "2026-12-01"
+}

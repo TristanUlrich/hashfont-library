@@ -1,0 +1,18 @@
+{
+  "name": "Leggie 12",
+  "author": "Wiktor Kerr",
+  "license": "CC-BY-4.0",
+  "commercial": true,
+  "attribution": "Leggie 12 by Wiktor Kerr, Creative Commons Attribution 4.0, converted to the hashfont format",
+  "source": "https://github.com/wikkyk/leggie",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "terminal",
+    "monospace"
+  ],
+  "added": "2026-12-01",
+  "family": "Leggie",
+  "variant": "12"
+}
