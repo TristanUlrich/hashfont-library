@@ -1,0 +1,11 @@
+{
+  "name": "Carreau",
+  "author": "Tristan Ulrich",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Carreau by Tristan Ulrich, SIL Open Font License 1.1",
+  "source": "https://github.com/TristanUlrich/hashfont",
+  "original_format": "hashfont",
+  "tags": ["bold", "sans", "display"],
+  "added": "2026-12-02"
+}
