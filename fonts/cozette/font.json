@@ -1,0 +1,17 @@
+{
+  "name": "Cozette",
+  "author": "the-moonwitch",
+  "license": "MIT",
+  "commercial": true,
+  "attribution": "Cozette by the-moonwitch, MIT License",
+  "source": "https://github.com/slavfox/Cozette",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "terminal",
+    "monospace",
+    "icons"
+  ],
+  "added": "2026-12-01"
+}

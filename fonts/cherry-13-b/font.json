@@ -1,0 +1,17 @@
+{
+  "name": "Cherry 13 Bold",
+  "author": "turquoise-hexagon",
+  "license": "0BSD",
+  "commercial": true,
+  "attribution": "Cherry 13 Bold by turquoise-hexagon, Zero-Clause BSD License",
+  "source": "https://github.com/turquoise-hexagon/cherry",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "terminal",
+    "monospace",
+    "bold"
+  ],
+  "added": "2026-12-01"
+}

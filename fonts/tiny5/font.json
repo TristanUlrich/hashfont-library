@@ -1,0 +1,16 @@
+{
+  "name": "Tiny5",
+  "author": "Stefan Schmidt",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Tiny5 by Stefan Schmidt, SIL Open Font License 1.1",
+  "source": "https://github.com/Gissio/font_tiny5",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "small",
+    "multiscript"
+  ],
+  "added": "2026-12-01"
+}
