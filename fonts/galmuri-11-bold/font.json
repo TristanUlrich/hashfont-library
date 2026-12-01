@@ -1,0 +1,20 @@
+{
+  "name": "Galmuri 11 Bold",
+  "author": "Lee Minseo",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Galmuri 11 Bold by Lee Minseo, SIL Open Font License 1.1",
+  "source": "https://github.com/quiple/galmuri",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "ui",
+    "cjk",
+    "multiscript",
+    "bold"
+  ],
+  "added": "2026-12-01",
+  "family": "Galmuri",
+  "variant": "11 Bold"
+}

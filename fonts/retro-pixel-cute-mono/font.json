@@ -1,0 +1,19 @@
+{
+  "name": "Retro Pixel Cute Mono",
+  "author": "TakWolf",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Retro Pixel Cute Mono by TakWolf, SIL Open Font License 1.1",
+  "source": "https://github.com/TakWolf/retro-pixel-font",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "retro",
+    "ui",
+    "monospace"
+  ],
+  "added": "2026-12-01",
+  "family": "Retro Pixel",
+  "variant": "Cute Mono"
+}

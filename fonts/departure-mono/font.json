@@ -1,0 +1,17 @@
+{
+  "name": "Departure Mono",
+  "author": "Helena Zhang",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Departure Mono by Helena Zhang, SIL Open Font License 1.1",
+  "source": "https://github.com/rektdeckard/departure-mono",
+  "original_format": "OTF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "terminal",
+    "monospace",
+    "ui"
+  ],
+  "added": "2026-12-01"
+}

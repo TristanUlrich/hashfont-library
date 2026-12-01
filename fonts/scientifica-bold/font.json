@@ -1,0 +1,19 @@
+{
+  "name": "Scientifica Bold",
+  "author": "Akshay Oppiliappan",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Scientifica Bold by Akshay Oppiliappan, SIL Open Font License 1.1",
+  "source": "https://github.com/oppiliappan/scientifica",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "terminal",
+    "ui",
+    "bold"
+  ],
+  "added": "2026-12-01",
+  "family": "Scientifica",
+  "variant": "Bold"
+}

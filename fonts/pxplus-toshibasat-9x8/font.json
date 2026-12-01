@@ -1,0 +1,19 @@
+{
+  "name": "PxPlus ToshibaSat 9x8",
+  "author": "VileR (int10h.org)",
+  "license": "CC-BY-SA-4.0",
+  "commercial": true,
+  "attribution": "PxPlus ToshibaSat 9x8 by VileR (int10h.org), Creative Commons Attribution-ShareAlike 4.0, converted to the hashfont format",
+  "source": "https://int10h.org/oldschool-pc-fonts/",
+  "original_format": "TTF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "retro",
+    "terminal",
+    "monospace"
+  ],
+  "added": "2026-12-01",
+  "family": "PxPlus ToshibaSat",
+  "variant": "9x8"
+}

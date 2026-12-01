@@ -1,0 +1,17 @@
+{
+  "name": "Kirsch",
+  "author": "molarmanful",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Kirsch by molarmanful, SIL Open Font License 1.1",
+  "source": "https://github.com/molarmanful/kirsch",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "terminal",
+    "monospace",
+    "icons"
+  ],
+  "added": "2026-12-01"
+}
