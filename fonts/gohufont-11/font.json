@@ -1,0 +1,16 @@
+{
+  "name": "Gohufont 11",
+  "author": "Hugo Chargois",
+  "license": "WTFPL",
+  "commercial": true,
+  "attribution": "Gohufont 11 by Hugo Chargois, WTFPL",
+  "source": "https://github.com/hchargois/gohufont",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "terminal",
+    "monospace"
+  ],
+  "added": "2026-12-01"
+}

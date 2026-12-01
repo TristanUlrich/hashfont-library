@@ -6,7 +6,9 @@ glyph's advance to know whether the pixel is filled.
 
     python3 tools/ttf2hashfont.py font.ttf out.txt --license OFL-1.1 [--author NAME]
 """
-import sys, math, argparse
+import sys, math, argparse, site
+# lancé avec python3 -I (fichiers téléchargés) : on ajoute seulement le dossier des modules de l'utilisateur
+if site.getusersitepackages() not in sys.path: sys.path.append(site.getusersitepackages())
 from functools import reduce
 from fontTools.ttLib import TTFont
 from fontTools.pens.recordingPen import DecomposingRecordingPen
@@ -31,17 +33,30 @@ def points(name):
         pts.extend(args)
     return pts
 
-# the grid unit: greatest common divisor of every coordinate used by the outlines
-vals = set()
-for cp, name in list(cmap.items())[:400]:
+# the grid unit: the largest step that explains almost every outline coordinate.
+# A few stray points (an overlap, a rounded corner) must not hide the grid, and some
+# grids are fractional (1000 units per em on 16 pixels is 62.5).
+vals = []
+for cp, name in list(cmap.items())[:500]:
     for x, y in points(name):
-        if abs(x - round(x)) < 1e-6 and abs(y - round(y)) < 1e-6:
-            vals.add(abs(int(round(x)))); vals.add(abs(int(round(y))))
-vals.discard(0)
-unit = a.unit or (reduce(math.gcd, vals) if vals else 0)
-if unit < upm / 64:
-    sys.exit(f'{a.src}: not a pixel grid (unit {unit} for {upm} units per em); pass --unit if you know it')
-
+        vals.append(abs(x)); vals.append(abs(y))
+vals = [v for v in vals if v > 0]
+def score(u):
+    if not vals: return 0
+    ok = sum(1 for v in vals if abs(v / u - round(v / u)) < 0.02)
+    return ok / len(vals)
+candidats = set()
+for n in range(4, 129):
+    candidats.add(upm / n)
+for v in set(round(v) for v in vals):
+    if upm / 128 <= v <= upm / 4: candidats.add(v)
+unit = a.unit or 0
+if not unit:
+    for u in sorted(candidats, reverse=True):
+        if score(u) >= 0.95:
+            unit = u; break
+if not unit or unit < upm / 128:
+    sys.exit(f'{a.src}: not a pixel grid; pass --unit if you know it')
 hhea = f['hhea']
 ys = [y for cp, n in cmap.items() for _, y in points(n)] or [0]
 asc = max(round(hhea.ascent / unit), math.ceil(max(ys) / unit))
@@ -54,11 +69,13 @@ def nom(cp):
 lignes = []
 glyphes = []
 for cp in sorted(cmap):
-    if cp < 32 or cp == 127 or 0x80 <= cp < 0xa0 or cp > 0xffff or 0xd800 <= cp < 0xe000:
+    import unicodedata
+    if cp > 0xffff or 0xd800 <= cp < 0xe000 or (cp != 32 and unicodedata.category(chr(cp))[0] in 'CZ'):
         continue
     name = cmap[cp]
     adv = f['hmtx'][name][0]
     W = max(1, round(adv / unit))
+    if W > 64: continue  # pas un caractère de police pixel
     rangs = []
     for r in range(H):
         y = (asc - r - 0.5) * unit
@@ -91,4 +108,4 @@ t += 'spacing     0\n\n'
 for n, r in glyphes:
     t += f'{n}:\n' + '\n'.join(r) + '\n\n'
 open(a.out, 'w').write(t)
-print(f'{a.out}: {len(glyphes)} glyphs, {H} px tall (unit {unit})')
+print(f'{a.out}: {len(glyphes)} glyphs, {H} px tall (unit {unit:g})')

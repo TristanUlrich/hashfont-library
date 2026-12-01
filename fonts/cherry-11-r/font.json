@@ -1,0 +1,16 @@
+{
+  "name": "Cherry 11",
+  "author": "turquoise-hexagon",
+  "license": "0BSD",
+  "commercial": true,
+  "attribution": "Cherry 11 by turquoise-hexagon, Zero-Clause BSD License",
+  "source": "https://github.com/turquoise-hexagon/cherry",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "terminal",
+    "monospace"
+  ],
+  "added": "2026-12-01"
+}

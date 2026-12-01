@@ -1,0 +1,16 @@
+{
+  "name": "Spleen 12x24",
+  "author": "Frederic Cambus",
+  "license": "BSD-2-Clause",
+  "commercial": true,
+  "attribution": "Spleen 12x24 by Frederic Cambus, BSD 2-Clause License",
+  "source": "https://github.com/fcambus/spleen",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "terminal",
+    "monospace"
+  ],
+  "added": "2026-12-01"
+}
