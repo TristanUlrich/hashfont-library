@@ -1,0 +1,33 @@
+{
+ "updated": "2026-12-01",
+ "count": 1,
+ "fonts": [
+  {
+   "slug": "carreau",
+   "name": "Carreau",
+   "author": "Tristan Ulrich",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Carreau by Tristan Ulrich, SIL Open Font License 1.1",
+   "source": "https://github.com/TristanUlrich/hashfont",
+   "original_format": "hashfont",
+   "tags": [
+    "bold",
+    "sans",
+    "display"
+   ],
+   "added": "2026-12-02",
+   "height": 13,
+   "glyphs": 155,
+   "coverage": {
+    "Basic Latin": 95,
+    "French": 98,
+    "German": 97,
+    "Spanish": 97,
+    "Portuguese": 97
+   },
+   "file": "fonts/carreau/carreau.txt",
+   "bytes": 11238
+  }
+ ]
+}
