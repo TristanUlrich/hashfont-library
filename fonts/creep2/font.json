@@ -1,0 +1,17 @@
+{
+  "name": "creep2",
+  "author": "Romeo Van Snick and Raymond W. Ko",
+  "license": "MIT",
+  "commercial": true,
+  "attribution": "creep2 by Romeo Van Snick and Raymond W. Ko, MIT License",
+  "source": "https://github.com/raymond-w-ko/creep2",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "terminal",
+    "monospace",
+    "small"
+  ],
+  "added": "2026-12-02"
+}

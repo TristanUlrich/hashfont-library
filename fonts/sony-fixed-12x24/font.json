@@ -1,0 +1,19 @@
+{
+  "name": "Sony Fixed 12x24",
+  "author": "Sony Corporation",
+  "license": "HPND",
+  "commercial": true,
+  "attribution": "Sony Fixed 12x24 by Sony Corporation, HPND",
+  "source": "https://gitlab.freedesktop.org/xorg/font/sony-misc",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "terminal",
+    "monospace",
+    "retro"
+  ],
+  "added": "2026-12-02",
+  "family": "Sony Fixed",
+  "variant": "12x24"
+}

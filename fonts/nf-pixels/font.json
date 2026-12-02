@@ -1,0 +1,16 @@
+{
+  "name": "NF Pixels",
+  "author": "Steve Gigou",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "NF Pixels by Steve Gigou, SIL Open Font License 1.1",
+  "source": "https://github.com/sgigou/NF-Pixels",
+  "original_format": "TTF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "ui",
+    "icons"
+  ],
+  "added": "2026-12-02"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Limes 20",
+  "author": "Dimitar Zhekov",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Limes 20 by Dimitar Zhekov, based on Terminus Font, SIL Open Font License 1.1",
+  "source": "https://terminus-font.sourceforge.net/",
+  "original_format": "BDF",
+  "reserved_font_name": true,
+  "converted": "2026-12-01",
+  "tags": [
+    "terminal",
+    "monospace",
+    "multiscript"
+  ],
+  "added": "2026-12-01",
+  "based_on": {
+    "name": "Terminus Font",
+    "author": "Dimitar Zhekov",
+    "source": "https://terminus-font.sourceforge.net/"
+  },
+  "family": "Limes",
+  "variant": "20"
+}

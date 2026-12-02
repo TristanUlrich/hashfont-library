@@ -1,0 +1,19 @@
+{
+  "name": "Clean 5x6",
+  "author": "Dale Schumacher",
+  "license": "HPND",
+  "commercial": true,
+  "attribution": "Clean 5x6 by Dale Schumacher, HPND",
+  "source": "https://gitlab.freedesktop.org/xorg/font/schumacher-misc",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "terminal",
+    "monospace",
+    "retro"
+  ],
+  "added": "2026-12-02",
+  "family": "Clean",
+  "variant": "5x6"
+}

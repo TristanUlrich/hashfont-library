@@ -1,0 +1,24 @@
+{
+  "name": "Moja",
+  "author": "Eunbin Jeong",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Moja by Eunbin Jeong, based on NeoDunggeunmo, SIL Open Font License 1.1",
+  "source": "https://github.com/neodgm/neodgm",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-01",
+  "tags": [
+    "ui",
+    "cjk",
+    "multiscript"
+  ],
+  "added": "2026-12-01",
+  "based_on": {
+    "name": "NeoDunggeunmo",
+    "author": "Eunbin Jeong",
+    "source": "https://github.com/neodgm/neodgm"
+  },
+  "family": "Moja",
+  "variant": "Regular"
+}

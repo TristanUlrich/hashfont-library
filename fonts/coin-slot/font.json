@@ -1,0 +1,24 @@
+{
+  "name": "Coin Slot",
+  "author": "Cody \"CodeMan38\" Boisclair",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Coin Slot by Cody \"CodeMan38\" Boisclair, based on Press Start 2P, SIL Open Font License 1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/pressstart2p",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-01",
+  "tags": [
+    "display",
+    "game",
+    "retro",
+    "caps",
+    "monospace"
+  ],
+  "added": "2026-12-01",
+  "based_on": {
+    "name": "Press Start 2P",
+    "author": "Cody \"CodeMan38\" Boisclair",
+    "source": "https://fonts.google.com/specimen/Press+Start+2P"
+  }
+}

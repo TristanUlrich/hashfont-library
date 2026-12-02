@@ -1,0 +1,20 @@
+{
+  "name": "Clean 8x10 Bold",
+  "author": "Dale Schumacher",
+  "license": "HPND",
+  "commercial": true,
+  "attribution": "Clean 8x10 Bold by Dale Schumacher, HPND",
+  "source": "https://gitlab.freedesktop.org/xorg/font/schumacher-misc",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "terminal",
+    "monospace",
+    "retro",
+    "bold"
+  ],
+  "added": "2026-12-02",
+  "family": "Clean",
+  "variant": "8x10 Bold"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Tessera 11",
+  "author": "ACh-K",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Tessera 11 by ACh-K, based on Cubic 11, SIL Open Font License 1.1",
+  "source": "https://github.com/ACh-K/Cubic-11",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-01",
+  "tags": [
+    "ui",
+    "cjk",
+    "multiscript"
+  ],
+  "added": "2026-12-01",
+  "based_on": {
+    "name": "Cubic 11",
+    "author": "ACh-K",
+    "source": "https://github.com/ACh-K/Cubic-11"
+  }
+}

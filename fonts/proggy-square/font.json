@@ -1,0 +1,19 @@
+{
+  "name": "Proggy Square",
+  "author": "Tristan Grimmer",
+  "license": "MIT",
+  "commercial": true,
+  "attribution": "Proggy Square by Tristan Grimmer, MIT License",
+  "source": "https://github.com/bluescan/proggyfonts",
+  "original_format": "TTF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "terminal",
+    "monospace",
+    "ui"
+  ],
+  "added": "2026-12-02",
+  "family": "Proggy",
+  "variant": "Square"
+}
