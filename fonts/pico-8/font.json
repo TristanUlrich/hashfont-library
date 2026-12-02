@@ -1,0 +1,18 @@
+{
+  "name": "PICO-8",
+  "author": "Joseph White (zep), Lexaloffle Games",
+  "license": "CC0-1.0",
+  "commercial": true,
+  "attribution": "PICO-8 by Joseph White (zep), Lexaloffle Games, CC0 1.0",
+  "source": "https://www.lexaloffle.com/pico-8.php?page=faq",
+  "original_format": "PNG",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "game",
+    "small",
+    "retro",
+    "caps"
+  ],
+  "added": "2026-12-02"
+}

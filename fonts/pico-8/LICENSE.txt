@@ -1,0 +1,3 @@
+The PICO-8 font, by Joseph White (zep), Lexaloffle Games.
+From the PICO-8 FAQ (https://www.lexaloffle.com/pico-8.php?page=faq): "palette and font are both available under CC-0".
+Source image: https://www.lexaloffle.com/gfx/pico-8_font_022.png

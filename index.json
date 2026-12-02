@@ -1,8 +1,8 @@
 {
  "updated": "2026-12-02",
- "count": 425,
- "families": 147,
- "glyphs": 754919,
+ "count": 426,
+ "families": 148,
+ "glyphs": 755014,
  "fonts": [
   {
    "slug": "ark-pixel-10",
@@ -6685,6 +6685,49 @@
    "license_file": "fonts/nf-pixels/LICENSE.txt",
    "bytes": 15933,
    "family": "NF Pixels",
+   "variant": "Regular"
+  },
+  {
+   "slug": "pico-8",
+   "name": "PICO-8",
+   "author": "Joseph White (zep), Lexaloffle Games",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "PICO-8 by Joseph White (zep), Lexaloffle Games, CC0 1.0",
+   "source": "https://www.lexaloffle.com/pico-8.php?page=faq",
+   "original_format": "PNG",
+   "reserved_font_name": false,
+   "converted": "2026-12-02",
+   "tags": [
+    "game",
+    "small",
+    "retro",
+    "caps"
+   ],
+   "added": "2026-12-02",
+   "scripts": [
+    "Latin"
+   ],
+   "preview": "previews/pico-8.txt",
+   "height": 5,
+   "ascent": 5,
+   "descent": 0,
+   "cap-height": 5,
+   "x-height": 4,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 95,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 59,
+    "German": 85,
+    "Spanish": 76,
+    "Portuguese": 68
+   },
+   "file": "fonts/pico-8/pico-8.txt",
+   "license_file": "fonts/pico-8/LICENSE.txt",
+   "bytes": 3020,
+   "family": "PICO-8",
    "variant": "Regular"
   },
   {
