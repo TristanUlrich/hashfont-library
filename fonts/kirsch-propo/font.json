@@ -1,0 +1,18 @@
+{
+  "name": "Kirsch Propo",
+  "author": "molarmanful",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Kirsch Propo by molarmanful, SIL Open Font License 1.1",
+  "source": "https://github.com/molarmanful/kirsch",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "terminal",
+    "icons"
+  ],
+  "added": "2026-12-02",
+  "family": "Kirsch",
+  "variant": "Propo"
+}

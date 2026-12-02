@@ -33,6 +33,12 @@ def lire(spec, DL):
     if kind == 'text': return rest[0].encode()
     if kind == 'cat': return b'\n\n'.join(lire(s, DL) for s in rest)
     arc = rest[0] if not rest[0].startswith('http') else charger(rest[0], cache)
+    if kind == 'zipdir':
+        # every file under a folder of the archive, one after the other with its name: the notices of merged fonts
+        import io
+        z = zipfile.ZipFile(io.BytesIO(charger(rest[0], cache))) if rest[0].startswith('http') else zipfile.ZipFile(os.path.join(DL, rest[0]))
+        noms = sorted(n for n in z.namelist() if n.startswith(rest[1]) and not n.endswith('/'))
+        return '\n\n'.join(f'{n}\n\n' + z.read(n).decode('utf-8', 'replace') for n in noms).encode()
     if kind == 'zip':
         import io
         z = zipfile.ZipFile(io.BytesIO(arc)) if isinstance(arc, bytes) else zipfile.ZipFile(os.path.join(DL, arc))
@@ -79,6 +85,7 @@ def une(p, DL, OUTIL):
             return (p['slug'], 'nom réservé déclaré : à renommer, écartée')
         if p['based_on'] and re.search(re.escape(p['name'].split()[0]), entete, re.I):
             return (p['slug'], 'le nouveau nom reprend le nom réservé, écartée')
+        if p.get('avant'): octets = p['avant'](octets)
         tmp = tempfile.mkdtemp(dir=DL)
         fmt = p['fmt']
         if fmt == 'hex':
