@@ -1,0 +1,16 @@
+name: check
+on: [push, pull_request]
+jobs:
+  fonts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: TristanUlrich/hashfont
+          path: .hashfont
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check every font and rebuild the index
+        run: node tools/build.mjs .hashfont
