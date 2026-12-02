@@ -9,7 +9,7 @@ Free pixel fonts you can use, change and ship. Every font is a readable
 [Licenses](#licenses)
 
 <!-- stats -->
-**425 fonts in 147 families, 754,919 glyphs**, from 6 to 43 pixels tall.
+**426 fonts in 148 families, 755,014 glyphs**, from 5 to 43 pixels tall.
 
 | License | Fonts |
 |---|---|
@@ -20,13 +20,13 @@ Free pixel fonts you can use, change and ship. Every font is a readable
 | TTYP0 | 22 |
 | CC-BY-4.0 | 12 |
 | MIT | 11 |
-| CC0-1.0 | 8 |
+| CC0-1.0 | 9 |
 | BSD-2-Clause | 5 |
 | 0BSD | 4 |
 | WTFPL | 4 |
 | LicenseRef-Misaki | 3 |
 
-Writing systems (families): Latin 147, Latin Extended 43, Greek 41, Cyrillic 39, Hebrew 26, Box drawing 20, Braille 16, Japanese kana 10, Chinese characters 9, Korean 6, Arabic 4, Thai 3.
+Writing systems (families): Latin 148, Latin Extended 43, Greek 41, Cyrillic 39, Hebrew 26, Box drawing 20, Braille 16, Japanese kana 10, Chinese characters 9, Korean 6, Arabic 4, Thai 3.
 <!-- /stats -->
 
 ## Use a font
@@ -101,6 +101,7 @@ commercial use"), read it, change a few glyphs in the text and check the result 
 | <img src="specimens/monocraft.png" alt="Monocraft" width="420"> | **Monocraft**<br>Idrees Hassan<br>OFL-1.1, 12 px, 1,448 glyphs<br>Latin Extended, Greek, Cyrillic, Hebrew<br>[folder](fonts/monocraft/) |
 | <img src="specimens/monogram.png" alt="Monogram" width="420"> | **Monogram**<br>Vinícius Menézio<br>CC0-1.0, 13 px, 105 glyphs<br>[folder](fonts/monogram/) |
 | <img src="specimens/nf-pixels.png" alt="NF Pixels" width="420"> | **NF Pixels**<br>Steve Gigou<br>OFL-1.1, 12 px, 206 glyphs<br>[folder](fonts/nf-pixels/) |
+| <img src="specimens/pico-8.png" alt="PICO-8" width="420"> | **PICO-8**<br>Joseph White (zep), Lexaloffle Games<br>CC0-1.0, 5 px, 95 glyphs<br>[folder](fonts/pico-8/) |
 | <img src="specimens/pixel-code.png" alt="Pixel Code" width="420"> | **Pixel Code**<br>Qwerasd<br>OFL-1.1, 12 px, 1,573 glyphs<br>Latin Extended, Greek, Cyrillic, Hebrew, Box drawing, Braille<br>[folder](fonts/pixel-code/) |
 | <img src="specimens/proggy.png" alt="Proggy" width="420"> | **Proggy**<br>Tristan Grimmer<br>MIT, 4 styles, 10 to 14 px, 190 glyphs<br>[Small](fonts/proggy-small/) · [Tiny](fonts/proggy-tiny/) · [Square](fonts/proggy-square/) · [Clean](fonts/proggy-clean/) |
 | <img src="specimens/px437-acer.png" alt="Px437 Acer" width="420"> | **Px437 Acer**<br>VileR (int10h.org)<br>CC-BY-SA-4.0, 2 styles, 8 px, 254 glyphs<br>[VGA 8x8](fonts/px437-acer-vga-8x8/) · [VGA 9x8](fonts/px437-acer-vga-9x8/) |
@@ -295,6 +296,7 @@ To every author whose work is here:
 - **Hugo Chargois**: Gohufont
 - **Idrees Hassan**: Monocraft
 - **Jason Kottke**: Silkscreen
+- **Joseph White (zep), Lexaloffle Games**: PICO-8
 - **Lee Minseo**: Galmuri
 - **Mark Leisher, Computing Research Lab, NMSU**: ClearlyU
 - **Markus Kuhn and contributors**: Fixed
