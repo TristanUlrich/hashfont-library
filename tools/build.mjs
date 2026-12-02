@@ -118,17 +118,42 @@ const ecritures = {}; for (const [, vs] of parFam) for (const sc of new Set(vs.f
 const stats = `**${polices.length} fonts in ${parFam.size} families, ${nb(glyphes)} glyphs**, from ${Math.min(...polices.map((f) => f.height))} to ${Math.max(...polices.map((f) => f.height))} pixels tall.\n\n` +
   `| License | Fonts |\n|---|---|\n${Object.entries(licences).sort((a, b) => b[1] - a[1]).map(([l, n]) => `| ${l} | ${n} |`).join('\n')}\n\n` +
   `Writing systems (families): ${Object.entries(ecritures).sort((a, b) => b[1] - a[1]).map(([e, n]) => `${e} ${n}`).join(', ')}.`;
-const catalogue = [...parFam].sort((a, b) => a[0].localeCompare(b[0])).map(([nom, vs]) => {
+// the catalogue: one block per family (specimen at its own size, one line of facts, its styles),
+// grouped by kind; the big PC collection folds away so it does not hide the rest
+let tailles = {};
+try { tailles = JSON.parse(await readFile(join(racine, 'specimens', 'sizes.json'), 'utf8')); } catch {}
+const genre = (vs) => {
+  const f = vs[0], tags = new Set(vs.flatMap((x) => x.tags || [])), sc = new Set(vs.flatMap((x) => x.scripts || []));
+  if (/int10h\.org/.test(f.source || '')) return 'Old IBM and compatible PCs';
+  if (tags.has('blackletter')) return 'Blackletter';
+  if (tags.has('cjk') || sc.has('Japanese kana') || sc.has('Chinese characters') || sc.has('Korean')) return 'Japanese, Chinese and Korean';
+  if (sc.size >= 8 || ['ClearlyU', 'Unscii'].includes(f.family)) return 'Many writing systems';
+  if (tags.has('terminal') || tags.has('monospace')) return 'Terminal and code';
+  return 'Game, display and interface';
+};
+const ORDRE = ['Terminal and code', 'Game, display and interface', 'Blackletter', 'Japanese, Chinese and Korean', 'Many writing systems', 'Old IBM and compatible PCs'];
+const blocFam = ([nom, vs]) => {
   vs.sort((a, b) => a.height - b.height || /Bold/.test(a.variant) - /Bold/.test(b.variant));
   const h = vs[0].height === vs[vs.length - 1].height ? `${vs[0].height} px` : `${vs[0].height} to ${vs[vs.length - 1].height} px`;
-  const sc = [...new Set(vs.flatMap((f) => f.scripts))].filter((x) => x !== 'Latin');
-  const styles = vs.length > 1 ? vs.map((f) => `[${f.variant}](fonts/${f.slug}/)`).join(' · ') : `[folder](fonts/${vs[0].slug}/)`;
-  return `| <img src="specimens/${slugFam(nom)}.png" alt="${nom}" width="420"> | **${nom}**<br>${vs[0].author}<br>${vs[0].license}, ${vs.length > 1 ? vs.length + ' styles, ' : ''}${h}, ${nb(Math.max(...vs.map((f) => f.glyphs)))} glyphs${sc.length ? '<br>' + sc.join(', ') : ''}<br>${styles} |`;
+  const sc = [...new Set(vs.flatMap((f) => f.scripts))].filter((x) => x !== 'Latin' && x !== 'Latin Extended');
+  const sl = slugFam(nom), [w] = tailles[sl] || [1600];
+  const styles = vs.length > 1 ? vs.map((f) => `[${f.variant}](fonts/${f.slug}/)`).join(' · ') : `[${vs[0].name}](fonts/${vs[0].slug}/)`;
+  const base = vs.find((f) => f.based_on)?.based_on;
+  return `#### ${nom}\n\n<a href="https://tristanulrich.github.io/hashfont/app/#font/${vs[0].slug}"><img src="specimens/${sl}.png" alt="${nom}, specimen" width="${Math.round(w / 2)}"></a>\n\n` +
+    `${vs[0].author} · ${vs[0].license} · ${vs.length > 1 ? vs.length + ' styles, ' : ''}${h} · ${nb(Math.max(...vs.map((f) => f.glyphs)))} glyphs${sc.length ? ' · ' + sc.join(', ') : ''}${base ? ` · based on ${base.name.replace(/ Bold$/, '')}` : ''}<br>\n${styles}\n`;
+};
+const groupes = new Map(ORDRE.map((g) => [g, []]));
+for (const e of [...parFam].sort((a, b) => a[0].localeCompare(b[0]))) groupes.get(genre(e[1])).push(e);
+const catalogue = ORDRE.filter((g) => groupes.get(g).length).map((g) => {
+  const L = groupes.get(g), corps = L.map(blocFam).join('\n');
+  const titre = `### ${g} (${L.length} ${L.length > 1 ? 'families' : 'family'})`;
+  return /PCs/.test(g) ? `${titre}\n\nThe square-pixel fonts of VileR's [Ultimate Oldschool PC Font Pack](https://int10h.org/oldschool-pc-fonts/), one family per machine or video card.\n\n<details><summary>Show the ${L.length} families</summary>\n\n${corps}\n</details>\n` : `${titre}\n\n${corps}`;
 }).join('\n');
+const sommaire = ORDRE.filter((g) => groupes.get(g).length).map((g) => `[${g}](#${g.toLowerCase().replace(/[^a-z0-9 -]/g, '').replace(/ /g, '-')}-${groupes.get(g).length}-${groupes.get(g).length > 1 ? 'families' : 'family'})`).join(' · ');
 const readme = await readFile(join(racine, 'README.md'), 'utf8').catch(() => '');
 const remplacer = (t, cle, contenu) => t.replace(new RegExp(`<!-- ${cle} -->[\\s\\S]*<!-- /${cle} -->`), `<!-- ${cle} -->\n${contenu}\n<!-- /${cle} -->`);
 let r2 = remplacer(readme, 'stats', stats);
-r2 = remplacer(r2, 'catalogue', `| Specimen | Family |\n|---|---|\n${catalogue}`);
+r2 = remplacer(r2, 'catalogue', `Click a specimen to open the font's page in hashfont.\n\n${sommaire}\n\n${catalogue}`);
 // thanks: every author, with their families, from the font files
 const auteurs = new Map();
 for (const [nom, vs] of parFam) { const a = vs[0].author.replace(/ \(int10h\.org\)$/, ''); if (!auteurs.has(a)) auteurs.set(a, []); auteurs.get(a).push(nom); }
