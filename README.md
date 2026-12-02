@@ -8,6 +8,8 @@ Free pixel fonts you can use, change and ship. Every font is a readable
 [Add your font](#add-your-font) · [For scripts and AI agents](#for-scripts-and-ai-agents) ·
 [Licenses](#licenses)
 
+<img src="docs/library.png" alt="The library in hashfont, in grid view: each family's name drawn in its own font, filters by style, height, writing system, weight and width" width="100%">
+
 <!-- stats -->
 **422 fonts in 148 families, 942,947 glyphs**, from 5 to 64 pixels tall.
 
