@@ -1,16 +1,44 @@
 name: check
 on: [push, pull_request]
+# the job only reads the repository: it cannot push, comment or change settings
+permissions:
+  contents: read
 jobs:
   fonts:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      # a pull request may only add or change the three files of a font folder:
+      # fonts/<slug>/<slug>.txt, fonts/<slug>/font.json and fonts/<slug>/LICENSE.txt.
+      # Anything else (a page, a script, the index, the tools) is refused, because the library
+      # is served on the same site as the editor. The index is rebuilt by the maintainer.
+      - name: Only font files in a pull request
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          bad=$(git diff --name-only "$BASE" HEAD | perl -ne 'print unless m{^fonts/([a-z0-9-]+)/(\1\.txt|font\.json|LICENSE\.txt)$}')
+          if [ -n "$bad" ]; then
+            echo "These files cannot be changed in a pull request (only fonts/<slug>/<slug>.txt, font.json and LICENSE.txt):"
+            echo "$bad"
+            exit 1
+          fi
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           repository: TristanUlrich/hashfont
           path: .hashfont
-      - uses: actions/setup-node@v4
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 20
       - name: Check every font and rebuild the index
         run: node tools/build.mjs .hashfont
+      # on the main branch, the index that is served must be the one the tools rebuild
+      - name: The published index matches the fonts
+        if: github.event_name == 'push'
+        run: |
+          git show HEAD:index.json > /tmp/committed.json
+          node -e "const f=(p)=>{const j=JSON.parse(require('fs').readFileSync(p,'utf8'));delete j.updated;return JSON.stringify(j)};if(f('/tmp/committed.json')!==f('index.json')){console.error('index.json is out of date: run node tools/build.mjs and commit it');process.exit(1)}console.log('index.json matches the fonts')"

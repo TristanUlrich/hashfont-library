@@ -1,0 +1,18 @@
+{
+  "name": "Micro Misc",
+  "author": "X Consortium contributors",
+  "license": "Public domain",
+  "commercial": true,
+  "attribution": "Micro Misc by X Consortium contributors, public domain",
+  "source": "https://gitlab.freedesktop.org/xorg/font/micro-misc",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "small",
+    "display"
+  ],
+  "added": "2026-12-02",
+  "family": "Micro Misc",
+  "variant": "5 px"
+}

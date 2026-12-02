@@ -1,0 +1,19 @@
+{
+  "name": "Shinonome 14 Bold",
+  "author": "The Electronic Font Open Laboratory (/efont/)",
+  "license": "Public domain",
+  "commercial": true,
+  "attribution": "Shinonome 14 Bold by The Electronic Font Open Laboratory (/efont/), public domain",
+  "source": "http://openlab.ring.gr.jp/efont/shinonome/",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "cjk",
+    "monospace",
+    "bold"
+  ],
+  "added": "2026-12-02",
+  "family": "Shinonome",
+  "variant": "14 Bold"
+}

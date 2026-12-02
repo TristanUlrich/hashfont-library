@@ -1,0 +1,17 @@
+{
+  "name": "Newspaper Arabic 24",
+  "author": "Computing Research Labs, New Mexico State University",
+  "license": "MIT",
+  "commercial": true,
+  "attribution": "Newspaper Arabic 24 by Computing Research Labs, New Mexico State University, MIT License",
+  "source": "https://gitlab.freedesktop.org/xorg/font/arabic-misc",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "multiscript"
+  ],
+  "added": "2026-12-02",
+  "family": "Newspaper Arabic",
+  "variant": "24 px"
+}

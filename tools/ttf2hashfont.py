@@ -64,9 +64,15 @@ if not unit:
 if not unit or unit < upm / 128:
     sys.exit(f'{a.src}: not a pixel grid; pass --unit if you know it')
 hhea = f['hhea']
-ys = [y for cp, n in cmap.items() for _, y in points(n)] or [0]
-asc = max(round(hhea.ascent / unit), math.ceil(max(ys) / unit))
-desc = max(round(-hhea.descent / unit), math.ceil(-min(ys) / unit), 0)
+# the height follows the glyphs, not the tallest one: a few outsized glyphs (a tall symbol
+# among thousands of letters, as in Fairfax) are cut rather than making every line huge
+hauts, bas = [], []
+for cp, n in cmap.items():
+    pts = points(n)
+    if pts: hauts.append(max(y for _, y in pts)); bas.append(min(y for _, y in pts))
+quantile = lambda L, q: sorted(L)[min(len(L) - 1, int(q * len(L)))] if L else 0
+asc = max(round(hhea.ascent / unit), math.ceil(quantile(hauts, 0.998) / unit))
+desc = max(round(-hhea.descent / unit), math.ceil(-min(0, sorted(bas)[int(0.002 * len(bas))] if bas else 0) / unit), 0)
 H = asc + desc
 
 # the grid may be shifted: Monocraft draws its squares from 60 to 180 on a 120 grid. The

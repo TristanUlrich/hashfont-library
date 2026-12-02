@@ -47,13 +47,16 @@ for (const [nom, vs] of familles) {
   vs.sort((x, y) => x.height - y.height);
   // the variant that writes Latin best, at a medium height when there is a choice
   const cov = (x) => (x.coverage || {})['Basic Latin'] || 0;
-  const f = [...vs].sort((x, y) => cov(y) - cov(x) || (Math.abs(x.height - 14) - Math.abs(y.height - 14)))[0];
+  const style = (x) => (x.italic || /Italic|Oblique/.test(x.variant || '') ? 2 : 0) + (/Bold/.test(x.variant || '') ? 1 : 0);
+  const f = [...vs].sort((x, y) => cov(y) - cov(x) || style(x) - style(y) || (Math.abs(x.height - 14) - Math.abs(y.height - 14)))[0];
   const pAp = lire(await readFile(join(racine, f.preview || f.file), 'utf8'));
   const latin = manque(pAp, 'Sphinx of black quartz') < 0.3;
   const blocs = [];
   blocs.push(manque(pAp, nom) === 0 ? bloc(pAp, nom, 100, ENCRE, 1) : bloc(carreau, nom, 64, ENCRE, 1));
   if (latin) blocs.push(bloc(pAp, 'Sphinx of black quartz, judge my vow.', 46, ENCRE, 2));
-  const ecr = ECRITURES.find(([sc, t]) => (f.scripts || []).includes(sc) && manque(pAp, t) < 0.25);
+  // the script the font is made for first (font.json "sample"), then the usual order
+  const voulu = vs.find((x) => x.sample)?.sample;
+  const ecr = [...ECRITURES].sort((x, y) => (y[0] === voulu) - (x[0] === voulu)).find(([sc, t]) => (f.scripts || []).includes(sc) && manque(pAp, t) < 0.25);
   if (ecr) blocs.push(bloc(pAp, ecr[1], 46, ENCRE, 1));
   if (manque(pAp, '0123456789') === 0) blocs.push(bloc(pAp, '0123456789 !?&@#%+=/()', 38, GRIS, 1));
   const W = Math.min(MAX, Math.max(...blocs.map((b) => b.larg)) + 2 * MARGE);
