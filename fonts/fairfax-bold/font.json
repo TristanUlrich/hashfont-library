@@ -1,0 +1,19 @@
+{
+  "name": "Fairfax Bold",
+  "author": "Rebecca Bettencourt (Kreative Software)",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Fairfax Bold by Rebecca Bettencourt (Kreative Software), SIL Open Font License 1.1",
+  "source": "https://github.com/kreativekorp/open-relay/tree/master/Fairfax",
+  "original_format": "TTF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "ui",
+    "multiscript",
+    "bold"
+  ],
+  "added": "2026-12-02",
+  "family": "Fairfax",
+  "variant": "Bold"
+}

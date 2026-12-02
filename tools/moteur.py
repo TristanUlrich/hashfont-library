@@ -95,7 +95,7 @@ def une(p, DL, OUTIL):
         os.makedirs(out_dir, exist_ok=True)
         out = os.path.join(out_dir, p['slug'] + '.txt')
         if fmt in ('ttf', 'otf'):
-            r = subprocess.run([sys.executable, '-I', os.path.join(ICI, 'ttf2hashfont.py'), src, out, '--license', p['license'], '--author', p['author']], capture_output=True, text=True)
+            r = subprocess.run([sys.executable, '-I', os.path.join(ICI, 'ttf2hashfont.py'), src, out, '--license', p['license'], '--author', p['author'], *p.get('args', [])], capture_output=True, text=True)
         else:
             r = subprocess.run(['node', os.path.join(OUTIL, 'cli/hashfont.mjs'), 'import', src, '-o', out, '--license', p['license'], '--author', p['author'], *p.get('args', [])], capture_output=True, text=True)
         shutil.rmtree(tmp)

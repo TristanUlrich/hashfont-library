@@ -1,0 +1,23 @@
+{
+  "name": "Moeum",
+  "author": "Eunbin Jeong (Dalgona)",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Moeum by Eunbin Jeong (Dalgona), based on Neo Dunggeunmo, SIL Open Font License 1.1",
+  "source": "https://github.com/neodgm/neodgm",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-02",
+  "tags": [
+    "cjk",
+    "ui"
+  ],
+  "added": "2026-12-02",
+  "based_on": {
+    "name": "Neo Dunggeunmo",
+    "author": "Eunbin Jeong (Dalgona)",
+    "source": "https://github.com/neodgm/neodgm"
+  },
+  "family": "Moeum",
+  "variant": "Regular"
+}

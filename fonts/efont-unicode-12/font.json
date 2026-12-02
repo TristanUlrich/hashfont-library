@@ -1,0 +1,18 @@
+{
+  "name": "Efont Unicode 12",
+  "author": "The Electronic Font Open Laboratory (/efont/)",
+  "license": "BSD-3-Clause",
+  "commercial": true,
+  "attribution": "Efont Unicode 12 by The Electronic Font Open Laboratory (/efont/), BSD-3-Clause",
+  "source": "http://openlab.ring.gr.jp/efont/unicode/",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "cjk",
+    "multiscript"
+  ],
+  "added": "2026-12-02",
+  "family": "Efont Unicode",
+  "variant": "12 px"
+}

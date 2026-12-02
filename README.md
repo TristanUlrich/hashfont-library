@@ -6,31 +6,36 @@ Free pixel fonts you can use, change and ship. Every font is a readable
 and display fonts, blackletter, the fonts of old PCs, and fonts that write Japanese, Chinese,
 Korean and dozens of other scripts.
 
-**[Browse the library](https://tristanulrich.github.io/hashfont/app/#library)** ·
+**[Browse the library](https://tristanulrich.github.io/hashfont/app/#library)** · [Website](https://tristanulrich.github.io/hashfont-library/) ·
 [Catalogue](#catalogue) · [Add your font](#add-your-font) ·
 [For scripts and AI agents](#for-scripts-and-ai-agents) · [Licenses](#licenses)
 
 <img src="docs/library.png" alt="The library in hashfont, in grid view: each family's name drawn in its own font, filters by style, height, writing system, weight and width" width="100%">
 
 <!-- stats -->
-**422 fonts in 148 families, 942,947 glyphs**, from 5 to 64 pixels tall.
+**488 fonts in 167 families, 1,309,971 glyphs**, from 5 to 64 pixels tall.
 
 | License | Fonts |
 |---|---|
 | CC-BY-SA-4.0 | 221 |
-| OFL-1.1 | 80 |
+| OFL-1.1 | 94 |
 | HPND | 35 |
-| Public domain | 25 |
+| Public domain | 35 |
+| MIT | 22 |
 | CC-BY-4.0 | 12 |
 | TTYP0 | 12 |
-| MIT | 11 |
+| Baekmuk license | 11 |
+| M+ License | 11 |
 | CC0-1.0 | 9 |
 | BSD-2-Clause | 6 |
 | 0BSD | 4 |
 | WTFPL | 4 |
+| BSD-3-Clause | 3 |
+| ISAS license | 3 |
+| k8x12 license | 3 |
 | LicenseRef-Misaki | 3 |
 
-Writing systems (families): Latin 148, Latin Extended 44, Greek 42, Cyrillic 40, Hebrew 27, Box drawing 21, Braille 17, Japanese kana 10, Chinese characters 9, Armenian 7, Georgian 6, Korean 6, Arabic 4, Thai 4, Devanagari 2.
+Writing systems (families): Latin 167, Greek 56, Cyrillic 54, Latin Extended 47, Box drawing 31, Hebrew 29, Japanese kana 25, Chinese characters 21, Braille 20, Korean 12, Armenian 9, Georgian 7, Arabic 6, Thai 6, Devanagari 3.
 <!-- /stats -->
 
 ## Use a font
@@ -90,7 +95,7 @@ commercial use"), read it, change a few glyphs in the text and check the result 
 <!-- catalogue -->
 Click a specimen to open the font's page in hashfont.
 
-[Terminal and code](#terminal-and-code-18-families) · [Game, display and interface](#game-display-and-interface-9-families) · [Blackletter](#blackletter-2-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-13-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
+[Terminal and code](#terminal-and-code-18-families) · [Game, display and interface](#game-display-and-interface-12-families) · [Blackletter](#blackletter-2-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-29-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
 
 ### Terminal and code (18 families)
 
@@ -220,7 +225,7 @@ Frederic Cambus · BSD-2-Clause · 6 styles, 8 to 64 px · 1,012 glyphs · Brail
 Brian Swetland and Robey Pointer · MIT · 6 px · 201 glyphs<br>
 [Tom Thumb](fonts/tom-thumb/)
 
-### Game, display and interface (9 families)
+### Game, display and interface (12 families)
 
 #### Bytesized
 
@@ -243,12 +248,33 @@ Tristan Ulrich · OFL-1.1 · 13 px · 155 glyphs<br>
 Sarah Cadigan-Fried · OFL-1.1 · 4 styles, 20 to 43 px · 330 glyphs<br>
 [10](fonts/jersey-10/) · [15](fonts/jersey-15/) · [20](fonts/jersey-20/) · [25](fonts/jersey-25/)
 
+#### Matrix
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/matrix-chunky-6"><img src="specimens/matrix.png" alt="Matrix, specimen" width="528"></a>
+
+Trip5 · MIT · 10 styles, 6 to 8 px · 726 glyphs · Cyrillic, Greek<br>
+[Chunky 6](fonts/matrix-chunky-6/) · [Chunky 6 X](fonts/matrix-chunky-6-x/) · [Light 6](fonts/matrix-light-6/) · [Light 6 X](fonts/matrix-light-6-x/) · [Chunky 8](fonts/matrix-chunky-8/) · [Chunky 8 X](fonts/matrix-chunky-8-x/) · [Chunky 8x6](fonts/matrix-chunky-8x6/) · [Light 8](fonts/matrix-light-8/) · [Light 8 X](fonts/matrix-light-8-x/) · [Light 8x6](fonts/matrix-light-8x6/)
+
 #### Micro 5
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/micro-5"><img src="specimens/micro-5.png" alt="Micro 5, specimen" width="655"></a>
 
 Sarah Cadigan-Fried · OFL-1.1 · 12 px · 329 glyphs<br>
 [Micro 5](fonts/micro-5/)
+
+#### Micro Misc
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/micro-misc"><img src="specimens/micro-misc.png" alt="Micro Misc, specimen" width="718"></a>
+
+X Consortium contributors · Public domain · 5 px · 95 glyphs<br>
+[Micro Misc](fonts/micro-misc/)
+
+#### Newspaper Arabic
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/newspaper-arabic-24"><img src="specimens/newspaper-arabic.png" alt="Newspaper Arabic, specimen" width="536"></a>
+
+Computing Research Labs, New Mexico State University · MIT · 35 px · 428 glyphs · Arabic<br>
+[Newspaper Arabic 24](fonts/newspaper-arabic-24/)
 
 #### NF Pixels
 
@@ -301,7 +327,14 @@ Sarah Cadigan-Fried · OFL-1.1 · 2 styles, 21 to 43 px · 329 glyphs<br>
 Sarah Cadigan-Fried · OFL-1.1 · 17 px · 329 glyphs<br>
 [Jacquarda Bastarda 9](fonts/jacquarda-bastarda-9/)
 
-### Japanese, Chinese and Korean (13 families)
+### Japanese, Chinese and Korean (29 families)
+
+#### Abacus 11
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/abacus-11"><img src="specimens/abacus-11.png" alt="Abacus 11, specimen" width="565"></a>
+
+ACh-K · OFL-1.1 · 15 px · 10,194 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters · based on Cubic 11<br>
+[Abacus 11](fonts/abacus-11/)
 
 #### Ark Pixel
 
@@ -309,6 +342,34 @@ Sarah Cadigan-Fried · OFL-1.1 · 17 px · 329 glyphs<br>
 
 TakWolf · OFL-1.1 · 4 styles, 10 to 16 px · 24,167 glyphs · Japanese kana, Chinese characters, Box drawing, Braille, Greek, Cyrillic<br>
 [10 px](fonts/ark-pixel-10/) · [12 px](fonts/ark-pixel-12/) · [10 px Proportional](fonts/ark-pixel-10-proportional/) · [12 px Proportional](fonts/ark-pixel-12-proportional/)
+
+#### Baekmuk Batang
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/baekmuk-batang-12"><img src="specimens/baekmuk-batang.png" alt="Baekmuk Batang, specimen" width="520"></a>
+
+Kim Jeong-Hwan · Baekmuk license · 3 styles, 14 to 24 px · 8,224 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Korean, Box drawing<br>
+[12 px](fonts/baekmuk-batang-12/) · [16 px](fonts/baekmuk-batang-16/) · [24 px](fonts/baekmuk-batang-24/)
+
+#### Baekmuk Dotum
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/baekmuk-dotum-12"><img src="specimens/baekmuk-dotum.png" alt="Baekmuk Dotum, specimen" width="511"></a>
+
+Kim Jeong-Hwan · Baekmuk license · 3 styles, 13 to 24 px · 8,224 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Korean, Box drawing<br>
+[12 px](fonts/baekmuk-dotum-12/) · [16 px](fonts/baekmuk-dotum-16/) · [24 px](fonts/baekmuk-dotum-24/)
+
+#### Baekmuk Gulim
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/baekmuk-gulim-12"><img src="specimens/baekmuk-gulim.png" alt="Baekmuk Gulim, specimen" width="577"></a>
+
+Kim Jeong-Hwan · Baekmuk license · 3 styles, 12 to 26 px · 8,224 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Korean, Box drawing<br>
+[12 px](fonts/baekmuk-gulim-12/) · [16 px](fonts/baekmuk-gulim-16/) · [24 px](fonts/baekmuk-gulim-24/)
+
+#### Baekmuk Headline
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/baekmuk-headline-16"><img src="specimens/baekmuk-headline.png" alt="Baekmuk Headline, specimen" width="537"></a>
+
+Kim Jeong-Hwan · Baekmuk license · 2 styles, 17 to 25 px · 8,224 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Korean, Box drawing<br>
+[16 px](fonts/baekmuk-headline-16/) · [24 px](fonts/baekmuk-headline-24/)
 
 #### ClearlyU
 
@@ -323,6 +384,20 @@ Mark Leisher, Computing Research Lab, NMSU · MIT · 4 styles, 15 to 29 px · 8,
 
 the-moonwitch · MIT · 13 px · 4,048 glyphs · Greek, Cyrillic, Japanese kana, Box drawing, Braille<br>
 [Cozette](fonts/cozette/)
+
+#### Efont Unicode
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/efont-unicode-12"><img src="specimens/efont-unicode.png" alt="Efont Unicode, specimen" width="792"></a>
+
+The Electronic Font Open Laboratory (/efont/) · BSD-3-Clause · 3 styles, 12 to 16 px · 24,578 glyphs · Greek, Cyrillic, Hebrew, Japanese kana, Chinese characters, Korean, Box drawing, Braille, Armenian, Georgian, Thai, Devanagari, Arabic<br>
+[12 px](fonts/efont-unicode-12/) · [14 px](fonts/efont-unicode-14/) · [16 px](fonts/efont-unicode-16/)
+
+#### Fairfax
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/fairfax-sm-italic"><img src="specimens/fairfax.png" alt="Fairfax, specimen" width="829"></a>
+
+Rebecca Bettencourt (Kreative Software) · OFL-1.1 · 8 styles, 15 to 16 px · 6,351 glyphs · Greek, Cyrillic, Hebrew, Armenian, Thai, Box drawing, Braille, Japanese kana<br>
+[SM Italic](fonts/fairfax-sm-italic/) · [Hax](fonts/fairfax-hax/) · [Italic](fonts/fairfax-italic/) · [Regular](fonts/fairfax-regular/) · [Serif](fonts/fairfax-serif/) · [SM](fonts/fairfax-sm/) · [Bold](fonts/fairfax-bold/) · [SM Bold](fonts/fairfax-sm-bold/)
 
 #### Fixed
 
@@ -345,12 +420,47 @@ TakWolf · OFL-1.1 · 6 styles, 8 to 16 px · 36,199 glyphs · Japanese kana, Ch
 Lee Minseo · OFL-1.1 · 9 styles, 9 to 21 px · 20,751 glyphs · Japanese kana, Chinese characters, Korean, Box drawing, Braille, Greek, Cyrillic<br>
 [Mono 7](fonts/galmuri-mono-7/) · [7](fonts/galmuri-7/) · [9](fonts/galmuri-9/) · [Mono 9](fonts/galmuri-mono-9/) · [11](fonts/galmuri-11/) · [11 Condensed](fonts/galmuri-11-condensed/) · [Mono 11](fonts/galmuri-mono-11/) · [11 Bold](fonts/galmuri-11-bold/) · [14](fonts/galmuri-14/)
 
+#### GB Fangsong
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/gb-fangsong-16"><img src="specimens/gb-fangsong.png" alt="GB Fangsong, specimen" width="492"></a>
+
+Institute of Software, Academia Sinica · ISAS license · 16 px · 7,445 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
+[GB Fangsong 16](fonts/gb-fangsong-16/)
+
+#### GB Song
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/gb-song-16"><img src="specimens/gb-song.png" alt="GB Song, specimen" width="492"></a>
+
+Institute of Software, Academia Sinica · ISAS license · 2 styles, 16 to 24 px · 7,445 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
+[16 px](fonts/gb-song-16/) · [24 px](fonts/gb-song-24/)
+
+#### k8x12
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/k8x12"><img src="specimens/k8x12.png" alt="k8x12, specimen" width="422"></a>
+
+Num Kadoma · k8x12 license · 3 styles, 12 px · 7,168 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
+[Regular](fonts/k8x12/) · [L](fonts/k8x12l/) · [S](fonts/k8x12s/)
+
 #### Kiosk
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/kiosk-7x7"><img src="specimens/kiosk.png" alt="Kiosk, specimen" width="608"></a>
 
 scott0107000 · OFL-1.1 · 3 styles, 14 to 16 px · 14,856 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing · based on Boutique Bitmap 7x7<br>
 [7x7](fonts/kiosk-7x7/) · [9x9](fonts/kiosk-9x9/) · [9x9 Bold](fonts/kiosk-9x9-bold/)
+
+#### M+ Bitmap
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/mplus-bitmap-cube-6"><img src="specimens/m-bitmap.png" alt="M+ Bitmap, specimen" width="607"></a>
+
+Coji Morishita (M+ FONTS PROJECT) · M+ License · 11 styles, 10 to 14 px · 7,056 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters<br>
+[Cube 6](fonts/mplus-bitmap-cube-6/) · [Sans 10](fonts/mplus-bitmap-sans-10/) · [System 10](fonts/mplus-bitmap-system-10/) · [Sans 10 Bold](fonts/mplus-bitmap-sans-10-bold/) · [System 10 Bold](fonts/mplus-bitmap-system-10-bold/) · [10](fonts/mplus-bitmap-10/) · [12](fonts/mplus-bitmap-12/) · [10 Bold](fonts/mplus-bitmap-10-bold/) · [12 Bold](fonts/mplus-bitmap-12-bold/) · [Sans 12](fonts/mplus-bitmap-sans-12/) · [Sans 12 Bold](fonts/mplus-bitmap-sans-12-bold/)
+
+#### MaruMinya
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/maruminya-12"><img src="specimens/maruminya.png" alt="MaruMinya, specimen" width="607"></a>
+
+hicc · OFL-1.1 · 12 px · 7,437 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters<br>
+[MaruMinya 12](fonts/maruminya-12/)
 
 #### Misaki
 
@@ -359,12 +469,40 @@ scott0107000 · OFL-1.1 · 3 styles, 14 to 16 px · 14,856 glyphs · Greek, Cyri
 Num Kadoma · LicenseRef-Misaki · 3 styles, 8 px · 7,169 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
 [Gothic](fonts/misaki-gothic/) · [Gothic 2nd](fonts/misaki-gothic-2nd/) · [Mincho](fonts/misaki-mincho/)
 
+#### Moeum
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/moeum"><img src="specimens/moeum.png" alt="Moeum, specimen" width="792"></a>
+
+Eunbin Jeong (Dalgona) · OFL-1.1 · 2 styles, 16 px · 12,480 glyphs · Korean, Box drawing, Braille · based on Neo Dunggeunmo<br>
+[Regular](fonts/moeum/) · [Code](fonts/moeum-code/)
+
 #### Moja
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/moja"><img src="specimens/moja.png" alt="Moja, specimen" width="792"></a>
 
 Eunbin Jeong · OFL-1.1 · 2 styles, 16 px · 12,480 glyphs · Korean, Box drawing, Braille · based on NeoDunggeunmo<br>
 [Regular](fonts/moja/) · [Code](fonts/moja-code/)
+
+#### NegaClip
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/negaclip"><img src="specimens/negaclip.png" alt="NegaClip, specimen" width="609"></a>
+
+hicc · OFL-1.1 · 8 px · 434 glyphs · Japanese kana<br>
+[NegaClip](fonts/negaclip/)
+
+#### NegaTape
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/negatape"><img src="specimens/negatape.png" alt="NegaTape, specimen" width="609"></a>
+
+hicc · OFL-1.1 · 8 px · 434 glyphs · Japanese kana<br>
+[NegaTape](fonts/negatape/)
+
+#### Shinonome
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/shinonome-12"><img src="specimens/shinonome.png" alt="Shinonome, specimen" width="700"></a>
+
+The Electronic Font Open Laboratory (/efont/) · Public domain · 9 styles, 12 to 16 px · 7,119 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters<br>
+[12](fonts/shinonome-12/) · [Maru 12](fonts/shinonome-maru-12/) · [Mincho 12](fonts/shinonome-mincho-12/) · [12 Bold](fonts/shinonome-12-bold/) · [14](fonts/shinonome-14/) · [Mincho 14](fonts/shinonome-mincho-14/) · [14 Bold](fonts/shinonome-14-bold/) · [16](fonts/shinonome-16/) · [16 Bold](fonts/shinonome-16-bold/)
 
 #### Sony Fixed
 
@@ -1207,29 +1345,36 @@ license file. Found a problem with a font or its license?
 To every author whose work is here:
 
 <!-- thanks -->
-- **ACh-K**: Tessera 11
+- **ACh-K**: Abacus 11, Tessera 11
 - **Akshay Oppiliappan**: Curie, Scientifica
 - **balt-dev**: Bytesized
 - **Benjamin Pang**: Eldur
 - **Brian Swetland and Robey Pointer**: Tom Thumb
 - **Cody "CodeMan38" Boisclair**: Coin Slot
+- **Coji Morishita (M+ FONTS PROJECT)**: M+ Bitmap
+- **Computing Research Labs, New Mexico State University**: Newspaper Arabic
 - **Dale Schumacher**: Clean
 - **Dimitar Zhekov**: Limes
 - **Eunbin Jeong**: Moja
+- **Eunbin Jeong (Dalgona)**: Moeum
 - **Frederic Cambus**: Spleen
 - **Helena Zhang**: Departure Mono
+- **hicc**: MaruMinya, NegaClip, NegaTape
 - **hicchicc**: x8y12pxDenkiChip
 - **Hugo Chargois**: Gohufont
 - **Idrees Hassan**: Monocraft
+- **Institute of Software, Academia Sinica**: GB Fangsong, GB Song
 - **Jason Kottke**: Silkscreen
 - **Joseph White (zep), Lexaloffle Games**: PICO-8
+- **Kim Jeong-Hwan**: Baekmuk Batang, Baekmuk Dotum, Baekmuk Gulim, Baekmuk Headline
 - **Lee Minseo**: Galmuri
 - **Mark Leisher, Computing Research Lab, NMSU**: ClearlyU
 - **Markus Kuhn and contributors**: Fixed
 - **Mohammad Darvishi**: Unixel
 - **molarmanful**: Kirsch
-- **Num Kadoma**: Misaki
+- **Num Kadoma**: k8x12, Misaki
 - **Qwerasd**: Pixel Code
+- **Rebecca Bettencourt (Kreative Software)**: Fairfax
 - **Roman Czyborra, Paul Hardy and contributors**: Unifont
 - **Romeo Van Snick and Raymond W. Ko**: creep2
 - **Sarah Cadigan-Fried**: Jacquard, Jacquarda Bastarda 9, Jersey, Micro 5
@@ -1238,7 +1383,9 @@ To every author whose work is here:
 - **Stefan Schmidt**: Tiny5
 - **Steve Gigou**: NF Pixels
 - **TakWolf**: Ark Pixel, Fusion Pixel, Retro Pixel
+- **The Electronic Font Open Laboratory (/efont/)**: Efont Unicode, Shinonome
 - **the-moonwitch**: Cozette
+- **Trip5**: Matrix
 - **Tristan Grimmer**: Proggy
 - **Tristan Ulrich**: Carreau
 - **turquoise-hexagon**: Cherry
@@ -1247,4 +1394,5 @@ To every author whose work is here:
 - **Vinícius Menézio**: Monogram
 - **viznut**: Unscii
 - **Wiktor Kerr**: Leggie
+- **X Consortium contributors**: Micro Misc
 <!-- /thanks -->
