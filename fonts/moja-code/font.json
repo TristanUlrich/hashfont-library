@@ -1,0 +1,26 @@
+{
+  "name": "Moja Code",
+  "author": "Eunbin Jeong",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Moja Code by Eunbin Jeong, based on NeoDunggeunmo Code, SIL Open Font License 1.1",
+  "source": "https://github.com/neodgm/neodgm",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-02",
+  "tags": [
+    "ui",
+    "cjk",
+    "multiscript",
+    "monospace",
+    "terminal"
+  ],
+  "added": "2026-12-02",
+  "based_on": {
+    "name": "NeoDunggeunmo Code",
+    "author": "Eunbin Jeong",
+    "source": "https://github.com/neodgm/neodgm"
+  },
+  "family": "Moja",
+  "variant": "Code"
+}

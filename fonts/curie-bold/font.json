@@ -1,0 +1,19 @@
+{
+  "name": "Curie Bold",
+  "author": "Akshay Oppiliappan",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Curie Bold by Akshay Oppiliappan, SIL Open Font License 1.1",
+  "source": "https://github.com/oppiliappan/curie",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "terminal",
+    "ui",
+    "bold"
+  ],
+  "added": "2026-12-01",
+  "family": "Curie",
+  "variant": "Bold"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Tom Thumb",
+  "author": "Brian Swetland and Robey Pointer",
+  "license": "MIT",
+  "commercial": true,
+  "attribution": "Tom Thumb by Brian Swetland and Robey Pointer, MIT License",
+  "source": "https://robey.lag.net/2010/01/23/tiny-monospace-font.html",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "small",
+    "monospace"
+  ],
+  "added": "2026-12-02"
+}

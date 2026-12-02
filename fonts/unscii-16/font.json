@@ -1,0 +1,21 @@
+{
+  "name": "Unscii 16",
+  "author": "viznut",
+  "license": "CC0-1.0",
+  "commercial": true,
+  "attribution": "Unscii 16 by viznut, CC0 1.0",
+  "source": "https://github.com/viznut/unscii",
+  "original_format": "HEX",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "retro",
+    "terminal",
+    "monospace",
+    "icons",
+    "multiscript"
+  ],
+  "added": "2026-12-01",
+  "family": "Unscii",
+  "variant": "16"
+}

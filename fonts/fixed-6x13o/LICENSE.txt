@@ -1,0 +1,5 @@
+The misc-fixed fonts are in the public domain. Each BDF file states:
+
+    COPYRIGHT "Public domain font.  Share and enjoy."
+
+Source: https://www.cl.cam.ac.uk/~mgk25/ucs-fonts.html

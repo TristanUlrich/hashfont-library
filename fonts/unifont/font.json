@@ -1,0 +1,19 @@
+{
+  "name": "Unifont",
+  "author": "Roman Czyborra, Paul Hardy and contributors",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Unifont by Roman Czyborra, Paul Hardy and contributors, SIL Open Font License 1.1",
+  "source": "https://unifoundry.com/unifont/",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "terminal",
+    "multiscript",
+    "cjk"
+  ],
+  "added": "2026-12-02",
+  "family": "Unifont",
+  "variant": "Regular"
+}

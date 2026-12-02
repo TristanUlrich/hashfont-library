@@ -12,7 +12,6 @@ if site.getusersitepackages() not in sys.path: sys.path.append(site.getusersitep
 from functools import reduce
 from fontTools.ttLib import TTFont
 from fontTools.pens.recordingPen import DecomposingRecordingPen
-from fontTools.pens.pointInsidePen import PointInsidePen
 
 ap = argparse.ArgumentParser()
 ap.add_argument('src'); ap.add_argument('out')
@@ -25,12 +24,19 @@ gs = f.getGlyphSet()
 cmap = f.getBestCmap()
 upm = f['head'].unitsPerEm
 
+_traces = {}
+def trace(name):
+    # the outline, decoded once per glyph and kept: the font height and the drawing both need it
+    if name not in _traces:
+        pen = DecomposingRecordingPen(gs)
+        gs[name].draw(pen)
+        _traces[name] = pen.value
+    return _traces[name]
+
 def points(name):
-    pen = DecomposingRecordingPen(gs)
-    gs[name].draw(pen)
     pts = []
-    for op, args in pen.value:
-        pts.extend(args)
+    for op, args in trace(name):
+        pts.extend(a for a in args if a is not None)
     return pts
 
 # the grid unit: the largest step that explains almost every outline coordinate.
@@ -63,6 +69,57 @@ asc = max(round(hhea.ascent / unit), math.ceil(max(ys) / unit))
 desc = max(round(-hhea.descent / unit), math.ceil(-min(ys) / unit), 0)
 H = asc + desc
 
+# the grid may be shifted: Monocraft draws its squares from 60 to 180 on a 120 grid. The
+# offset is the most common remainder of the x coordinates; centres are sampled from there.
+from collections import Counter
+_xs = [x for cp, n in list(cmap.items())[:500] for x, _ in points(n)]
+phase = Counter(round(x % unit, 3) for x in _xs).most_common(1)[0][0] if _xs else 0
+if phase > unit / 2: phase -= unit
+
+def segments(name):
+    """The outline as straight segments (curves cut in 8), drawn once per glyph."""
+    segs, debut, cur = [], None, None
+    def ligne(a, b):
+        if a[1] != b[1]: segs.append((a, b))
+    for op, args in trace(name):
+        if op == 'moveTo': debut = cur = args[0]
+        elif op == 'lineTo': ligne(cur, args[0]); cur = args[0]
+        elif op in ('qCurveTo', 'curveTo'):
+            pts = [cur] + list(args)
+            if op == 'qCurveTo' and args[-1] is None: pts = pts[:-1]
+            # simple subdivision of the control polygon: enough for pixel outlines, exact for lines
+            for k in range(1, len(pts)):
+                a, b = pts[k - 1], pts[k]
+                for t in range(8):
+                    p0 = (a[0] + (b[0] - a[0]) * t / 8, a[1] + (b[1] - a[1]) * t / 8)
+                    p1 = (a[0] + (b[0] - a[0]) * (t + 1) / 8, a[1] + (b[1] - a[1]) * (t + 1) / 8)
+                    ligne(p0, p1)
+            cur = pts[-1]
+        elif op in ('closePath', 'endPath'):
+            if cur is not None and debut is not None: ligne(cur, debut)
+            cur = debut
+    return segs
+
+def rangs_de(name, W):
+    """Each pixel centre is inside when the outline winds around it (nonzero rule), found row by
+    row from where the horizontal line through the centres crosses the outline."""
+    segs = segments(name)
+    out = []
+    for r in range(H):
+        y = (asc - r - 0.5) * unit
+        cross = []
+        for (x0, y0), (x1, y1) in segs:
+            if (y0 <= y < y1) or (y1 <= y < y0):
+                cross.append((x0 + (y - y0) * (x1 - x0) / (y1 - y0), 1 if y1 > y0 else -1))
+        cross.sort()
+        row, w, i = [], 0, 0
+        for c in range(W):
+            x = phase + (c + 0.5) * unit
+            while i < len(cross) and cross[i][0] <= x: w += cross[i][1]; i += 1
+            row.append('#' if w != 0 else '.')
+        out.append(''.join(row))
+    return out
+
 def nom(cp):
     return 'space' if cp == 32 else chr(cp)
 
@@ -76,15 +133,7 @@ for cp in sorted(cmap):
     adv = f['hmtx'][name][0]
     W = max(1, round(adv / unit))
     if W > 64: continue  # pas un caractère de police pixel
-    rangs = []
-    for r in range(H):
-        y = (asc - r - 0.5) * unit
-        row = ''
-        for c in range(W):
-            pen = PointInsidePen(gs, ((c + 0.5) * unit, y))
-            gs[name].draw(pen)
-            row += '#' if pen.getResult() else '.'
-        rangs.append(row)
+    rangs = rangs_de(name, W)
     glyphes.append((nom(cp), rangs))
 
 def trouve(n):

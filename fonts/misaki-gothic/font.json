@@ -1,0 +1,19 @@
+{
+  "name": "Misaki Gothic",
+  "author": "Num Kadoma",
+  "license": "LicenseRef-Misaki",
+  "commercial": true,
+  "attribution": "Misaki Gothic by Num Kadoma, LicenseRef-Misaki",
+  "source": "https://littlelimit.net/misaki.htm",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "small",
+    "cjk",
+    "multiscript"
+  ],
+  "added": "2026-12-02",
+  "family": "Misaki",
+  "variant": "Gothic"
+}

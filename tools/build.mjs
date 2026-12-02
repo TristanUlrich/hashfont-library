@@ -46,6 +46,8 @@ for (const f of polices) {
   const r = racineNom(f.name);
   f.family = f.family || (compte.get(r) > 1 ? r : f.name.replace(/ Bold$/, ''));
   f.variant = f.variant || f.name.slice(f.family.length).trim() || 'Regular';
+  // fonts that come from a large collection: listed after the others by default
+  if (/int10h\.org/.test(f.source || '')) f.collection = 'Ultimate Oldschool PC Font Pack';
 }
 const familles = new Set(polices.map((f) => f.family)).size;
 const glyphes = polices.reduce((s, f) => s + f.glyphs, 0);
@@ -71,6 +73,11 @@ const readme = await readFile(join(racine, 'README.md'), 'utf8').catch(() => '')
 const remplacer = (t, cle, contenu) => t.replace(new RegExp(`<!-- ${cle} -->[\\s\\S]*<!-- /${cle} -->`), `<!-- ${cle} -->\n${contenu}\n<!-- /${cle} -->`);
 let r2 = remplacer(readme, 'stats', stats);
 r2 = remplacer(r2, 'catalogue', `| Specimen | Family |\n|---|---|\n${catalogue}`);
+// thanks: every author, with their families, from the font files
+const auteurs = new Map();
+for (const [nom, vs] of parFam) { const a = vs[0].author.replace(/ \(int10h\.org\)$/, ''); if (!auteurs.has(a)) auteurs.set(a, []); auteurs.get(a).push(nom); }
+const merci = [...auteurs].sort((x, y) => x[0].localeCompare(y[0])).map(([a, fs]) => `- **${a}**: ${fs.length > 6 ? `${fs.length} families` : fs.join(', ')}`).join('\n');
+r2 = remplacer(r2, 'thanks', merci);
 if (r2 !== readme) await writeFile(join(racine, 'README.md'), r2);
 console.log(`${polices.length} fonts in ${familles} families, ${glyphes} glyphs, ${erreurs} errors`);
 process.exit(erreurs ? 1 : 0);

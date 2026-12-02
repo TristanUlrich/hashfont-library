@@ -1,0 +1,7 @@
+Unscii by viznut. From the README of https://github.com/viznut/unscii :
+
+    "Licensing: You can consider it Public Domain (or CC-0) except for the files
+    derived from or containing parts of Roman Czyborra's Unifont project
+    (unifont.hex, hex2bdf.pl, unscii-16-full.*) which fall under GPL."
+
+The fonts converted here are unscii-8, its variants and unscii-16, not unscii-16-full.

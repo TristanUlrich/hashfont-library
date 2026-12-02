@@ -1,0 +1,24 @@
+{
+  "name": "Kiosk 7x7",
+  "author": "scott0107000",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Kiosk 7x7 by scott0107000, based on Boutique Bitmap 7x7, SIL Open Font License 1.1",
+  "source": "https://github.com/scott0107000/BoutiqueBitmap7x7",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-01",
+  "tags": [
+    "small",
+    "cjk",
+    "multiscript"
+  ],
+  "added": "2026-12-01",
+  "based_on": {
+    "name": "Boutique Bitmap 7x7",
+    "author": "scott0107000",
+    "source": "https://github.com/scott0107000/BoutiqueBitmap7x7"
+  },
+  "family": "Kiosk",
+  "variant": "7x7"
+}

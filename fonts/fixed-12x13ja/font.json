@@ -1,0 +1,19 @@
+{
+  "name": "Fixed 12x13 Japanese",
+  "author": "Markus Kuhn and contributors",
+  "license": "Public domain",
+  "commercial": true,
+  "attribution": "Fixed 12x13 Japanese by Markus Kuhn and contributors, public domain",
+  "source": "https://www.cl.cam.ac.uk/~mgk25/ucs-fonts.html",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-01",
+  "tags": [
+    "terminal",
+    "cjk",
+    "multiscript"
+  ],
+  "added": "2026-12-01",
+  "family": "Fixed",
+  "variant": "12x13 Japanese"
+}
