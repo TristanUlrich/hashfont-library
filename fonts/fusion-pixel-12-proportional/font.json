@@ -1,0 +1,19 @@
+{
+  "name": "Fusion Pixel 12 Proportional",
+  "author": "TakWolf",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Fusion Pixel 12 Proportional by TakWolf, SIL Open Font License 1.1",
+  "source": "https://github.com/TakWolf/fusion-pixel-font",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-02",
+  "tags": [
+    "ui",
+    "cjk",
+    "multiscript"
+  ],
+  "added": "2026-12-02",
+  "family": "Fusion Pixel",
+  "variant": "12 px Proportional"
+}
