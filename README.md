@@ -6,7 +6,7 @@ Free pixel fonts you can use, change and ship. Every font is a readable
 and display fonts, blackletter, the fonts of old PCs, and fonts that write Japanese, Chinese,
 Korean and dozens of other scripts.
 
-**[Browse the library](https://tristanulrich.github.io/hashfont/app/#library)** · [Website](https://tristanulrich.github.io/hashfont-library/) ·
+**[Browse the library](https://tristanulrich.github.io/hashfont/app/#library)** · [Website](https://tristanulrich.github.io/hashfont-library/) · [Downloads](https://github.com/TristanUlrich/hashfont-library/releases/tag/fonts) ·
 [Catalogue](#catalogue) · [Add your font](#add-your-font) ·
 [For scripts and AI agents](#for-scripts-and-ai-agents) · [Licenses](#licenses)
 
