@@ -1,0 +1,16 @@
+{
+  "name": "Carreau Light",
+  "author": "Tristan Ulrich",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Carreau Light by Tristan Ulrich, SIL Open Font License 1.1",
+  "source": "https://github.com/TristanUlrich/hashfont",
+  "original_format": "hashfont",
+  "tags": [
+    "sans",
+    "ui"
+  ],
+  "added": "2026-12-07",
+  "family": "Carreau",
+  "variant": "Light"
+}

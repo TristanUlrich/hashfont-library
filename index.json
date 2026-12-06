@@ -1,8 +1,8 @@
 {
  "updated": "2026-12-06",
- "count": 491,
+ "count": 492,
  "families": 169,
- "glyphs": 1327938,
+ "glyphs": 1328123,
  "fonts": [
   {
    "slug": "abacus-11",
@@ -126,10 +126,10 @@
    "similar": [
     "fusion-pixel-10",
     "galmuri-7",
+    "carreau-light",
     "nf-pixels",
     "fixed-6x12",
-    "mplus-bitmap-sans-10",
-    "maruminya-12"
+    "mplus-bitmap-sans-10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -1097,6 +1097,8 @@
     "display"
    ],
    "added": "2026-12-02",
+   "family": "Carreau",
+   "variant": "Bold",
    "scripts": [
     "Latin"
    ],
@@ -1113,19 +1115,17 @@
    "x-height": 6,
    "monospace": false,
    "lowercase": true,
-   "glyphs": 155,
+   "glyphs": 170,
    "coverage": {
-    "Basic Latin": 95,
-    "French": 98,
-    "German": 97,
-    "Spanish": 97,
-    "Portuguese": 97
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
    },
    "file": "fonts/carreau/carreau.txt",
    "license_file": "fonts/carreau/LICENSE.txt",
-   "bytes": 11238,
-   "family": "Carreau",
-   "variant": "Regular",
+   "bytes": 12280,
    "similar": [
     "leggie-12b",
     "shinonome-14-bold",
@@ -1137,6 +1137,61 @@
    "italic": false,
    "weight-class": "bold",
    "width-class": "normal"
+  },
+  {
+   "slug": "carreau-light",
+   "name": "Carreau Light",
+   "author": "Tristan Ulrich",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Carreau Light by Tristan Ulrich, SIL Open Font License 1.1",
+   "source": "https://github.com/TristanUlrich/hashfont",
+   "original_format": "hashfont",
+   "tags": [
+    "sans",
+    "ui"
+   ],
+   "added": "2026-12-07",
+   "family": "Carreau",
+   "variant": "Light",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.125,
+   "width": 0.618,
+   "slant": -0.021,
+   "x-ratio": 0.75,
+   "preview": "previews/carreau-light.txt",
+   "height": 13,
+   "ascent": 11,
+   "descent": 2,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 170,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/carreau-light/carreau-light.txt",
+   "license_file": "fonts/carreau-light/LICENSE.txt",
+   "bytes": 11123,
+   "similar": [
+    "nf-pixels",
+    "ark-pixel-10",
+    "fusion-pixel-10",
+    "mplus-bitmap-sans-10",
+    "galmuri-7",
+    "pixel-code"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "condensed"
   },
   {
    "slug": "cherry-11-b",
@@ -5293,8 +5348,8 @@
     "maruminya-12",
     "galmuri-9",
     "nf-pixels",
-    "ark-pixel-10",
-    "fusion-pixel-10"
+    "carreau-light",
+    "ark-pixel-10"
    ],
    "italic": false,
    "weight-class": "light",
@@ -6324,10 +6379,10 @@
    "similar": [
     "ark-pixel-10",
     "galmuri-7",
+    "carreau-light",
     "nf-pixels",
     "fixed-6x12",
-    "mplus-bitmap-sans-10",
-    "maruminya-12"
+    "mplus-bitmap-sans-10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -6976,9 +7031,9 @@
     "ark-pixel-10",
     "fusion-pixel-10",
     "nf-pixels",
+    "carreau-light",
     "mplus-bitmap-sans-10",
-    "fixed-6x12",
-    "maruminya-12"
+    "fixed-6x12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -9461,7 +9516,7 @@
     "clean-9x15-bold",
     "limes-18-bold",
     "fixed-10x20",
-    "unifont"
+    "carreau-light"
    ],
    "italic": true,
    "weight-class": "bold",
@@ -12066,8 +12121,8 @@
     "nf-pixels",
     "scientifica",
     "mplus-bitmap-sans-10",
-    "gohufont-11",
-    "creep2"
+    "carreau-light",
+    "gohufont-11"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12986,10 +13041,10 @@
    "similar": [
     "mplus-bitmap-sans-10",
     "fixed-6x12",
+    "carreau-light",
     "ark-pixel-12-proportional",
     "fusion-pixel-12-proportional",
-    "abacus-11",
-    "tessera-11"
+    "abacus-11"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -26995,11 +27050,11 @@
    "bytes": 98382,
    "similar": [
     "creep2",
+    "carreau-light",
     "nf-pixels",
     "pixel-code",
     "mplus-bitmap-cube-6",
-    "monocraft",
-    "fixed-9x15b"
+    "monocraft"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -27059,7 +27114,7 @@
     "fixed-6x12",
     "mplus-bitmap-system-10",
     "pixel-code",
-    "ark-pixel-10"
+    "carreau-light"
    ],
    "italic": true,
    "weight-class": "bold",

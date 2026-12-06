@@ -3,14 +3,14 @@
  * with the license and a short note), written to dist/zips/. With --upload, the zips and every
  * style's TTF are sent to the GitHub release "fonts" (created if needed, files replaced),
  * where the website links to them. Run after files.mjs.
- * Usage: node tools/release.mjs [path/to/hashfont] [--upload] */
+ * Usage: node tools/release.mjs [path/to/hashfont] [--upload] [--zips-only] [--only=family-slug] */
 import { readFile, writeFile, mkdir, readdir, stat } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { deflateRawSync, deflateSync } from 'node:zlib';
 const deflateRawSyncZ = (u) => deflateSync(u, { level: 9 });
 import { execFileSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
-const outil = resolve(process.argv.find((a) => !a.startsWith('-') && a !== process.argv[0] && a !== process.argv[1]) || join(racine, '..', 'hashfont'));
+const outil = resolve(process.argv.slice(2).find((a) => !a.startsWith('-') && a !== process.argv[0] && a !== process.argv[1]) || join(racine, '..', 'hashfont'));
 const { lire } = await import(pathToFileURL(join(outil, 'core/format.js')).href);
 const M = await import(pathToFileURL(join(outil, 'core/moteurs.js')).href);
 const racine = resolve(new URL('..', import.meta.url).pathname);
@@ -36,8 +36,11 @@ const parFam = new Map();
 for (const f of index.fonts) { const k = f.family || f.name; if (!parFam.has(k)) parFam.set(k, []); parFam.get(k).push(f); }
 await mkdir(join(racine, 'dist', 'zips'), { recursive: true });
 const envois = [];
+// --only=<family-slug>: rebuild and send one family only (a new or changed font)
+const seul = process.argv.find((a) => a.startsWith('--only='))?.slice(7);
 for (const [nom, vs] of parFam) {
   const sl = slugFam(nom), fichiers = [];
+  if (seul && sl !== seul) continue;
   for (const f of vs) {
     for (const [chemin, dans] of [[`dist/${f.slug}/${f.slug}.ttf`, `${f.slug}.ttf`], [`files/${f.slug}/${f.slug}.woff2`, `web/${f.slug}.woff2`], [`dist/${f.slug}/${f.slug}.bdf`, `bdf/${f.slug}.bdf`], [f.file, `source/${f.slug}.txt`]]) {
       try { fichiers.push([`${sl}/${dans}`, await readFile(join(racine, chemin))]); } catch {}
@@ -59,7 +62,7 @@ for (const [nom, vs] of parFam) {
   envois.push(join(racine, 'dist', 'zips', sl + '.zip'));
 }
 let total = 0; for (const e of envois) total += (await stat(e)).size;
-console.log(`release: ${parFam.size} family zips and ${index.fonts.length} TTF files, ${(total / 1e6).toFixed(0)} MB`);
+console.log(`release: ${envois.filter((e) => e.endsWith(".zip")).length} family zips and ${envois.filter((e) => e.endsWith(".ttf")).length} TTF files, ${(total / 1e6).toFixed(0)} MB`);
 if (process.argv.includes('--upload')) {
   const gh = process.env.GH || 'gh', R = ['-R', 'TristanUlrich/hashfont-library'];
   try { execFileSync(gh, ['release', 'view', 'fonts', ...R], { stdio: 'ignore' }); }

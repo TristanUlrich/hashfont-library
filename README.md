@@ -13,12 +13,12 @@ Korean and dozens of other scripts.
 <img src="docs/library.png" alt="The library in hashfont, in grid view: each family's name drawn in its own font, filters by style, height, writing system, weight and width" width="100%">
 
 <!-- stats -->
-**491 fonts in 169 families, 1,327,938 glyphs**, from 5 to 64 pixels tall.
+**492 fonts in 169 families, 1,328,123 glyphs**, from 5 to 64 pixels tall.
 
 | License | Fonts |
 |---|---|
 | CC-BY-SA-4.0 | 221 |
-| OFL-1.1 | 94 |
+| OFL-1.1 | 95 |
 | HPND | 35 |
 | Public domain | 35 |
 | MIT | 22 |
@@ -236,10 +236,10 @@ balt-dev · OFL-1.1 · 10 px · 346 glyphs<br>
 
 #### Carreau
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/carreau"><img src="specimens/carreau.png" alt="Carreau, specimen" width="847"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/carreau-light"><img src="specimens/carreau.png" alt="Carreau, specimen" width="847"></a>
 
-Tristan Ulrich · OFL-1.1 · 13 px · 155 glyphs<br>
-[Carreau](fonts/carreau/)
+Tristan Ulrich · OFL-1.1 · 2 styles, 13 px · 170 glyphs<br>
+[Light](fonts/carreau-light/) · [Bold](fonts/carreau/)
 
 #### Jersey
 
@@ -436,14 +436,14 @@ Institute of Software, Academia Sinica · ISAS license · 2 styles, 16 to 24 px 
 
 #### k12x8
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/k12x8"><img src="specimens/k12x8.png" alt="k12x8, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/k12x8"><img src="specimens/k12x8.png" alt="k12x8, specimen" width="829"></a>
 
 Num Kadoma · Kadoma license · 8 px · 3,779 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
 [k12x8](fonts/k12x8/)
 
 #### k6x8
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/k6x8-gothic"><img src="specimens/k6x8.png" alt="k6x8, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/k6x8-gothic"><img src="specimens/k6x8.png" alt="k6x8, specimen" width="441"></a>
 
 Num Kadoma · Kadoma license · 2 styles, 8 px · 7,094 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
 [Gothic](fonts/k6x8-gothic/) · [Mincho](fonts/k6x8-mincho/)

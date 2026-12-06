@@ -6,6 +6,12 @@
   "attribution": "Carreau by Tristan Ulrich, SIL Open Font License 1.1",
   "source": "https://github.com/TristanUlrich/hashfont",
   "original_format": "hashfont",
-  "tags": ["bold", "sans", "display"],
-  "added": "2026-12-02"
+  "tags": [
+    "bold",
+    "sans",
+    "display"
+  ],
+  "added": "2026-12-02",
+  "family": "Carreau",
+  "variant": "Bold"
 }
