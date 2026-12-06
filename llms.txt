@@ -1,23 +1,23 @@
 # hashfont library
 
-> 488 free pixel (bitmap) fonts in 167 families, each with its original license, author and source, measured metrics and downloads (TTF, WOFF2, BDF and the hashfont text source). Every font may be used in commercial products. Part of hashfont, an open source pixel font editor: https://tristanulrich.github.io/hashfont/
+> 491 free pixel (bitmap) fonts in 169 families, each with its original license, author and source, measured metrics and downloads (TTF, WOFF2, BDF and the hashfont text source). Every font may be used in commercial products. Part of hashfont, an open source pixel font editor: https://tristanulrich.github.io/hashfont/
 
 Each font is a plain text file where every glyph is a block of `#` (pixel on) and `.` (pixel off). The machine-readable index of every font (name, author, license, height, glyph count, scripts, coverage, weight, width, look-alikes, file paths) is https://tristanulrich.github.io/hashfont-library/index.json.
 
 ## Lists
-- [Free Japanese pixel fonts](https://tristanulrich.github.io/hashfont-library/c/japanese/): 25 families
-- [Free Chinese pixel fonts](https://tristanulrich.github.io/hashfont-library/c/chinese/): 21 families
+- [Free Japanese pixel fonts](https://tristanulrich.github.io/hashfont-library/c/japanese/): 27 families
+- [Free Chinese pixel fonts](https://tristanulrich.github.io/hashfont-library/c/chinese/): 23 families
 - [Free Korean pixel fonts](https://tristanulrich.github.io/hashfont-library/c/korean/): 12 families
 - [Free Arabic pixel fonts](https://tristanulrich.github.io/hashfont-library/c/arabic/): 6 families
 - [Free Hebrew pixel fonts](https://tristanulrich.github.io/hashfont-library/c/hebrew/): 29 families
 - [Free Thai pixel fonts](https://tristanulrich.github.io/hashfont-library/c/thai/): 6 families
 - [Free Devanagari pixel fonts](https://tristanulrich.github.io/hashfont-library/c/devanagari/): 3 families
-- [Free Cyrillic pixel fonts](https://tristanulrich.github.io/hashfont-library/c/cyrillic/): 54 families
-- [Free Greek pixel fonts](https://tristanulrich.github.io/hashfont-library/c/greek/): 56 families
+- [Free Cyrillic pixel fonts](https://tristanulrich.github.io/hashfont-library/c/cyrillic/): 56 families
+- [Free Greek pixel fonts](https://tristanulrich.github.io/hashfont-library/c/greek/): 58 families
 - [Free monospace pixel fonts for terminals and code](https://tristanulrich.github.io/hashfont-library/c/monospace/): 22 families
 - [Free pixel fonts for games](https://tristanulrich.github.io/hashfont-library/c/games/): 15 families
 - [Free old PC fonts: DOS, CGA, EGA and VGA bitmap fonts](https://tristanulrich.github.io/hashfont-library/c/old-pc/): 103 families
-- [Free tiny pixel fonts, 8 pixels tall or less](https://tristanulrich.github.io/hashfont-library/c/tiny/): 70 families
+- [Free tiny pixel fonts, 8 pixels tall or less](https://tristanulrich.github.io/hashfont-library/c/tiny/): 72 families
 - [Free bold pixel fonts](https://tristanulrich.github.io/hashfont-library/c/bold/): 87 families
 - [Free proportional pixel fonts](https://tristanulrich.github.io/hashfont-library/c/proportional/): 24 families
 - [Free blackletter pixel fonts](https://tristanulrich.github.io/hashfont-library/c/blackletter/): 2 families
@@ -51,7 +51,9 @@ Each font is a plain text file where every glyph is a block of `#` (pixel on) an
 - [Jacquard](https://tristanulrich.github.io/hashfont-library/f/jacquard/): Sarah Cadigan-Fried, OFL-1.1, 21 to 43 px, Latin and Latin Extended
 - [Jacquarda Bastarda 9](https://tristanulrich.github.io/hashfont-library/f/jacquarda-bastarda-9/): Sarah Cadigan-Fried, OFL-1.1, 17 px, Latin and Latin Extended
 - [Jersey](https://tristanulrich.github.io/hashfont-library/f/jersey/): Sarah Cadigan-Fried, OFL-1.1, 20 to 43 px, Latin and Latin Extended
-- [k8x12](https://tristanulrich.github.io/hashfont-library/f/k8x12/): Num Kadoma, k8x12 license, 12 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [k12x8](https://tristanulrich.github.io/hashfont-library/f/k12x8/): Num Kadoma, Kadoma license, 8 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [k6x8](https://tristanulrich.github.io/hashfont-library/f/k6x8/): Num Kadoma, Kadoma license, 8 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [k8x12](https://tristanulrich.github.io/hashfont-library/f/k8x12/): Num Kadoma, Kadoma license, 12 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
 - [Kiosk](https://tristanulrich.github.io/hashfont-library/f/kiosk/): scott0107000, OFL-1.1, 14 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Japanese kana and Chinese characters
 - [Kirsch](https://tristanulrich.github.io/hashfont-library/f/kirsch/): molarmanful, OFL-1.1, 16 px, Latin, Latin Extended, Greek and Cyrillic
 - [Leggie](https://tristanulrich.github.io/hashfont-library/f/leggie/): Wiktor Kerr, CC-BY-4.0, 12 to 24 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian

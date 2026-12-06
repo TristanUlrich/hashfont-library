@@ -1,0 +1,18 @@
+{
+  "name": "k12x8",
+  "author": "Num Kadoma",
+  "license": "Kadoma license",
+  "commercial": true,
+  "attribution": "k12x8 by Num Kadoma, Kadoma license",
+  "source": "https://littlelimit.net/k12x8.htm",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-06",
+  "tags": [
+    "cjk",
+    "small"
+  ],
+  "added": "2026-12-06",
+  "family": "k12x8",
+  "variant": "Regular"
+}

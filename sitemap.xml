@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://tristanulrich.github.io/hashfont-library/</loc><lastmod>2026-12-02</lastmod></url>
-<url><loc>https://tristanulrich.github.io/hashfont-library/c/japanese/</loc><lastmod>2026-12-02</lastmod></url>
-<url><loc>https://tristanulrich.github.io/hashfont-library/c/chinese/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/c/japanese/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/c/chinese/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/korean/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/arabic/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/hebrew/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/thai/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/devanagari/</loc><lastmod>2026-12-02</lastmod></url>
-<url><loc>https://tristanulrich.github.io/hashfont-library/c/cyrillic/</loc><lastmod>2026-12-02</lastmod></url>
-<url><loc>https://tristanulrich.github.io/hashfont-library/c/greek/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/c/cyrillic/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/c/greek/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/monospace/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/games/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/old-pc/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://tristanulrich.github.io/hashfont-library/c/tiny/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/c/tiny/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/bold/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/proportional/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/blackletter/</loc><lastmod>2026-12-01</lastmod></url>
@@ -45,6 +45,8 @@
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/jacquard/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/jacquarda-bastarda-9/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/jersey/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/f/k12x8/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/f/k6x8/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/k8x12/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/kiosk/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/kirsch/</loc><lastmod>2026-12-02</lastmod></url>

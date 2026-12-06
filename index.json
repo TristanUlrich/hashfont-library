@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03",
- "count": 488,
- "families": 167,
- "glyphs": 1309971,
+ "updated": "2026-12-06",
+ "count": 491,
+ "families": 169,
+ "glyphs": 1327938,
  "fonts": [
   {
    "slug": "abacus-11",
@@ -5030,11 +5030,11 @@
    "bytes": 87963,
    "similar": [
     "spleen-5x8",
+    "k12x8",
     "px437-portfolio-6x8",
     "px437-tsengeva-132-6x8",
     "gohufont-11",
-    "matrix-light-8x6",
-    "galmuri-mono-9"
+    "matrix-light-8x6"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -8075,12 +8075,200 @@
    "width-class": "normal"
   },
   {
+   "slug": "k12x8",
+   "name": "k12x8",
+   "author": "Num Kadoma",
+   "license": "Kadoma license",
+   "commercial": true,
+   "attribution": "k12x8 by Num Kadoma, Kadoma license",
+   "source": "https://littlelimit.net/k12x8.htm",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-06",
+   "tags": [
+    "cjk",
+    "small"
+   ],
+   "added": "2026-12-06",
+   "family": "k12x8",
+   "variant": "Regular",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters",
+    "Box drawing"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 0.857,
+   "slant": -0.013,
+   "x-ratio": 0.714,
+   "preview": "previews/k12x8.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 3779,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 60,
+    "German": 87,
+    "Spanish": 76,
+    "Portuguese": 68
+   },
+   "file": "fonts/k12x8/k12x8.txt",
+   "license_file": "fonts/k12x8/LICENSE.txt",
+   "bytes": 407621,
+   "similar": [
+    "px437-portfolio-6x8",
+    "px437-tsengeva-132-6x8",
+    "matrix-light-8x6",
+    "spleen-5x8",
+    "fixed-6x10",
+    "limes-12"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "k6x8-gothic",
+   "name": "k6x8 Gothic",
+   "author": "Num Kadoma",
+   "license": "Kadoma license",
+   "commercial": true,
+   "attribution": "k6x8 Gothic by Num Kadoma, Kadoma license",
+   "source": "https://littlelimit.net/k6x8.htm",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-06",
+   "tags": [
+    "cjk",
+    "small",
+    "monospace"
+   ],
+   "added": "2026-12-06",
+   "family": "k6x8",
+   "variant": "Gothic",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters",
+    "Box drawing"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 0.429,
+   "slant": -0.013,
+   "x-ratio": 0.714,
+   "preview": "previews/k6x8-gothic.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 7094,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 60,
+    "German": 87,
+    "Spanish": 76,
+    "Portuguese": 68
+   },
+   "file": "fonts/k6x8-gothic/k6x8-gothic.txt",
+   "license_file": "fonts/k6x8-gothic/LICENSE.txt",
+   "bytes": 435801,
+   "similar": [
+    "shinonome-12-bold",
+    "px437-master-512-bold",
+    "px437-acm-vga-8x8",
+    "clean-8x8-bold",
+    "x8y12pxdenkichip",
+    "fixed-6x13b"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "k6x8-mincho",
+   "name": "k6x8 Mincho",
+   "author": "Num Kadoma",
+   "license": "Kadoma license",
+   "commercial": true,
+   "attribution": "k6x8 Mincho by Num Kadoma, Kadoma license",
+   "source": "https://littlelimit.net/k6x8.htm",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-06",
+   "tags": [
+    "cjk",
+    "small",
+    "monospace"
+   ],
+   "added": "2026-12-06",
+   "family": "k6x8",
+   "variant": "Mincho",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters",
+    "Box drawing"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 0.429,
+   "slant": -0.013,
+   "x-ratio": 0.714,
+   "preview": "previews/k6x8-mincho.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 7094,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 60,
+    "German": 87,
+    "Spanish": 76,
+    "Portuguese": 68
+   },
+   "file": "fonts/k6x8-mincho/k6x8-mincho.txt",
+   "license_file": "fonts/k6x8-mincho/LICENSE.txt",
+   "bytes": 435801,
+   "similar": [
+    "shinonome-12-bold",
+    "px437-master-512-bold",
+    "px437-acm-vga-8x8",
+    "clean-8x8-bold",
+    "x8y12pxdenkichip",
+    "fixed-6x13b"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "condensed"
+  },
+  {
    "slug": "k8x12",
    "name": "k8x12",
    "author": "Num Kadoma",
-   "license": "k8x12 license",
+   "license": "Kadoma license",
    "commercial": true,
-   "attribution": "k8x12 by Num Kadoma, k8x12 license",
+   "attribution": "k8x12 by Num Kadoma, Kadoma license",
    "source": "https://littlelimit.net/k8x12.htm",
    "original_format": "BDF",
    "reserved_font_name": false,
@@ -8123,7 +8311,7 @@
    },
    "file": "fonts/k8x12/k8x12.txt",
    "license_file": "fonts/k8x12/LICENSE.txt",
-   "bytes": 809082,
+   "bytes": 809084,
    "similar": [
     "misaki-gothic-2nd",
     "fusion-pixel-8",
@@ -8140,9 +8328,9 @@
    "slug": "k8x12l",
    "name": "k8x12L",
    "author": "Num Kadoma",
-   "license": "k8x12 license",
+   "license": "Kadoma license",
    "commercial": true,
-   "attribution": "k8x12L by Num Kadoma, k8x12 license",
+   "attribution": "k8x12L by Num Kadoma, Kadoma license",
    "source": "https://littlelimit.net/k8x12.htm",
    "original_format": "BDF",
    "reserved_font_name": false,
@@ -8185,7 +8373,7 @@
    },
    "file": "fonts/k8x12l/k8x12l.txt",
    "license_file": "fonts/k8x12l/LICENSE.txt",
-   "bytes": 809084,
+   "bytes": 809086,
    "similar": [
     "misaki-gothic-2nd",
     "fusion-pixel-8",
@@ -8202,9 +8390,9 @@
    "slug": "k8x12s",
    "name": "k8x12S",
    "author": "Num Kadoma",
-   "license": "k8x12 license",
+   "license": "Kadoma license",
    "commercial": true,
-   "attribution": "k8x12S by Num Kadoma, k8x12 license",
+   "attribution": "k8x12S by Num Kadoma, Kadoma license",
    "source": "https://littlelimit.net/k8x12.htm",
    "original_format": "BDF",
    "reserved_font_name": false,
@@ -8247,7 +8435,7 @@
    },
    "file": "fonts/k8x12s/k8x12s.txt",
    "license_file": "fonts/k8x12s/LICENSE.txt",
-   "bytes": 809084,
+   "bytes": 809086,
    "similar": [
     "galmuri-mono-7",
     "pxplus-toshibasat-9x14",
@@ -10946,10 +11134,10 @@
    "similar": [
     "px437-everexme-5x8",
     "px437-portfolio-6x8",
+    "k12x8",
     "spleen-5x8",
     "shinonome-12",
-    "fixed-8x13b",
-    "limes-12"
+    "fixed-8x13b"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -11127,7 +11315,7 @@
     "px437-itt-xtra",
     "px437-phoenix-bios",
     "fixed-4x6",
-    "clean-4x6"
+    "k12x8"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -11244,10 +11432,10 @@
    "similar": [
     "px437-everexme-5x8",
     "px437-portfolio-6x8",
+    "k12x8",
     "spleen-5x8",
     "gohufont-11",
-    "fixed-6x10",
-    "shinonome-12"
+    "fixed-6x10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -16990,10 +17178,10 @@
    "similar": [
     "matrix-light-8x6",
     "px437-portfolio-6x8",
+    "k12x8",
     "px437-tsengeva-132-6x8",
     "px437-sharp-pc3k-alt",
-    "gohufont-11",
-    "px437-phoenix-bios"
+    "gohufont-11"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -20531,12 +20719,12 @@
    "bytes": 15846,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "k12x8",
     "px437-tsengeva-132-6x8",
     "matrix-light-8x6",
     "px437-everexme-5x8",
     "px437-sharp-pc3k-alt",
-    "spleen-5x8",
-    "pxplus-toshibasat-8x8"
+    "spleen-5x8"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -23304,12 +23492,12 @@
    "bytes": 15852,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "k12x8",
     "px437-portfolio-6x8",
     "matrix-light-8x6",
     "px437-everexme-5x8",
     "px437-phoenix-bios",
-    "px437-kaypro2k-g",
-    "pxplus-toshibasat-8x8"
+    "px437-kaypro2k-g"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -28015,10 +28203,10 @@
    "similar": [
     "limes-12",
     "fixed-5x8",
+    "k12x8",
     "px437-portfolio-6x8",
     "matrix-light-8x6",
-    "galmuri-mono-9",
-    "px437-tsengeva-132-6x8"
+    "galmuri-mono-9"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -28658,8 +28846,8 @@
     "px437-master-512",
     "x8y12pxdenkichip",
     "fixed-8x13b",
-    "curie-bold",
-    "gohufont-11b"
+    "k12x8",
+    "curie-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -28923,7 +29111,7 @@
     "x8y12pxdenkichip",
     "fixed-7x14b",
     "curie-bold",
-    "gohufont-11b"
+    "k12x8"
    ],
    "italic": false,
    "weight-class": "regular",

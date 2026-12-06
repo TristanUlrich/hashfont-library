@@ -13,7 +13,7 @@ Korean and dozens of other scripts.
 <img src="docs/library.png" alt="The library in hashfont, in grid view: each family's name drawn in its own font, filters by style, height, writing system, weight and width" width="100%">
 
 <!-- stats -->
-**488 fonts in 167 families, 1,309,971 glyphs**, from 5 to 64 pixels tall.
+**491 fonts in 169 families, 1,327,938 glyphs**, from 5 to 64 pixels tall.
 
 | License | Fonts |
 |---|---|
@@ -27,15 +27,15 @@ Korean and dozens of other scripts.
 | Baekmuk license | 11 |
 | M+ License | 11 |
 | CC0-1.0 | 9 |
+| Kadoma license | 6 |
 | BSD-2-Clause | 6 |
 | 0BSD | 4 |
 | WTFPL | 4 |
 | BSD-3-Clause | 3 |
 | ISAS license | 3 |
-| k8x12 license | 3 |
 | LicenseRef-Misaki | 3 |
 
-Writing systems (families): Latin 167, Greek 56, Cyrillic 54, Latin Extended 47, Box drawing 31, Hebrew 29, Japanese kana 25, Chinese characters 21, Braille 20, Korean 12, Armenian 9, Georgian 7, Arabic 6, Thai 6, Devanagari 3.
+Writing systems (families): Latin 169, Greek 58, Cyrillic 56, Latin Extended 47, Box drawing 33, Hebrew 29, Japanese kana 27, Chinese characters 23, Braille 20, Korean 12, Armenian 9, Georgian 7, Arabic 6, Thai 6, Devanagari 3.
 <!-- /stats -->
 
 ## Use a font
@@ -95,7 +95,7 @@ commercial use"), read it, change a few glyphs in the text and check the result 
 <!-- catalogue -->
 Click a specimen to open the font's page in hashfont.
 
-[Terminal and code](#terminal-and-code-18-families) · [Game, display and interface](#game-display-and-interface-12-families) · [Blackletter](#blackletter-2-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-29-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
+[Terminal and code](#terminal-and-code-18-families) · [Game, display and interface](#game-display-and-interface-12-families) · [Blackletter](#blackletter-2-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-31-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
 
 ### Terminal and code (18 families)
 
@@ -327,7 +327,7 @@ Sarah Cadigan-Fried · OFL-1.1 · 2 styles, 21 to 43 px · 329 glyphs<br>
 Sarah Cadigan-Fried · OFL-1.1 · 17 px · 329 glyphs<br>
 [Jacquarda Bastarda 9](fonts/jacquarda-bastarda-9/)
 
-### Japanese, Chinese and Korean (29 families)
+### Japanese, Chinese and Korean (31 families)
 
 #### Abacus 11
 
@@ -434,11 +434,25 @@ Institute of Software, Academia Sinica · ISAS license · 16 px · 7,445 glyphs 
 Institute of Software, Academia Sinica · ISAS license · 2 styles, 16 to 24 px · 7,445 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
 [16 px](fonts/gb-song-16/) · [24 px](fonts/gb-song-24/)
 
+#### k12x8
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/k12x8"><img src="specimens/k12x8.png" alt="k12x8, specimen" width="800"></a>
+
+Num Kadoma · Kadoma license · 8 px · 3,779 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
+[k12x8](fonts/k12x8/)
+
+#### k6x8
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/k6x8-gothic"><img src="specimens/k6x8.png" alt="k6x8, specimen" width="800"></a>
+
+Num Kadoma · Kadoma license · 2 styles, 8 px · 7,094 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
+[Gothic](fonts/k6x8-gothic/) · [Mincho](fonts/k6x8-mincho/)
+
 #### k8x12
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/k8x12"><img src="specimens/k8x12.png" alt="k8x12, specimen" width="422"></a>
 
-Num Kadoma · k8x12 license · 3 styles, 12 px · 7,168 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
+Num Kadoma · Kadoma license · 3 styles, 12 px · 7,168 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
 [Regular](fonts/k8x12/) · [L](fonts/k8x12l/) · [S](fonts/k8x12s/)
 
 #### Kiosk
@@ -1372,7 +1386,7 @@ To every author whose work is here:
 - **Markus Kuhn and contributors**: Fixed
 - **Mohammad Darvishi**: Unixel
 - **molarmanful**: Kirsch
-- **Num Kadoma**: k8x12, Misaki
+- **Num Kadoma**: k12x8, k6x8, k8x12, Misaki
 - **Qwerasd**: Pixel Code
 - **Rebecca Bettencourt (Kreative Software)**: Fairfax
 - **Roman Czyborra, Paul Hardy and contributors**: Unifont

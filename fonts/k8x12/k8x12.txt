@@ -1,9 +1,9 @@
 // k8x12, imported from BDF
-// Converted to the hashfont format on 2026-12-02 from https://littlelimit.net/k8x12.htm. Original license: k8x12 license, see LICENSE.txt.
+// Converted to the hashfont format on 2026-12-02 from https://littlelimit.net/k8x12.htm. Original license: Kadoma license, see LICENSE.txt.
 
 name        k8x12
 author      Num Kadoma
-license     k8x12 license
+license     Kadoma license
 ascent      10
 descent     2
 cap-height  9

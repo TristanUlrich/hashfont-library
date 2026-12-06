@@ -64,6 +64,8 @@ if (process.argv.includes('--upload')) {
   const gh = process.env.GH || 'gh', R = ['-R', 'TristanUlrich/hashfont-library'];
   try { execFileSync(gh, ['release', 'view', 'fonts', ...R], { stdio: 'ignore' }); }
   catch { execFileSync(gh, ['release', 'create', 'fonts', ...R, '--title', 'Font files', '--notes', 'Every font of the library as TTF, and every family as a zip (TTF, WOFF2, BDF, text source and license). Updated with the library; the website links here.'], { stdio: 'inherit' }); }
+  // --zips-only: the TTF files did not change, send only the family zips
+  if (process.argv.includes('--zips-only')) envois.splice(0, envois.length, ...envois.filter((e) => e.endsWith('.zip')));
   for (let i = 0; i < envois.length; i += 40) execFileSync(gh, ['release', 'upload', 'fonts', ...R, '--clobber', ...envois.slice(i, i + 40)], { stdio: 'inherit' });
   console.log('uploaded');
 }

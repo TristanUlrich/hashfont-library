@@ -2,7 +2,7 @@
 
 name        k8x12S
 author      Num Kadoma
-license     k8x12 license
+license     Kadoma license
 ascent      10
 descent     2
 cap-height  7
