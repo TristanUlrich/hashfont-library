@@ -87,10 +87,10 @@ img.spec{display:block;max-width:100%;height:auto;margin:14px 0;image-rendering:
 .cats{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 6px;padding:0;list-style:none}.cats a{display:inline-block;padding:6px 12px;border-radius:99px;background:var(--doux);text-decoration:none;font-size:14px}
 .glyphes{font-size:var(--t);line-height:1.3;word-break:break-all;letter-spacing:.15em;background:var(--doux);padding:14px;border-radius:10px}
 code,pre{font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}code{background:var(--doux);padding:1px 6px;border-radius:5px}pre{background:var(--doux);padding:14px;border-radius:10px;overflow-x:auto}
-dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0}dt{color:var(--gris)}dd{margin:0}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 18px;margin:0}dt{color:var(--gris)}dd{margin:0;overflow-wrap:anywhere}
 footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-size:14px;color:var(--gris)}footer a{color:var(--gris)}`;
 const page = ({ titre, description, chemin, image, corps, jsonld = [], head = '' }) => `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${E(titre)}</title><meta name="description" content="${E(description)}"><link rel="canonical" href="${E(SITE + chemin)}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="hashfont library"><meta property="og:title" content="${E(titre)}"><meta property="og:description" content="${E(description)}">
 <meta property="og:url" content="${E(SITE + chemin)}">${image ? `<meta property="og:image" content="${E(image)}"><meta name="twitter:card" content="summary_large_image">` : ''}
@@ -99,7 +99,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify({ '@con
 <style>${CSS}</style>${head}</head><body><main>
 <nav class="top" aria-label="Site"><a class="moi" href="${SITE}">hashfont library</a><a href="${SITE}#by-writing-system">Writing systems</a><a href="${SITE}#by-use">Uses</a><a href="${APP}#library">Browse in the editor</a><a href="${REPO}">GitHub</a></nav>
 ${corps}
-<footer><p>${nb(index.count)} free pixel fonts in ${familles.length} families, each kept with its original license and a link to its source. Every font is a <a href="https://github.com/TristanUlrich/hashfont/blob/main/docs/FORMAT.md">hashfont text file</a> that you can open and change in <a href="${OUTIL}">hashfont</a>, the pixel font editor. <a href="${REPO}/blob/main/CONTRIBUTING.md">Add your font</a> · <a href="${SITE}index.json">index.json</a> · <a href="${SITE}llms.txt">llms.txt</a></p></footer>
+<footer><p>${nb(index.count)} free pixel fonts in ${familles.length} families, each kept with its original license and a link to its source. Every font is a <a href="https://github.com/TristanUlrich/hashfont/blob/main/docs/FORMAT.md">hashfont text file</a> that you can open and change in <a href="${OUTIL}">hashfont</a>, the pixel font editor. <a href="${REPO}/blob/main/CONTRIBUTING.md">Add your font</a> · <a href="${SITE}index.json">index.json</a> · <a href="${SITE}llms.txt">llms.txt</a> · <a href="https://tristanulrich.github.io/hashfont/legal.html">Legal notice and privacy</a></p></footer>
 </main></body></html>`;
 const fil = (etapes) => ({ '@type': 'BreadcrumbList', itemListElement: etapes.map(([nom, u], i) => ({ '@type': 'ListItem', position: i + 1, name: nom, item: SITE + u })) });
 const filHtml = (etapes) => `<nav class="fil" aria-label="Breadcrumb">${etapes.map(([nom, u], i) => (i < etapes.length - 1 ? `<a href="${SITE + u}">${E(nom)}</a> › ` : E(nom))).join('')}</nav>`;
@@ -153,7 +153,7 @@ for (const F of familles) {
 <h1>${E(nom)}</h1>
 <p class="lead">${E(presentation(F))}</p>
 <img class="spec" src="../../specimens/${sl}.png" alt="${E(nom)} pixel font specimen: its name, a pangram and its digits drawn in the font" width="${Math.round(w / 2)}" height="${Math.round(h / 2)}">
-<div class="actions"><a class="plein" href="${APP}#font/${E(f.slug)}">Try it with your own text</a>${zipT ? `<a href="${DL}${sl}.zip">${vs.length > 1 ? `Download all ${vs.length} styles` : 'Download'} (.zip, ${ko(zipT)})</a>` : ''}<a href="${APP}#font/${E(f.slug)}">Open in the editor</a>${url(f.source) ? `<a href="${E(f.source)}" rel="noopener">Original release</a>` : ''}</div>
+<div class="actions"><a class="plein" href="${APP}#font/${E(f.slug)}">Try it with your own text</a>${zipT ? `<a href="${DL}${sl}.zip">${vs.length > 1 ? `Download all ${vs.length} styles` : 'Download'} (.zip, ${ko(zipT)})</a>` : ''}<a href="${APP}#font/${E(f.slug)}">Open in the editor</a>${url(f.source) ? `<a href="${E(f.source)}" rel="nofollow noopener ugc">Original release</a>` : ''}</div>
 ${vif ? `<h2>Live sample</h2><p class="meta">Real text in ${E(f.name)}, at ${echelle}× its size so every pixel stays square. Select it, copy it.</p>${essais.map((t) => `<p class="vif" lang="${/[ぁ-ゟ]/.test(t) ? 'ja' : /[가-힣]/.test(t) ? 'ko' : /[一-鿿]/.test(t) ? 'zh' : /[؀-ۿ]/.test(t) ? 'ar' : /[֐-׿]/.test(t) ? 'he' : 'en'}"${/[؀-ۿ֐-׿]/.test(t) ? ' dir="rtl"' : ''} style="font-family:'${E(f.slug)}',monospace;font-size:${f.height * echelle}px">${E(t)}</p>`).join('')}
 ${latinOk ? `<p class="glyphes vif" style="font-family:'${E(f.slug)}',monospace;--t:${f.height * Math.max(1, echelle - (echelle > 2 ? 1 : 0))}px">${E(latin)}</p>` : ''}` : ''}
 <h2>Styles and downloads</h2>
@@ -195,11 +195,11 @@ display.print("Hello");</pre>
 }</pre>
 <h2>License</h2>
 <dl><dt>License</dt><dd>${SPDX[f.license] ? `<a href="${SPDX[f.license]}" rel="license">${E(f.license)}</a>` : E(f.license)}, <a href="../../${E(f.license_file)}">full text</a></dd>
-<dt>Commercial use</dt><dd>${f.commercial ? 'Yes, including in products you sell' : 'Check the license first'}</dd>
+<dt>Commercial use</dt><dd>${f.commercial ? 'Yes, in work you sell; check the license before selling the font itself' : 'Check the license first'}</dd>
 <dt>Credit line</dt><dd><code>${E(f.attribution || `${f.name} by ${f.author}`)}</code></dd>
 <dt>Author</dt><dd>${E(f.author)}</dd>
-${f.based_on ? `<dt>Based on</dt><dd>${url(f.based_on.source) ? `<a href="${E(f.based_on.source)}" rel="noopener">${E(f.based_on.name)}</a>` : E(f.based_on.name)} by ${E(f.based_on.author)}, renamed as its license asks</dd>` : ''}
-<dt>Source</dt><dd>${url(f.source) ? `<a href="${E(f.source)}" rel="noopener">${E(f.source.replace(/^https:\/\//, ''))}</a>` : 'see the license file'}, converted from ${E(f.original_format || 'the original')} on ${E(f.converted || f.added || '')}</dd></dl>
+${f.based_on ? `<dt>Based on</dt><dd>${url(f.based_on.source) ? `<a href="${E(f.based_on.source)}" rel="nofollow noopener ugc">${E(f.based_on.name)}</a>` : E(f.based_on.name)} by ${E(f.based_on.author)}, renamed as its license asks</dd>` : ''}
+<dt>Source</dt><dd>${url(f.source) ? `<a href="${E(f.source)}" rel="nofollow noopener ugc">${E(f.source.replace(/^https:\/\//, ''))}</a>` : 'see the license file'}, converted from ${E(f.original_format || 'the original')} on ${E(f.converted || f.added || '')}</dd></dl>
 ${proches.length ? `<h2>Fonts that look like ${E(nom)}</h2><p class="meta">Found by comparing the shapes of their letters, pixel by pixel.</p>${proches.map((P) => carte(P, '../../')).join('\n')}` : ''}
 ${cats.length ? `<h2>In these lists</h2><ul class="cats">${cats.map((c) => `<li><a href="../../c/${c.slug}/">${E(c.court)}</a></li>`).join('')}</ul>` : ''}`;
   const head = vif ? `<link rel="preload" href="../../files/${f.slug}/${f.slug}.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:'${f.slug.replace(/'/g, '')}';src:url("../../files/${f.slug}/${f.slug}.woff2") format("woff2");font-display:swap}</style>` : '';

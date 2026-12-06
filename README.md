@@ -1317,16 +1317,24 @@ Without them, names that differ only by a size or by "Bold" are grouped.
 `index.json`, the light files in `previews/` and the numbers and catalogue of this page.
 `tools/specimens.mjs` draws the images in `specimens/`.
 
+## Removal on request
+
+If you are the author of a font here and want it corrected or removed, open an issue or send a
+[private report](https://github.com/TristanUlrich/hashfont-library/security/advisories/new).
+The font is taken offline within seven days while we check, and you get an answer either way.
+
 ## Licenses
 
-Every font here allows redistribution and modification, and every one may be used in a
-product you sell. What each license asks:
+Every font here allows redistribution and modification, and every one may be used in work
+you sell (a game, an app, a product). Several licenses, the OFL first, forbid selling a font
+on its own. What each license asks:
 
 - **SIL Open Font License (OFL-1.1)**: keep the copyright and the license with the font. A
-  changed version stays under the OFL, and may not use a Reserved Font Name. Five families here
-  declare one, so their converted versions carry a new name and their `font.json` says which
-  font they come from: Limes (from Terminus Font), Coin Slot (Press Start 2P), Moja
-  (NeoDunggeunmo), Kiosk (Boutique Bitmap), Tessera 11 (Cubic 11).
+  changed version stays under the OFL, and may not use a Reserved Font Name. Seven families here
+  come from fonts that declare one, so their converted versions carry a new name and their
+  `font.json` says which font they come from: Limes (from Terminus Font), Coin Slot (Press
+  Start 2P), Moeum and Moja (Neo Dunggeunmo), Kiosk (Boutique Bitmap), Abacus 11 and
+  Tessera 11 (Cubic 11).
 - **MIT, BSD-2-Clause**: keep the copyright notice and the license.
 - **CC BY 4.0**: credit the author (the `attribution` line) and say that you changed it.
 - **CC BY-SA 4.0**: the same, and a changed version of the font stays under CC BY-SA. Text

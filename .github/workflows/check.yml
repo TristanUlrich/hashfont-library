@@ -26,6 +26,13 @@ jobs:
             echo "$bad"
             exit 1
           fi
+          # a symbolic link would make the tools read a file outside the repository
+          links=$(git diff --raw "$BASE" HEAD | awk '$2 == "120000" { print $6 }')
+          if [ -n "$links" ]; then
+            echo "Symbolic links are not accepted:"
+            echo "$links"
+            exit 1
+          fi
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           repository: TristanUlrich/hashfont
