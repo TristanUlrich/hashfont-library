@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>x8y12pxDenkiChip</h1>
 <p class="lead">x8y12pxDenkiChip is a free proportional pixel font by hicchicc, 12 pixels tall. Besides Latin, it writes Japanese kana and Chinese characters, with 3,453 glyphs in its largest style. Measured on its pixels, it has stems 2 pixels thick, a bold weight and a condensed width. It is released under the OFL-1.1 license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/x8y12pxdenkichip.png" alt="x8y12pxDenkiChip pixel font specimen: its name, a pangram and its digits drawn in the font" width="597" height="247">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/x8y12pxdenkichip">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/x8y12pxdenkichip.zip">Download (.zip, 379 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/x8y12pxdenkichip">Open in the editor</a><a href="https://github.com/hicchicc/x8y12pxDenkiChip" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/x8y12pxdenkichip">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/x8y12pxdenkichip.zip">Download (.zip, 483 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/x8y12pxdenkichip">Open in the editor</a><a href="https://github.com/hicchicc/x8y12pxDenkiChip" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in x8y12pxDenkiChip, at 3× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'x8y12pxdenkichip',monospace;font-size:36px">Sphinx of black quartz, judge my vow.</p><p class="vif" lang="ja" style="font-family:'x8y12pxdenkichip',monospace;font-size:36px">いろはにほへと ちりぬるを</p><p class="vif" lang="zh" style="font-family:'x8y12pxdenkichip',monospace;font-size:36px">我能吞下玻璃而不伤身体</p>
 <p class="glyphes vif" style="font-family:'x8y12pxdenkichip',monospace;--t:24px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -41,8 +41,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Japanese kana and Chinese characters.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>64%</td></tr><tr><td>German</td><td>89%</td></tr><tr><td>Spanish</td><td>76%</td></tr><tr><td>Portuguese</td><td>68%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 12, 24 or 36 pixels for x8y12pxDenkiChip.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has x8y12pxDenkiChip ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 12, 24 or 36 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/x8y12pxdenkichip.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 12.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("x8y12pxdenkichip.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('x8y12pxdenkichip', 'x8y12pxdenkichip_0.png', 'x8y12pxdenkichip.xml');
+this.add.bitmapText(8, 8, 'x8y12pxdenkichip', 'Hello', 12);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "x8y12pxdenkichip.h"   // from arduino/ in the .zip
+display.setFont(&amp;x8y12pxDenkiChip12);
+display.setCursor(0, 11);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font x8y12pxdenkichip.ttf --size 12 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "x8y12pxDenkiChip";
   src: url("x8y12pxdenkichip.woff2") format("woff2");

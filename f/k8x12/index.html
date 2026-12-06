@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>k8x12</h1>
 <p class="lead">k8x12 is a free monospace pixel font by Num Kadoma, in 3 styles, 12 pixels tall. Besides Latin, it writes Greek, Cyrillic, Japanese kana and Chinese characters, with 7,168 glyphs in its largest style. Measured on its pixels, the Regular style has stems 1 pixel thick, a light weight and a condensed width. It is released under the k8x12 license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/k8x12.png" alt="k8x12 pixel font specimen: its name, a pangram and its digits drawn in the font" width="422" height="253">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/k8x12">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/k8x12.zip">Download all 3 styles (.zip, 2.3 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/k8x12">Open in the editor</a><a href="https://littlelimit.net/k8x12.htm" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/k8x12">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/k8x12.zip">Download all 3 styles (.zip, 2.9 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/k8x12">Open in the editor</a><a href="https://littlelimit.net/k8x12.htm" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in k8x12, at 3× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'k8x12',monospace;font-size:36px">Sphinx of black quartz, judge my vow.</p><p class="vif" lang="en" style="font-family:'k8x12',monospace;font-size:36px">Ξεσκεπάζω την ψυχοφθόρα βδελυγμία</p><p class="vif" lang="en" style="font-family:'k8x12',monospace;font-size:36px">Съешь же ещё этих мягких булок</p>
 <p class="glyphes vif" style="font-family:'k8x12',monospace;--t:24px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -43,8 +43,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Greek, Cyrillic, Japanese kana, Chinese characters and Box drawing.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>60%</td></tr><tr><td>German</td><td>87%</td></tr><tr><td>Spanish</td><td>76%</td></tr><tr><td>Portuguese</td><td>68%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 12, 24 or 36 pixels for k8x12.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has k8x12 ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 12, 24 or 36 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/k8x12.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 12.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("k8x12.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('k8x12', 'k8x12_0.png', 'k8x12.xml');
+this.add.bitmapText(8, 8, 'k8x12', 'Hello', 12);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "k8x12.h"   // from arduino/ in the .zip
+display.setFont(&amp;k8x12);
+display.setCursor(0, 10);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font k8x12.ttf --size 12 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "k8x12";
   src: url("k8x12.woff2") format("woff2");

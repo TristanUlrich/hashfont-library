@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Jersey</h1>
 <p class="lead">Jersey is a free proportional pixel font by Sarah Cadigan-Fried, in 4 styles, from 20 to 43 pixels tall. It draws 330 glyphs, enough for French, German, Spanish and Portuguese. Measured on its pixels, the 10 style has stems 2 pixels thick, a bold weight and a normal width. It is released under the OFL-1.1 license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/jersey.png" alt="Jersey pixel font specimen: its name, a pangram and its digits drawn in the font" width="670" height="276">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/jersey-10">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/jersey.zip">Download all 4 styles (.zip, 126 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/jersey-10">Open in the editor</a><a href="https://github.com/google/fonts/tree/main/ofl/jersey10" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/jersey-10">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/jersey.zip">Download all 4 styles (.zip, 194 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/jersey-10">Open in the editor</a><a href="https://github.com/google/fonts/tree/main/ofl/jersey10" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Jersey 10, at 2× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'jersey-10',monospace;font-size:40px">Sphinx of black quartz, judge my vow.</p>
 <p class="glyphes vif" style="font-family:'jersey-10',monospace;--t:40px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -44,8 +44,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin and Latin Extended.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>100%</td></tr><tr><td>German</td><td>100%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 20, 40 or 60 pixels for Jersey 10.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Jersey 10 ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 20, 40 or 60 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/jersey-10.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 20.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("jersey-10.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('jersey-10', 'jersey-10_0.png', 'jersey-10.xml');
+this.add.bitmapText(8, 8, 'jersey-10', 'Hello', 20);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "jersey-10.h"   // from arduino/ in the .zip
+display.setFont(&amp;Jersey10);
+display.setCursor(0, 15);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font jersey-10.ttf --size 20 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Jersey";
   src: url("jersey-10.woff2") format("woff2");

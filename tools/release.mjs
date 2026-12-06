@@ -3,11 +3,16 @@
  * with the license and a short note), written to dist/zips/. With --upload, the zips and every
  * style's TTF are sent to the GitHub release "fonts" (created if needed, files replaced),
  * where the website links to them. Run after files.mjs.
- * Usage: node tools/release.mjs [--upload] */
+ * Usage: node tools/release.mjs [path/to/hashfont] [--upload] */
 import { readFile, writeFile, mkdir, readdir, stat } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
-import { deflateRawSync } from 'node:zlib';
+import { deflateRawSync, deflateSync } from 'node:zlib';
+const deflateRawSyncZ = (u) => deflateSync(u, { level: 9 });
 import { execFileSync } from 'node:child_process';
+import { pathToFileURL } from 'node:url';
+const outil = resolve(process.argv.find((a) => !a.startsWith('-') && a !== process.argv[0] && a !== process.argv[1]) || join(racine, '..', 'hashfont'));
+const { lire } = await import(pathToFileURL(join(outil, 'core/format.js')).href);
+const M = await import(pathToFileURL(join(outil, 'core/moteurs.js')).href);
 const racine = resolve(new URL('..', import.meta.url).pathname);
 const index = JSON.parse(await readFile(join(racine, 'index.json'), 'utf8'));
 const slugFam = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -37,13 +42,18 @@ for (const [nom, vs] of parFam) {
     for (const [chemin, dans] of [[`dist/${f.slug}/${f.slug}.ttf`, `${f.slug}.ttf`], [`files/${f.slug}/${f.slug}.woff2`, `web/${f.slug}.woff2`], [`dist/${f.slug}/${f.slug}.bdf`, `bdf/${f.slug}.bdf`], [f.file, `source/${f.slug}.txt`]]) {
       try { fichiers.push([`${sl}/${dans}`, await readFile(join(racine, chemin))]); } catch {}
     }
+    // for game engines (BMFont text and XML with its PNG pages) and Arduino screens (Adafruit GFX)
+    const p = lire(await readFile(join(racine, f.file), 'utf8')), at = M.atlas(p);
+    fichiers.push([`${sl}/bmfont/${f.slug}.fnt`, Buffer.from(M.bmfont(p, f.slug, at))], [`${sl}/bmfont/${f.slug}.xml`, Buffer.from(M.bmfontXML(p, f.slug, at))]);
+    for (const [i, pg] of at.pages.entries()) fichiers.push([`${sl}/bmfont/${f.slug}_${i}.png`, Buffer.from(await M.png(pg, (u) => deflateRawSyncZ(u)))]);
+    fichiers.push([`${sl}/arduino/${f.slug}.h`, Buffer.from(M.adafruitGFX(p))]);
     envois.push(join(racine, 'dist', f.slug, f.slug + '.ttf'));
   }
   // one license file per distinct text (a family usually shares one)
   const licences = [...new Set(await Promise.all(vs.map((f) => readFile(join(racine, f.license_file), 'utf8'))))];
   licences.forEach((t, i) => fichiers.push([`${sl}/LICENSE${licences.length > 1 ? '-' + (i + 1) : ''}.txt`, Buffer.from(t)]));
   const f0 = vs[0];
-  fichiers.push([`${sl}/README.txt`, Buffer.from(`${nom}\n\nBy ${f0.author}. License: ${f0.license} (see LICENSE.txt). Credit line: ${f0.attribution || nom + ' by ' + f0.author}\nOriginal release: ${f0.source || ''}\nWeb page: https://tristanulrich.github.io/hashfont-library/f/${sl}/\n\nFolders: the .ttf files work in every program; web/ has the WOFF2 files for websites; bdf/ has BDF for X11, terminals and game engines; source/ has the hashfont text files, one block of # and . per glyph, which you can open and change in https://tristanulrich.github.io/hashfont/app/\nPixel fonts are sharp at whole multiples of their height in pixels.\n`)]);
+  fichiers.push([`${sl}/README.txt`, Buffer.from(`${nom}\n\nBy ${f0.author}. License: ${f0.license} (see LICENSE.txt). Credit line: ${f0.attribution || nom + ' by ' + f0.author}\nOriginal release: ${f0.source || ''}\nWeb page: https://tristanulrich.github.io/hashfont-library/f/${sl}/\n\nFolders: the .ttf files work in every program; web/ has the WOFF2 files for websites; bdf/ has BDF for X11, terminals, U8g2 and ESPHome; bmfont/ has .fnt (text) and .xml with PNG pages for Godot, Phaser, LÖVE, libGDX and MonoGame; arduino/ has Adafruit GFX headers for OLED and TFT screens; source/ has the hashfont text files, one block of # and . per glyph, which you can open and change in https://tristanulrich.github.io/hashfont/app/\nPixel fonts are sharp at whole multiples of their height in pixels.\n`)]);
   const z = zip(fichiers);
   await writeFile(join(racine, 'dist', 'zips', sl + '.zip'), z);
   envois.push(join(racine, 'dist', 'zips', sl + '.zip'));

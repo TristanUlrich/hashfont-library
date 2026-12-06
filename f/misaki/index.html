@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Misaki</h1>
 <p class="lead">Misaki is a free monospace pixel font by Num Kadoma, in 3 styles, 8 pixels tall. Besides Latin, it writes Greek, Cyrillic, Japanese kana and Chinese characters, with 7,169 glyphs in its largest style. Measured on its pixels, the Gothic style has stems 1 pixel thick, a regular weight and a condensed width. It is released under the LicenseRef-Misaki license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/misaki.png" alt="Misaki pixel font specimen: its name, a pangram and its digits drawn in the font" width="644" height="259">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/misaki-gothic">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/misaki.zip">Download all 3 styles (.zip, 1.8 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/misaki-gothic">Open in the editor</a><a href="https://littlelimit.net/misaki.htm" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/misaki-gothic">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/misaki.zip">Download all 3 styles (.zip, 2.3 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/misaki-gothic">Open in the editor</a><a href="https://littlelimit.net/misaki.htm" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Misaki Gothic, at 4× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'misaki-gothic',monospace;font-size:32px">Sphinx of black quartz, judge my vow.</p><p class="vif" lang="en" style="font-family:'misaki-gothic',monospace;font-size:32px">Ξεσκεπάζω την ψυχοφθόρα βδελυγμία</p><p class="vif" lang="en" style="font-family:'misaki-gothic',monospace;font-size:32px">Съешь же ещё этих мягких булок</p>
 <p class="glyphes vif" style="font-family:'misaki-gothic',monospace;--t:24px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -43,8 +43,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Greek, Cyrillic, Japanese kana, Chinese characters and Box drawing.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>60%</td></tr><tr><td>German</td><td>87%</td></tr><tr><td>Spanish</td><td>76%</td></tr><tr><td>Portuguese</td><td>68%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 8, 16 or 24 pixels for Misaki Gothic.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Misaki Gothic ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 8, 16 or 24 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/misaki-gothic.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 8.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("misaki-gothic.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('misaki-gothic', 'misaki-gothic_0.png', 'misaki-gothic.xml');
+this.add.bitmapText(8, 8, 'misaki-gothic', 'Hello', 8);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "misaki-gothic.h"   // from arduino/ in the .zip
+display.setFont(&amp;MisakiGothic8);
+display.setCursor(0, 6);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font misaki-gothic.ttf --size 8 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Misaki";
   src: url("misaki-gothic.woff2") format("woff2");

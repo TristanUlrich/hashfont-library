@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Eldur</h1>
 <p class="lead">Eldur is a free monospace pixel font by Benjamin Pang, 13 pixels tall. Besides Latin, it writes Greek and Cyrillic, with 2,482 glyphs in its largest style. Measured on its pixels, it has stems 1 pixel thick, a regular weight and a condensed width. It is released under the OFL-1.1 license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/eldur.png" alt="Eldur pixel font specimen: its name, a pangram and its digits drawn in the font" width="607" height="298">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/eldur">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/eldur.zip">Download (.zip, 128 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/eldur">Open in the editor</a><a href="https://github.com/molarmanful/eldur" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/eldur">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/eldur.zip">Download (.zip, 174 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/eldur">Open in the editor</a><a href="https://github.com/molarmanful/eldur" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Eldur, at 2× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'eldur',monospace;font-size:26px">Sphinx of black quartz, judge my vow.</p><p class="vif" lang="en" style="font-family:'eldur',monospace;font-size:26px">Ξεσκεπάζω την ψυχοφθόρα βδελυγμία</p><p class="vif" lang="en" style="font-family:'eldur',monospace;font-size:26px">Съешь же ещё этих мягких булок</p>
 <p class="glyphes vif" style="font-family:'eldur',monospace;--t:26px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -41,8 +41,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Latin Extended, Greek, Cyrillic, Box drawing and Braille.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>100%</td></tr><tr><td>German</td><td>100%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 13, 26 or 39 pixels for Eldur.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Eldur ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 13, 26 or 39 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/eldur.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 13.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("eldur.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('eldur', 'eldur_0.png', 'eldur.xml');
+this.add.bitmapText(8, 8, 'eldur', 'Hello', 13);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "eldur.h"   // from arduino/ in the .zip
+display.setFont(&amp;Eldur13);
+display.setCursor(0, 10);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font eldur.ttf --size 13 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Eldur";
   src: url("eldur.woff2") format("woff2");

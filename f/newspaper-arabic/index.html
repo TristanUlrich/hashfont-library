@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Newspaper Arabic</h1>
 <p class="lead">Newspaper Arabic is a free proportional pixel font by Computing Research Labs, New Mexico State University, 35 pixels tall. Besides Latin, it writes Arabic, with 428 glyphs in its largest style. Measured on its pixels, it has stems 1 pixel thick, a light weight and a condensed width. It is released under the MIT license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/newspaper-arabic.png" alt="Newspaper Arabic pixel font specimen: its name, a pangram and its digits drawn in the font" width="536" height="156">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/newspaper-arabic-24">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/newspaper-arabic.zip">Download (.zip, 48 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/newspaper-arabic-24">Open in the editor</a><a href="https://gitlab.freedesktop.org/xorg/font/arabic-misc" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/newspaper-arabic-24">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/newspaper-arabic.zip">Download (.zip, 68 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/newspaper-arabic-24">Open in the editor</a><a href="https://gitlab.freedesktop.org/xorg/font/arabic-misc" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Newspaper Arabic 24, at 1× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="ar" dir="rtl" style="font-family:'newspaper-arabic-24',monospace;font-size:35px">نص حكيم له سر قاطع</p>
 
 <h2>Styles and downloads</h2>
@@ -41,8 +41,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin and Arabic.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>1%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 35, 70 or 105 pixels for Newspaper Arabic 24.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Newspaper Arabic 24 ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 35, 70 or 105 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/newspaper-arabic-24.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 35.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("newspaper-arabic-24.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('newspaper-arabic-24', 'newspaper-arabic-24_0.png', 'newspaper-arabic-24.xml');
+this.add.bitmapText(8, 8, 'newspaper-arabic-24', 'Hello', 35);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "newspaper-arabic-24.h"   // from arduino/ in the .zip
+display.setFont(&amp;NewspaperArabic24);
+display.setCursor(0, 24);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font newspaper-arabic-24.ttf --size 35 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Newspaper Arabic";
   src: url("newspaper-arabic-24.woff2") format("woff2");

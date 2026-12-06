@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Scientifica</h1>
 <p class="lead">Scientifica is a free monospace and proportional pixel font by Akshay Oppiliappan, in 3 styles, 11 pixels tall. Besides Latin, it writes Greek, with 1,010 glyphs in its largest style. Measured on its pixels, the Regular style has stems 1 pixel thick, a bold weight and a wide width. It is released under the OFL-1.1 license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/scientifica.png" alt="Scientifica pixel font specimen: its name, a pangram and its digits drawn in the font" width="700" height="285">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/scientifica">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/scientifica.zip">Download all 3 styles (.zip, 160 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/scientifica">Open in the editor</a><a href="https://github.com/oppiliappan/scientifica" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/scientifica">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/scientifica.zip">Download all 3 styles (.zip, 219 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/scientifica">Open in the editor</a><a href="https://github.com/oppiliappan/scientifica" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Scientifica, at 3× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'scientifica',monospace;font-size:33px">Sphinx of black quartz, judge my vow.</p><p class="vif" lang="en" style="font-family:'scientifica',monospace;font-size:33px">Ξεσκεπάζω την ψυχοφθόρα βδελυγμία</p>
 <p class="glyphes vif" style="font-family:'scientifica',monospace;--t:22px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -43,8 +43,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Latin Extended, Greek and Box drawing.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>100%</td></tr><tr><td>German</td><td>100%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 11, 22 or 33 pixels for Scientifica.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Scientifica ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 11, 22 or 33 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/scientifica.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 11.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("scientifica.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('scientifica', 'scientifica_0.png', 'scientifica.xml');
+this.add.bitmapText(8, 8, 'scientifica', 'Hello', 11);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "scientifica.h"   // from arduino/ in the .zip
+display.setFont(&amp;Scientifica11);
+display.setCursor(0, 9);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font scientifica.ttf --size 11 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Scientifica";
   src: url("scientifica.woff2") format("woff2");

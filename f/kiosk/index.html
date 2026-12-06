@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Kiosk</h1>
 <p class="lead">Kiosk is a free proportional pixel font by scott0107000, in 3 styles, from 14 to 16 pixels tall, based on Boutique Bitmap 7x7 by scott0107000. Besides Latin, it writes Greek, Cyrillic, Japanese kana and Chinese characters, with 14,856 glyphs in its largest style. Measured on its pixels, the 7x7 style has stems 1 pixel thick, a regular weight and a normal width. It is released under the OFL-1.1 license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/kiosk.png" alt="Kiosk pixel font specimen: its name, a pangram and its digits drawn in the font" width="608" height="376">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/kiosk-7x7">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kiosk.zip">Download all 3 styles (.zip, 3.9 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/kiosk-7x7">Open in the editor</a><a href="https://github.com/scott0107000/BoutiqueBitmap7x7" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/kiosk-7x7">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kiosk.zip">Download all 3 styles (.zip, 4.9 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/kiosk-7x7">Open in the editor</a><a href="https://github.com/scott0107000/BoutiqueBitmap7x7" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Kiosk 7x7, at 2× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'kiosk-7x7',monospace;font-size:28px">Sphinx of black quartz, judge my vow.</p><p class="vif" lang="en" style="font-family:'kiosk-7x7',monospace;font-size:28px">Ξεσκεπάζω την ψυχοφθόρα βδελυγμία</p><p class="vif" lang="en" style="font-family:'kiosk-7x7',monospace;font-size:28px">Съешь же ещё этих мягких булок</p>
 <p class="glyphes vif" style="font-family:'kiosk-7x7',monospace;--t:28px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -43,8 +43,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Latin Extended, Greek, Cyrillic, Japanese kana, Chinese characters and Box drawing.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>100%</td></tr><tr><td>German</td><td>100%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 14, 28 or 42 pixels for Kiosk 7x7.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Kiosk 7x7 ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 14, 28 or 42 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/kiosk-7x7.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 14.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("kiosk-7x7.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('kiosk-7x7', 'kiosk-7x7_0.png', 'kiosk-7x7.xml');
+this.add.bitmapText(8, 8, 'kiosk-7x7', 'Hello', 14);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "kiosk-7x7.h"   // from arduino/ in the .zip
+display.setFont(&amp;Kiosk7x7);
+display.setCursor(0, 10);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font kiosk-7x7.ttf --size 14 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Kiosk";
   src: url("kiosk-7x7.woff2") format("woff2");

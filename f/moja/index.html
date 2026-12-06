@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Moja</h1>
 <p class="lead">Moja is a free monospace pixel font by Eunbin Jeong, in 2 styles, 16 pixels tall, based on NeoDunggeunmo by Eunbin Jeong. Besides Latin, it writes Korean, with 12,480 glyphs in its largest style. Measured on its pixels, the Regular style has stems 2 pixels thick, a bold weight and a normal width. It is released under the OFL-1.1 license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/moja.png" alt="Moja pixel font specimen: its name, a pangram and its digits drawn in the font" width="792" height="295">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/moja">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/moja.zip">Download all 2 styles (.zip, 1.4 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/moja">Open in the editor</a><a href="https://github.com/neodgm/neodgm" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/moja">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/moja.zip">Download all 2 styles (.zip, 1.8 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/moja">Open in the editor</a><a href="https://github.com/neodgm/neodgm" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Moja, at 2× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'moja',monospace;font-size:32px">Sphinx of black quartz, judge my vow.</p><p class="vif" lang="ko" style="font-family:'moja',monospace;font-size:32px">다람쥐 헌 쳇바퀴에 타고파</p>
 <p class="glyphes vif" style="font-family:'moja',monospace;--t:32px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -42,8 +42,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Korean, Box drawing and Braille.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>95%</td></tr><tr><td>German</td><td>100%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 16, 32 or 48 pixels for Moja.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Moja ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 16, 32 or 48 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/moja.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 16.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("moja.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('moja', 'moja_0.png', 'moja.xml');
+this.add.bitmapText(8, 8, 'moja', 'Hello', 16);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "moja.h"   // from arduino/ in the .zip
+display.setFont(&amp;Moja16);
+display.setCursor(0, 12);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font moja.ttf --size 16 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Moja";
   src: url("moja.woff2") format("woff2");

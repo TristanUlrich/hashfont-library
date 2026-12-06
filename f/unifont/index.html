@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Unifont</h1>
 <p class="lead">Unifont is a free monospace pixel font by Roman Czyborra, Paul Hardy and contributors, in 2 styles, 16 pixels tall. Besides Latin, it writes Greek, Cyrillic, Armenian, Georgian, Hebrew, Arabic, Devanagari, Thai, Japanese kana, Chinese characters and Korean, with 55,530 glyphs in its largest style. Measured on its pixels, the Regular style has stems 1 pixel thick, a light weight and a normal width. It is released under the OFL-1.1 license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/unifont.png" alt="Unifont pixel font specimen: its name, a pangram and its digits drawn in the font" width="792" height="295">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/unifont">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/unifont.zip">Download all 2 styles (.zip, 14.6 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/unifont">Open in the editor</a><a href="https://unifoundry.com/unifont/" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/unifont">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/unifont.zip">Download all 2 styles (.zip, 18.5 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/unifont">Open in the editor</a><a href="https://unifoundry.com/unifont/" rel="noopener">Original release</a></div>
 
 <h2>Styles and downloads</h2>
 <div class="tab"><table><tr><th>Style</th><th>Height</th><th>Glyphs</th><th>Look</th><th>Files</th></tr>
@@ -41,8 +41,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Latin Extended, Greek, Cyrillic, Armenian, Georgian, Hebrew, Arabic, Devanagari, Thai, Japanese kana, Chinese characters, Korean, Box drawing and Braille.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>100%</td></tr><tr><td>German</td><td>100%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 16, 32 or 48 pixels for Unifont.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Unifont ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 16, 32 or 48 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/unifont.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 16.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("unifont.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('unifont', 'unifont_0.png', 'unifont.xml');
+this.add.bitmapText(8, 8, 'unifont', 'Hello', 16);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "unifont.h"   // from arduino/ in the .zip
+display.setFont(&amp;Unifont16);
+display.setCursor(0, 14);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font unifont.ttf --size 16 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Unifont";
   src: url("unifont.woff2") format("woff2");

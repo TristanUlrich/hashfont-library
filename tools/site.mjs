@@ -21,6 +21,8 @@ const E = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').re
 const url = (s) => (/^https:\/\//.test(s || '') ? s : '');
 const nb = (n) => Number(n || 0).toLocaleString('en-US');
 const ko = (o) => (o >= 1e6 ? (o / 1e6).toFixed(1) + ' MB' : Math.max(1, Math.round(o / 1e3)) + ' KB');
+// the C name Adafruit GFX headers use, as core/moteurs.js writes it
+const gfxNom = (f) => { const b = String(f.name || 'Pixel').replace(/[^A-Za-z0-9]/g, '').replace(/^(\d)/, 'F$1') || 'Pixel'; return /\d$/.test(b) ? b : b + f.height; };
 const slugFam = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const liste = (a) => (a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a.at(-1));
 const SPDX = { 'OFL-1.1': 'https://openfontlicense.org/', MIT: 'https://opensource.org/license/mit', 'BSD-2-Clause': 'https://opensource.org/license/bsd-2-clause',
@@ -162,8 +164,25 @@ ${lignes.join('\n')}
 <h2>Writing systems and languages</h2>
 <p>${E(liste(F.scripts))}.</p>
 ${cv.length ? `<div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr>${cv.map(([k, p]) => `<tr><td>${E(k)}</td><td>${+p}%</td></tr>`).join('')}</table></div>` : ''}
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: ${f.height}, ${f.height * 2} or ${f.height * 3} pixels for ${E(f.name)}.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has ${E(f.name)} ready for each of these. Pixel fonts stay sharp at whole multiples of their height: ${f.height}, ${f.height * 2} or ${f.height * 3} pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/${E(f.slug)}.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size ${f.height}.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("${E(f.slug)}.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('${E(f.slug)}', '${E(f.slug)}_0.png', '${E(f.slug)}.xml');
+this.add.bitmapText(8, 8, '${E(f.slug)}', 'Hello', ${f.height});</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "${E(f.slug)}.h"   // from arduino/ in the .zip
+display.setFont(&amp;${E(gfxNom(f))});
+display.setCursor(0, ${f.ascent ?? f.height});
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font ${E(f.slug)}.ttf --size ${f.height} --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "${E(nom)}";
   src: url("${E(f.slug)}.woff2") format("woff2");

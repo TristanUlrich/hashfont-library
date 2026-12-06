@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Matrix</h1>
 <p class="lead">Matrix is a free monospace and proportional pixel font by Trip5, in 10 styles, from 6 to 8 pixels tall. Besides Latin, it writes Greek and Cyrillic, with 726 glyphs in its largest style. Measured on its pixels, the Chunky 8 style has stems 1 pixel thick, a regular weight and a condensed width. It is released under the MIT license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/matrix.png" alt="Matrix pixel font specimen: its name, a pangram and its digits drawn in the font" width="528" height="235">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/matrix-chunky-8">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/matrix.zip">Download all 10 styles (.zip, 289 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/matrix-chunky-8">Open in the editor</a><a href="https://github.com/trip5/Matrix-Fonts" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/matrix-chunky-8">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/matrix.zip">Download all 10 styles (.zip, 414 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/matrix-chunky-8">Open in the editor</a><a href="https://github.com/trip5/Matrix-Fonts" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Matrix Chunky 8, at 4× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'matrix-chunky-8',monospace;font-size:32px">Sphinx of black quartz, judge my vow.</p><p class="vif" lang="en" style="font-family:'matrix-chunky-8',monospace;font-size:32px">Ξεσκεπάζω την ψυχοφθόρα βδελυγμία</p><p class="vif" lang="en" style="font-family:'matrix-chunky-8',monospace;font-size:32px">Съешь же ещё этих мягких булок</p>
 <p class="glyphes vif" style="font-family:'matrix-chunky-8',monospace;--t:24px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -50,8 +50,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Latin Extended, Greek and Cyrillic.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>99%</td></tr><tr><td>German</td><td>97%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 8, 16 or 24 pixels for Matrix Chunky 8.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Matrix Chunky 8 ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 8, 16 or 24 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/matrix-chunky-8.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 8.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("matrix-chunky-8.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('matrix-chunky-8', 'matrix-chunky-8_0.png', 'matrix-chunky-8.xml');
+this.add.bitmapText(8, 8, 'matrix-chunky-8', 'Hello', 8);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "matrix-chunky-8.h"   // from arduino/ in the .zip
+display.setFont(&amp;MatrixChunky8);
+display.setCursor(0, 8);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font matrix-chunky-8.ttf --size 8 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Matrix";
   src: url("matrix-chunky-8.woff2") format("woff2");

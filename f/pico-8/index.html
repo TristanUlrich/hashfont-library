@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>PICO-8</h1>
 <p class="lead">PICO-8 is a free monospace pixel font by Joseph White (zep), Lexaloffle Games, 5 pixels tall. It draws 95 glyphs. Measured on its pixels, it has stems 1 pixel thick, a bold weight and a normal width. It is released under the CC0-1.0 license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/pico-8.png" alt="PICO-8 pixel font specimen: its name, a pangram and its digits drawn in the font" width="705" height="179">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/pico-8">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pico-8.zip">Download (.zip, 7 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/pico-8">Open in the editor</a><a href="https://www.lexaloffle.com/pico-8.php?page=faq" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/pico-8">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pico-8.zip">Download (.zip, 11 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/pico-8">Open in the editor</a><a href="https://www.lexaloffle.com/pico-8.php?page=faq" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in PICO-8, at 6× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'pico-8',monospace;font-size:30px">Sphinx of black quartz, judge my vow.</p>
 <p class="glyphes vif" style="font-family:'pico-8',monospace;--t:25px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -41,8 +41,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>59%</td></tr><tr><td>German</td><td>85%</td></tr><tr><td>Spanish</td><td>76%</td></tr><tr><td>Portuguese</td><td>68%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 5, 10 or 15 pixels for PICO-8.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has PICO-8 ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 5, 10 or 15 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/pico-8.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 5.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("pico-8.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('pico-8', 'pico-8_0.png', 'pico-8.xml');
+this.add.bitmapText(8, 8, 'pico-8', 'Hello', 5);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "pico-8.h"   // from arduino/ in the .zip
+display.setFont(&amp;PICO8);
+display.setCursor(0, 5);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font pico-8.ttf --size 5 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "PICO-8";
   src: url("pico-8.woff2") format("woff2");

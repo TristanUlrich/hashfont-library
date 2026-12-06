@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Fusion Pixel</h1>
 <p class="lead">Fusion Pixel is a free monospace and proportional pixel font by TakWolf, in 6 styles, from 8 to 16 pixels tall. Besides Latin, it writes Greek, Cyrillic, Japanese kana, Chinese characters and Korean, with 36,199 glyphs in its largest style. Measured on its pixels, the 10 px Proportional style has stems 1 pixel thick, a regular weight and a normal width. It is released under the OFL-1.1 license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/fusion-pixel.png" alt="Fusion Pixel pixel font specimen: its name, a pangram and its digits drawn in the font" width="700" height="334">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/fusion-pixel-10-proportional">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/fusion-pixel.zip">Download all 6 styles (.zip, 15.4 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/fusion-pixel-10-proportional">Open in the editor</a><a href="https://github.com/TakWolf/fusion-pixel-font" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/fusion-pixel-10-proportional">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/fusion-pixel.zip">Download all 6 styles (.zip, 19.5 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/fusion-pixel-10-proportional">Open in the editor</a><a href="https://github.com/TakWolf/fusion-pixel-font" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Fusion Pixel 10 Proportional, at 2× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'fusion-pixel-10-proportional',monospace;font-size:28px">Sphinx of black quartz, judge my vow.</p><p class="vif" lang="en" style="font-family:'fusion-pixel-10-proportional',monospace;font-size:28px">Ξεσκεπάζω την ψυχοφθόρα βδελυγμία</p><p class="vif" lang="en" style="font-family:'fusion-pixel-10-proportional',monospace;font-size:28px">Съешь же ещё этих мягких булок</p>
 <p class="glyphes vif" style="font-family:'fusion-pixel-10-proportional',monospace;--t:28px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -46,8 +46,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Latin Extended, Greek, Cyrillic, Japanese kana, Chinese characters, Korean, Box drawing and Braille.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>99%</td></tr><tr><td>German</td><td>100%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 14, 28 or 42 pixels for Fusion Pixel 10 Proportional.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Fusion Pixel 10 Proportional ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 14, 28 or 42 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/fusion-pixel-10-proportional.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 14.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("fusion-pixel-10-proportional.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('fusion-pixel-10-proportional', 'fusion-pixel-10-proportional_0.png', 'fusion-pixel-10-proportional.xml');
+this.add.bitmapText(8, 8, 'fusion-pixel-10-proportional', 'Hello', 14);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "fusion-pixel-10-proportional.h"   // from arduino/ in the .zip
+display.setFont(&amp;FusionPixel10Proportional14);
+display.setCursor(0, 11);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font fusion-pixel-10-proportional.ttf --size 14 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Fusion Pixel";
   src: url("fusion-pixel-10-proportional.woff2") format("woff2");

@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Px437 Tandy2K</h1>
 <p class="lead">Px437 Tandy2K is a free monospace pixel font by VileR (int10h.org), in 2 styles, 16 pixels tall. It draws 254 glyphs. Measured on its pixels, the Regular style has stems 1 pixel thick, a light weight and a normal width. It is released under the CC-BY-SA-4.0 license and may be used in anything, including products you sell; keep the author's name and the license with the font. It comes from Ultimate Oldschool PC Font Pack, by VileR, which recreates the text-mode fonts of old PCs from their ROMs.</p>
 <img class="spec" src="../../specimens/px437-tandy2k.png" alt="Px437 Tandy2K pixel font specimen: its name, a pangram and its digits drawn in the font" width="792" height="246">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/px437-tandy2k">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/px437-tandy2k.zip">Download all 2 styles (.zip, 48 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/px437-tandy2k">Open in the editor</a><a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/px437-tandy2k">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/px437-tandy2k.zip">Download all 2 styles (.zip, 66 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/px437-tandy2k">Open in the editor</a><a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Px437 Tandy2K, at 2× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'px437-tandy2k',monospace;font-size:32px">Sphinx of black quartz, judge my vow.</p>
 <p class="glyphes vif" style="font-family:'px437-tandy2k',monospace;--t:32px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -42,8 +42,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>83%</td></tr><tr><td>German</td><td>97%</td></tr><tr><td>Spanish</td><td>94%</td></tr><tr><td>Portuguese</td><td>84%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 16, 32 or 48 pixels for Px437 Tandy2K.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Px437 Tandy2K ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 16, 32 or 48 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/px437-tandy2k.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 16.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("px437-tandy2k.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('px437-tandy2k', 'px437-tandy2k_0.png', 'px437-tandy2k.xml');
+this.add.bitmapText(8, 8, 'px437-tandy2k', 'Hello', 16);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "px437-tandy2k.h"   // from arduino/ in the .zip
+display.setFont(&amp;Px437Tandy2K16);
+display.setCursor(0, 10);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font px437-tandy2k.ttf --size 16 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Px437 Tandy2K";
   src: url("px437-tandy2k.woff2") format("woff2");

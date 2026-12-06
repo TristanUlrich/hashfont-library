@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Pixel Code</h1>
 <p class="lead">Pixel Code is a free monospace pixel font by Qwerasd, 12 pixels tall. Besides Latin, it writes Greek, Cyrillic and Hebrew, with 1,573 glyphs in its largest style. Measured on its pixels, it has stems 1 pixel thick, a regular weight and a normal width. It is released under the OFL-1.1 license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/pixel-code.png" alt="Pixel Code pixel font specimen: its name, a pangram and its digits drawn in the font" width="829" height="301">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/pixel-code">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pixel-code.zip">Download (.zip, 78 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/pixel-code">Open in the editor</a><a href="https://github.com/qwerasd205/PixelCode" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/pixel-code">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pixel-code.zip">Download (.zip, 106 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/pixel-code">Open in the editor</a><a href="https://github.com/qwerasd205/PixelCode" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Pixel Code, at 3× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'pixel-code',monospace;font-size:36px">Sphinx of black quartz, judge my vow.</p><p class="vif" lang="en" style="font-family:'pixel-code',monospace;font-size:36px">Ξεσκεπάζω την ψυχοφθόρα βδελυγμία</p><p class="vif" lang="en" style="font-family:'pixel-code',monospace;font-size:36px">Съешь же ещё этих мягких булок</p>
 <p class="glyphes vif" style="font-family:'pixel-code',monospace;--t:24px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -41,8 +41,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Latin Extended, Greek, Cyrillic, Hebrew, Box drawing and Braille.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>99%</td></tr><tr><td>German</td><td>100%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 12, 24 or 36 pixels for Pixel Code.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Pixel Code ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 12, 24 or 36 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/pixel-code.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 12.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("pixel-code.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('pixel-code', 'pixel-code_0.png', 'pixel-code.xml');
+this.add.bitmapText(8, 8, 'pixel-code', 'Hello', 12);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "pixel-code.h"   // from arduino/ in the .zip
+display.setFont(&amp;PixelCode12);
+display.setCursor(0, 10);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font pixel-code.ttf --size 12 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Pixel Code";
   src: url("pixel-code.woff2") format("woff2");

@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Jacquarda Bastarda 9</h1>
 <p class="lead">Jacquarda Bastarda 9 is a free proportional pixel font by Sarah Cadigan-Fried, 17 pixels tall. It draws 329 glyphs, enough for French, German, Spanish and Portuguese. Measured on its pixels, it has stems 1 pixel thick, a light weight and a normal width. It is released under the OFL-1.1 license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/jacquarda-bastarda-9.png" alt="Jacquarda Bastarda 9 pixel font specimen: its name, a pangram and its digits drawn in the font" width="600" height="214">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/jacquarda-bastarda-9">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/jacquarda-bastarda-9.zip">Download (.zip, 32 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/jacquarda-bastarda-9">Open in the editor</a><a href="https://github.com/google/fonts/tree/main/ofl/jacquardabastarda9" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/jacquarda-bastarda-9">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/jacquarda-bastarda-9.zip">Download (.zip, 45 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/jacquarda-bastarda-9">Open in the editor</a><a href="https://github.com/google/fonts/tree/main/ofl/jacquardabastarda9" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Jacquarda Bastarda 9, at 2× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'jacquarda-bastarda-9',monospace;font-size:34px">Sphinx of black quartz, judge my vow.</p>
 <p class="glyphes vif" style="font-family:'jacquarda-bastarda-9',monospace;--t:34px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -41,8 +41,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin and Latin Extended.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>100%</td></tr><tr><td>German</td><td>100%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 17, 34 or 51 pixels for Jacquarda Bastarda 9.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Jacquarda Bastarda 9 ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 17, 34 or 51 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/jacquarda-bastarda-9.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 17.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("jacquarda-bastarda-9.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('jacquarda-bastarda-9', 'jacquarda-bastarda-9_0.png', 'jacquarda-bastarda-9.xml');
+this.add.bitmapText(8, 8, 'jacquarda-bastarda-9', 'Hello', 17);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "jacquarda-bastarda-9.h"   // from arduino/ in the .zip
+display.setFont(&amp;JacquardaBastarda9);
+display.setCursor(0, 13);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font jacquarda-bastarda-9.ttf --size 17 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Jacquarda Bastarda 9";
   src: url("jacquarda-bastarda-9.woff2") format("woff2");

@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Fixed</h1>
 <p class="lead">Fixed is a free monospace pixel font by Markus Kuhn and contributors, in 25 styles, from 6 to 20 pixels tall. Besides Latin, it writes Greek, Cyrillic, Armenian, Georgian, Hebrew, Arabic, Thai, Japanese kana, Chinese characters and Korean, with 27,986 glyphs in its largest style. Measured on its pixels, the 7x14 style has stems 1 pixel thick, a light weight and a condensed width. It is released under the Public domain license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/fixed.png" alt="Fixed pixel font specimen: its name, a pangram and its digits drawn in the font" width="700" height="271">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/fixed-7x14">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/fixed.zip">Download all 25 styles (.zip, 11.7 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/fixed-7x14">Open in the editor</a><a href="https://www.cl.cam.ac.uk/~mgk25/ucs-fonts.html" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/fixed-7x14">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/fixed.zip">Download all 25 styles (.zip, 15.2 MB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/fixed-7x14">Open in the editor</a><a href="https://www.cl.cam.ac.uk/~mgk25/ucs-fonts.html" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Fixed 7x14, at 2× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'fixed-7x14',monospace;font-size:28px">Sphinx of black quartz, judge my vow.</p><p class="vif" lang="en" style="font-family:'fixed-7x14',monospace;font-size:28px">Ξεσκεπάζω την ψυχοφθόρα βδελυγμία</p><p class="vif" lang="en" style="font-family:'fixed-7x14',monospace;font-size:28px">Съешь же ещё этих мягких булок</p>
 <p class="glyphes vif" style="font-family:'fixed-7x14',monospace;--t:28px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -65,8 +65,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Latin Extended, Greek, Cyrillic, Armenian, Georgian, Hebrew, Arabic, Thai, Japanese kana, Chinese characters, Korean, Box drawing and Braille.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>100%</td></tr><tr><td>German</td><td>100%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 14, 28 or 42 pixels for Fixed 7x14.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Fixed 7x14 ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 14, 28 or 42 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/fixed-7x14.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 14.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("fixed-7x14.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('fixed-7x14', 'fixed-7x14_0.png', 'fixed-7x14.xml');
+this.add.bitmapText(8, 8, 'fixed-7x14', 'Hello', 14);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "fixed-7x14.h"   // from arduino/ in the .zip
+display.setFont(&amp;Fixed7x14);
+display.setCursor(0, 12);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font fixed-7x14.ttf --size 14 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Fixed";
   src: url("fixed-7x14.woff2") format("woff2");

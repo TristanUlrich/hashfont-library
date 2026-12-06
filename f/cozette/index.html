@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Cozette</h1>
 <p class="lead">Cozette is a free proportional pixel font by the-moonwitch, 13 pixels tall. Besides Latin, it writes Greek, Cyrillic and Japanese kana, with 4,048 glyphs in its largest style. Measured on its pixels, it has stems 1 pixel thick, a regular weight and a normal width. It is released under the MIT license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/cozette.png" alt="Cozette pixel font specimen: its name, a pangram and its digits drawn in the font" width="739" height="298">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/cozette">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/cozette.zip">Download (.zip, 256 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/cozette">Open in the editor</a><a href="https://github.com/slavfox/Cozette" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/cozette">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/cozette.zip">Download (.zip, 344 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/cozette">Open in the editor</a><a href="https://github.com/slavfox/Cozette" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Cozette, at 2× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'cozette',monospace;font-size:26px">Sphinx of black quartz, judge my vow.</p><p class="vif" lang="en" style="font-family:'cozette',monospace;font-size:26px">Ξεσκεπάζω την ψυχοφθόρα βδελυγμία</p><p class="vif" lang="en" style="font-family:'cozette',monospace;font-size:26px">Съешь же ещё этих мягких булок</p>
 <p class="glyphes vif" style="font-family:'cozette',monospace;--t:26px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -41,8 +41,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Latin Extended, Greek, Cyrillic, Japanese kana, Box drawing and Braille.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>100%</td></tr><tr><td>German</td><td>100%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 13, 26 or 39 pixels for Cozette.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Cozette ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 13, 26 or 39 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/cozette.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 13.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("cozette.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('cozette', 'cozette_0.png', 'cozette.xml');
+this.add.bitmapText(8, 8, 'cozette', 'Hello', 13);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "cozette.h"   // from arduino/ in the .zip
+display.setFont(&amp;Cozette13);
+display.setCursor(0, 10);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font cozette.ttf --size 13 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Cozette";
   src: url("cozette.woff2") format("woff2");

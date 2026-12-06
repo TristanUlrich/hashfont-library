@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>PxPlus Tandy1K-II</h1>
 <p class="lead">PxPlus Tandy1K-II is a free monospace pixel font by VileR (int10h.org), in 2 styles, from 8 to 9 pixels tall. Besides Latin, it writes Greek, Cyrillic and Hebrew, with 746 glyphs in its largest style. Measured on its pixels, the 225L style has stems 2 pixels thick, a bold weight and a wide width. It is released under the CC-BY-SA-4.0 license and may be used in anything, including products you sell; keep the author's name and the license with the font. It comes from Ultimate Oldschool PC Font Pack, by VileR, which recreates the text-mode fonts of old PCs from their ROMs.</p>
 <img class="spec" src="../../specimens/pxplus-tandy1k-ii.png" alt="PxPlus Tandy1K-II pixel font specimen: its name, a pangram and its digits drawn in the font" width="892" height="287">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/pxplus-tandy1k-ii-225l">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pxplus-tandy1k-ii.zip">Download all 2 styles (.zip, 101 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/pxplus-tandy1k-ii-225l">Open in the editor</a><a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/pxplus-tandy1k-ii-225l">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pxplus-tandy1k-ii.zip">Download all 2 styles (.zip, 136 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/pxplus-tandy1k-ii-225l">Open in the editor</a><a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in PxPlus Tandy1K-II 225L, at 4× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'pxplus-tandy1k-ii-225l',monospace;font-size:36px">Sphinx of black quartz, judge my vow.</p><p class="vif" lang="en" style="font-family:'pxplus-tandy1k-ii-225l',monospace;font-size:36px">Ξεσκεπάζω την ψυχοφθόρα βδελυγμία</p><p class="vif" lang="en" style="font-family:'pxplus-tandy1k-ii-225l',monospace;font-size:36px">Съешь же ещё этих мягких булок</p>
 <p class="glyphes vif" style="font-family:'pxplus-tandy1k-ii-225l',monospace;--t:27px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -42,8 +42,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin, Latin Extended, Greek, Cyrillic and Hebrew.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>100%</td></tr><tr><td>German</td><td>100%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 9, 18 or 27 pixels for PxPlus Tandy1K-II 225L.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has PxPlus Tandy1K-II 225L ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 9, 18 or 27 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/pxplus-tandy1k-ii-225l.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 9.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("pxplus-tandy1k-ii-225l.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('pxplus-tandy1k-ii-225l', 'pxplus-tandy1k-ii-225l_0.png', 'pxplus-tandy1k-ii-225l.xml');
+this.add.bitmapText(8, 8, 'pxplus-tandy1k-ii-225l', 'Hello', 9);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "pxplus-tandy1k-ii-225l.h"   // from arduino/ in the .zip
+display.setFont(&amp;PxPlusTandy1KII225L9);
+display.setCursor(0, 7);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font pxplus-tandy1k-ii-225l.ttf --size 9 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "PxPlus Tandy1K-II";
   src: url("pxplus-tandy1k-ii-225l.woff2") format("woff2");

@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Retro Pixel</h1>
 <p class="lead">Retro Pixel is a free monospace and proportional pixel font by TakWolf, in 6 styles, from 9 to 20 pixels tall. It draws 115 glyphs. Measured on its pixels, the Cute Mono style has stems 1 pixel thick, a regular weight and a normal width. It is released under the OFL-1.1 license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/retro-pixel.png" alt="Retro Pixel pixel font specimen: its name, a pangram and its digits drawn in the font" width="829" height="281">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/retro-pixel-cute-mono">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/retro-pixel.zip">Download all 6 styles (.zip, 53 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/retro-pixel-cute-mono">Open in the editor</a><a href="https://github.com/TakWolf/retro-pixel-font" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/retro-pixel-cute-mono">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/retro-pixel.zip">Download all 6 styles (.zip, 84 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/retro-pixel-cute-mono">Open in the editor</a><a href="https://github.com/TakWolf/retro-pixel-font" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Retro Pixel Cute Mono, at 2× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'retro-pixel-cute-mono',monospace;font-size:30px">Sphinx of black quartz, judge my vow.</p>
 <p class="glyphes vif" style="font-family:'retro-pixel-cute-mono',monospace;--t:30px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -46,8 +46,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>60%</td></tr><tr><td>German</td><td>87%</td></tr><tr><td>Spanish</td><td>79%</td></tr><tr><td>Portuguese</td><td>68%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 15, 30 or 45 pixels for Retro Pixel Cute Mono.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Retro Pixel Cute Mono ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 15, 30 or 45 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/retro-pixel-cute-mono.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 15.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("retro-pixel-cute-mono.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('retro-pixel-cute-mono', 'retro-pixel-cute-mono_0.png', 'retro-pixel-cute-mono.xml');
+this.add.bitmapText(8, 8, 'retro-pixel-cute-mono', 'Hello', 15);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "retro-pixel-cute-mono.h"   // from arduino/ in the .zip
+display.setFont(&amp;RetroPixelCuteMono15);
+display.setCursor(0, 11);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font retro-pixel-cute-mono.ttf --size 15 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Retro Pixel";
   src: url("retro-pixel-cute-mono.woff2") format("woff2");

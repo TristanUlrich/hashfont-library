@@ -30,7 +30,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h1>Cherry</h1>
 <p class="lead">Cherry is a free monospace pixel font by turquoise-hexagon, in 4 styles, from 11 to 13 pixels tall. It draws 189 glyphs. Measured on its pixels, the 13 style has stems 1 pixel thick, a light weight and a normal width. It is released under the 0BSD license and may be used in anything, including products you sell; keep the author's name and the license with the font.</p>
 <img class="spec" src="../../specimens/cherry.png" alt="Cherry pixel font specimen: its name, a pangram and its digits drawn in the font" width="700" height="216">
-<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/cherry-13-r">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/cherry.zip">Download all 4 styles (.zip, 54 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/cherry-13-r">Open in the editor</a><a href="https://github.com/turquoise-hexagon/cherry" rel="noopener">Original release</a></div>
+<div class="actions"><a class="plein" href="https://tristanulrich.github.io/hashfont/app/#font/cherry-13-r">Try it with your own text</a><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/cherry.zip">Download all 4 styles (.zip, 81 KB)</a><a href="https://tristanulrich.github.io/hashfont/app/#font/cherry-13-r">Open in the editor</a><a href="https://github.com/turquoise-hexagon/cherry" rel="noopener">Original release</a></div>
 <h2>Live sample</h2><p class="meta">Real text in Cherry 13, at 2× its size so every pixel stays square. Select it, copy it.</p><p class="vif" lang="en" style="font-family:'cherry-13-r',monospace;font-size:26px">Sphinx of black quartz, judge my vow.</p>
 <p class="glyphes vif" style="font-family:'cherry-13-r',monospace;--t:26px">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&amp;@#%+-=/()[]{}&lt;&gt;.,;:'&quot;</p>
 <h2>Styles and downloads</h2>
@@ -44,8 +44,25 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-s
 <h2>Writing systems and languages</h2>
 <p>Latin.</p>
 <div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr><tr><td>Basic Latin</td><td>100%</td></tr><tr><td>French</td><td>94%</td></tr><tr><td>German</td><td>97%</td></tr><tr><td>Spanish</td><td>100%</td></tr><tr><td>Portuguese</td><td>100%</td></tr></table></div>
-<h2>Use it on a website</h2>
-<p>Pixel fonts stay sharp at whole multiples of their height: 13, 26 or 39 pixels for Cherry 13.</p>
+<h2>Use it in a game, on a screen or on the web</h2>
+<p>The .zip has Cherry 13 ready for each of these. Pixel fonts stay sharp at whole multiples of their height: 13, 26 or 39 pixels.</p>
+<h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
+<pre># Godot 4: copy bmfont/cherry-13-r.fnt and its PNG into the project, set
+# Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
+# then pick the .fnt as the Label's font, at size 13.
+# LÖVE:
+love.graphics.setDefaultFilter("nearest", "nearest")
+local font = love.graphics.newFont("cherry-13-r.fnt")</pre>
+<h3>Phaser</h3>
+<pre>this.load.bitmapFont('cherry-13-r', 'cherry-13-r_0.png', 'cherry-13-r.xml');
+this.add.bitmapText(8, 8, 'cherry-13-r', 'Hello', 13);</pre>
+<h3>Arduino and ESP32 screens (Adafruit GFX)</h3>
+<pre>#include "cherry-13-r.h"   // from arduino/ in the .zip
+display.setFont(&amp;Cherry13);
+display.setCursor(0, 11);
+display.print("Hello");</pre>
+<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font cherry-13-r.ttf --size 13 --bpp 1 --format lvgl</code>.</p>
+<h3>Web</h3>
 <pre>@font-face {
   font-family: "Cherry";
   src: url("cherry-13-r.woff2") format("woff2");
