@@ -16,7 +16,8 @@ from fontTools.pens.recordingPen import DecomposingRecordingPen
 ap = argparse.ArgumentParser()
 ap.add_argument('src'); ap.add_argument('out')
 ap.add_argument('--license', default=''); ap.add_argument('--author', default='')
-ap.add_argument('--unit', type=int, default=0)
+ap.add_argument('--unit', type=float, default=0)
+ap.add_argument('--phase', type=float, default=None)  # x offset of the grid, when the outline points do not show it
 a = ap.parse_args()
 
 f = TTFont(a.src)
@@ -81,6 +82,7 @@ from collections import Counter
 _xs = [x for cp, n in list(cmap.items())[:500] for x, _ in points(n)]
 phase = Counter(round(x % unit, 3) for x in _xs).most_common(1)[0][0] if _xs else 0
 if phase > unit / 2: phase -= unit
+if a.phase is not None: phase = a.phase
 
 def segments(name):
     """The outline as straight segments (curves cut in 8), drawn once per glyph."""

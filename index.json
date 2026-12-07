@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06",
- "count": 492,
- "families": 169,
- "glyphs": 1328123,
+ "updated": "2026-12-07",
+ "count": 508,
+ "families": 172,
+ "glyphs": 1332242,
  "fonts": [
   {
    "slug": "abacus-11",
@@ -1417,7 +1417,7 @@
     "leggie-12",
     "px437-mbytepc230-mono",
     "px437-zenith-z-100",
-    "cozette"
+    "pixel-operator-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -1591,7 +1591,7 @@
     "px437-paradise132-7x9",
     "uw-ttyp0-14-bold",
     "cozette",
-    "proggy-square"
+    "pixel-operator-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -1649,7 +1649,7 @@
     "px437-dos-v-re-jpn12",
     "cozette",
     "uw-ttyp0-14-bold",
-    "curie"
+    "pixel-operator-8"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -2058,11 +2058,11 @@
    "bytes": 4695,
    "similar": [
     "pxplus-hp-100lx-6x8",
+    "pixel-operator-8",
     "px437-paradise132-7x9",
     "cherry-11-r",
     "cozette",
-    "uw-ttyp0-12",
-    "proggy-square"
+    "uw-ttyp0-12"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -2119,8 +2119,8 @@
     "px437-dos-v-re-jpn12",
     "cherry-11-r",
     "cozette",
-    "uw-ttyp0-12",
-    "proggy-square"
+    "pixel-operator-8",
+    "uw-ttyp0-12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -2350,9 +2350,9 @@
     "pxplus-hp-100lx-6x8",
     "px437-paradise132-7x9",
     "cherry-11-r",
+    "pixel-operator-8",
     "cozette",
-    "uw-ttyp0-12",
-    "proggy-square"
+    "uw-ttyp0-12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -2586,7 +2586,7 @@
     "uw-ttyp0-18-bold",
     "gohufont-14b",
     "fixed-9x18b",
-    "limes-20-bold"
+    "pixel-operator-16-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -3051,10 +3051,10 @@
    "similar": [
     "px437-acm-vga-8x8",
     "px437-le-model-d-cga",
+    "pixel-operator-mono-hb-8",
+    "pixel-operator-8-bold",
     "gohufont-14b",
-    "shinonome-12-bold",
-    "unscii-8",
-    "uw-ttyp0-18-bold"
+    "shinonome-12-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -3109,10 +3109,10 @@
    "similar": [
     "px437-tridentearly-8x8",
     "px437-master-512",
+    "pixel-operator-hb-8",
+    "pixel-operator-mono-8-bold",
     "unscii-8-alt",
-    "fixed-7x14b",
-    "curie-bold",
-    "galmuri-11-bold"
+    "fixed-7x14b"
    ],
    "italic": true,
    "weight-class": "bold",
@@ -3227,9 +3227,9 @@
     "fixed-9x18b",
     "uw-ttyp0-18-bold",
     "leggie-18b",
+    "pixel-operator-16-bold",
     "px437-acm-vga-9x14",
-    "px437-wang-pro-mono",
-    "limes-18-bold"
+    "px437-wang-pro-mono"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -3293,11 +3293,11 @@
    "bytes": 3236096,
    "similar": [
     "unixel",
+    "vt323",
     "jacquarda-bastarda-9",
     "px437-dos-v-re-ank30",
-    "px437-ibm-ps-55-re",
-    "limes-24",
-    "kirsch"
+    "pixel-operator-16",
+    "px437-ibm-ps-55-re"
    ],
    "italic": false,
    "weight-class": "light",
@@ -3717,10 +3717,10 @@
    "similar": [
     "proggy-square",
     "uw-ttyp0-14",
+    "pixel-operator-16",
     "px437-mbytepc230-ega",
     "cherry-11-r",
-    "cozette",
-    "clean-7x14"
+    "cozette"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -3895,11 +3895,11 @@
    "variant": "Regular",
    "similar": [
     "px437-mbytepc230-mono",
+    "pixel-operator-16",
     "leggie-12",
     "clean-7x14",
     "cherry-13-r",
-    "jacquarda-bastarda-9",
-    "unixel"
+    "jacquarda-bastarda-9"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -3960,12 +3960,12 @@
    "license_file": "fonts/efont-unicode-12/LICENSE.txt",
    "bytes": 2999236,
    "similar": [
+    "pixel-operator-mono-16",
     "px437-olivettithin-9x14",
     "px437-compis",
     "fixed-12x13ja",
     "clean-9x15",
-    "leggie-18",
-    "unifont"
+    "pixel-operator-hb-16"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -4234,8 +4234,8 @@
     "retro-pixel-thick",
     "px437-cl-stingray-8x19-bold",
     "mplus-bitmap-10-bold",
-    "jersey-10",
-    "px437-ibm-pgc"
+    "pixel-operator-mono-16-bold",
+    "jersey-10"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -4366,9 +4366,9 @@
     "uw-ttyp0-18-italic",
     "leggie-18i",
     "clean-6x12-italic",
+    "pixel-operator-mono-16",
     "fixed-8x13o",
-    "px437-olivettithin-8x16",
-    "px437-compis"
+    "px437-olivettithin-8x16"
    ],
    "italic": true,
    "weight-class": "regular",
@@ -4496,11 +4496,11 @@
    "bytes": 762049,
    "similar": [
     "px437-ibm-model3x-alt1",
+    "pixel-operator-hb-16",
+    "pixel-operator-mono-hb-16",
     "px437-paradise132-7x16",
     "fixed-9x18b",
-    "unixel",
-    "efont-unicode-14",
-    "uw-ttyp0-18-bold"
+    "unixel"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -4630,8 +4630,8 @@
     "retro-pixel-thick",
     "px437-cl-stingray-8x19-bold",
     "mplus-bitmap-10-bold",
-    "jersey-10",
-    "px437-ibm-pgc"
+    "pixel-operator-mono-16-bold",
+    "jersey-10"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -4695,8 +4695,8 @@
     "leggie-18i",
     "clean-6x12-italic",
     "fixed-8x13o",
-    "px437-olivettithin-8x16",
-    "px437-compis"
+    "pixel-operator-mono-16",
+    "px437-olivettithin-8x16"
    ],
    "italic": true,
    "weight-class": "regular",
@@ -4826,11 +4826,11 @@
    "bytes": 3359872,
    "similar": [
     "efont-unicode-12",
+    "pixel-operator-hb-16",
+    "pixel-operator-mono-16-bold",
     "px437-nec-apc3-8x8",
     "silkscreen",
-    "px437-sperrypc-cga",
-    "clean-9x15",
-    "unifont"
+    "px437-sperrypc-cga"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -4895,8 +4895,8 @@
     "px437-mbytepc230-mono",
     "jacquarda-bastarda-9",
     "departure-mono",
-    "limes-24",
-    "uw-ttyp0-18"
+    "pixel-operator-16",
+    "limes-24"
    ],
    "italic": false,
    "weight-class": "light",
@@ -4961,8 +4961,8 @@
     "px437-mbytepc230-mono",
     "jacquarda-bastarda-9",
     "departure-mono",
-    "limes-24",
-    "uw-ttyp0-18"
+    "pixel-operator-16",
+    "limes-24"
    ],
    "italic": false,
    "weight-class": "light",
@@ -5536,8 +5536,8 @@
     "proggy-square",
     "curie",
     "px437-le-model-d-mono",
-    "cherry-11-r",
-    "px437-wyse700b"
+    "pixel-operator-8",
+    "cherry-11-r"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -6053,7 +6053,7 @@
     "efont-unicode-16",
     "limes-18",
     "galmuri-11",
-    "leggie-18i"
+    "pixel-operator-mono-16"
    ],
    "italic": true,
    "weight-class": "light",
@@ -6315,9 +6315,9 @@
     "uw-ttyp0-18-bold",
     "clean-9x15-bold",
     "leggie-18b",
+    "pixel-operator-16-bold",
     "px437-wang-pro-mono",
-    "px437-acm-vga-9x14",
-    "limes-20-bold"
+    "pixel-operator-mono-hb-16"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -7829,11 +7829,11 @@
    "variant": "24",
    "similar": [
     "jersey-25",
+    "vt323",
     "px437-dos-v-re-ank30",
     "clearlyu-12",
     "px437-ibm-ps-55-re",
-    "uw-ttyp0-22",
-    "limes-32"
+    "uw-ttyp0-22"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -7886,12 +7886,12 @@
    "family": "Jacquarda Bastarda 9",
    "variant": "Regular",
    "similar": [
+    "pixel-operator-16",
     "departure-mono",
     "unixel",
     "px437-mbytepc230-mono",
     "kirsch",
-    "leggie-12",
-    "clean-7x14"
+    "leggie-12"
    ],
    "italic": false,
    "weight-class": "light",
@@ -8003,11 +8003,11 @@
    "variant": "15",
    "similar": [
     "uw-ttyp0-22-bold",
+    "pixel-operator-mono-hb-16",
+    "pixel-operator-16-bold",
     "px437-wang-pro-mono",
     "retro-pixel-thick",
-    "fixed-9x18b",
-    "leggie-24b",
-    "clean-9x15-bold"
+    "fixed-9x18b"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -8064,8 +8064,8 @@
     "retro-pixel-thick",
     "uw-ttyp0-22-bold",
     "px437-wang-pro-mono",
-    "leggie-24",
-    "px437-dos-v-re-jpn30"
+    "pixel-operator-mono-hb-16",
+    "pixel-operator-16-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -8704,8 +8704,8 @@
     "mplus-bitmap-sans-10-bold",
     "retro-pixel-thick",
     "jersey-10",
-    "px437-ibm-pgc",
-    "micro-5"
+    "pixel-operator-mono-16-bold",
+    "pixel-operator-16-bold"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -8891,10 +8891,10 @@
    "similar": [
     "departure-mono",
     "px437-mbytepc230-ega",
+    "pixel-operator-16",
     "cherry-13-r",
     "cozette",
-    "clean-7x14",
-    "kirsch"
+    "clean-7x14"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -9013,12 +9013,12 @@
    "license_file": "fonts/leggie-12bi/LICENSE.txt",
    "bytes": 48768,
    "similar": [
+    "pixel-operator-16-bold",
     "clean-9x15-bold",
     "fixed-6x13o",
+    "pixel-operator-mono-16-bold",
     "px437-acm-vga-9x14",
-    "mplus-bitmap-system-10-bold",
-    "px437-tandy1k-ii-mono",
-    "uw-ttyp0-22-bold"
+    "mplus-bitmap-system-10-bold"
    ],
    "italic": true,
    "weight-class": "bold",
@@ -9205,7 +9205,7 @@
     "limes-18-bold",
     "px437-dos-v-twn16",
     "px437-wang-pro-mono",
-    "uw-ttyp0-18-bold"
+    "pixel-operator-hb-16"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -9265,9 +9265,9 @@
     "fixed-6x13o",
     "clean-9x15-bold",
     "limes-18-bold",
+    "pixel-operator-hb-16",
     "unifont",
-    "px437-wang-pro-mono",
-    "efont-unicode-16"
+    "px437-wang-pro-mono"
    ],
    "italic": true,
    "weight-class": "regular",
@@ -9515,8 +9515,8 @@
     "px437-wang-pro-mono",
     "clean-9x15-bold",
     "limes-18-bold",
-    "fixed-10x20",
-    "carreau-light"
+    "pixel-operator-16-bold",
+    "pixel-operator-mono-16-bold"
    ],
    "italic": true,
    "weight-class": "bold",
@@ -11544,11 +11544,11 @@
    "variant": "Regular",
    "similar": [
     "kiosk-7x7",
+    "pixel-operator-mono-16",
     "fusion-pixel-8-proportional",
     "px437-compis",
     "tiny5",
-    "fairfax-bold",
-    "retro-pixel-thick"
+    "fairfax-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -12584,9 +12584,9 @@
     "kiosk-9x9-bold",
     "fixed-7x13b",
     "fairfax-bold",
+    "pixel-operator-mono-16-bold",
     "tiny5",
-    "px437-cl-stingray-8x19-bold",
-    "galmuri-11-bold"
+    "px437-cl-stingray-8x19-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -12808,11 +12808,11 @@
    "bytes": 17701,
    "similar": [
     "fixed-7x13b",
+    "pixel-operator-mono-16-bold",
     "kiosk-9x9-bold",
+    "pixel-operator-16-bold",
     "nf-pixels",
-    "leggie-12b",
-    "retro-pixel-thick",
-    "fairfax-bold"
+    "leggie-12b"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -13173,6 +13173,866 @@
    "width-class": "normal"
   },
   {
+   "slug": "pixel-operator-16",
+   "name": "Pixel Operator 16 px",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator 16 px by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator",
+   "variant": "16 px",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.111,
+   "width": 0.778,
+   "slant": -0.017,
+   "x-ratio": 0.778,
+   "preview": "previews/pixel-operator-16.txt",
+   "height": 16,
+   "ascent": 13,
+   "descent": 3,
+   "cap-height": 9,
+   "x-height": 7,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-16/pixel-operator-16.txt",
+   "license_file": "fonts/pixel-operator-16/LICENSE.txt",
+   "bytes": 31644,
+   "similar": [
+    "departure-mono",
+    "unixel",
+    "leggie-12",
+    "jacquarda-bastarda-9",
+    "px437-mbytepc230-mono",
+    "uw-ttyp0-14"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "normal"
+  },
+  {
+   "slug": "pixel-operator-16-bold",
+   "name": "Pixel Operator 16 px Bold",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator 16 px Bold by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui",
+    "bold"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator",
+   "variant": "16 px Bold",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.222,
+   "width": 0.88,
+   "slant": -0.017,
+   "x-ratio": 0.778,
+   "preview": "previews/pixel-operator-16-bold.txt",
+   "height": 16,
+   "ascent": 13,
+   "descent": 3,
+   "cap-height": 9,
+   "x-height": 7,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-16-bold/pixel-operator-16-bold.txt",
+   "license_file": "fonts/pixel-operator-16-bold/LICENSE.txt",
+   "bytes": 35297,
+   "similar": [
+    "pixel-operator-mono-hb-16",
+    "fixed-9x18b",
+    "clean-9x15-bold",
+    "px437-wang-pro-mono",
+    "uw-ttyp0-22-bold",
+    "jersey-15"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "pixel-operator-8",
+   "name": "Pixel Operator 8 px",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator 8 px by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui",
+    "small"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator",
+   "variant": "8 px",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 1,
+   "slant": -0.027,
+   "x-ratio": 0.714,
+   "preview": "previews/pixel-operator-8.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-8/pixel-operator-8.txt",
+   "license_file": "fonts/pixel-operator-8/LICENSE.txt",
+   "bytes": 16548,
+   "similar": [
+    "proggy-square",
+    "px437-paradise132-7x9",
+    "cherry-11-r",
+    "clean-6x10",
+    "pxplus-hp-100lx-6x8",
+    "curie"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "pixel-operator-8-bold",
+   "name": "Pixel Operator 8 px Bold",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator 8 px Bold by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui",
+    "small",
+    "bold"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator",
+   "variant": "8 px Bold",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 1.132,
+   "slant": -0.027,
+   "x-ratio": 0.714,
+   "preview": "previews/pixel-operator-8-bold.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-8-bold/pixel-operator-8-bold.txt",
+   "license_file": "fonts/pixel-operator-8-bold/LICENSE.txt",
+   "bytes": 18377,
+   "similar": [
+    "px437-master-512",
+    "pixel-operator-mono-hb-8",
+    "px437-nec-multispeed-bold",
+    "unscii-8",
+    "clean-8x8-bold",
+    "x8y12pxdenkichip"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
+  },
+  {
+   "slug": "pixel-operator-hb-16",
+   "name": "Pixel Operator HB 16 px",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator HB 16 px by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator",
+   "variant": "HB 16 px",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.222,
+   "width": 0.882,
+   "slant": -0.017,
+   "x-ratio": 0.778,
+   "preview": "previews/pixel-operator-hb-16.txt",
+   "height": 17,
+   "ascent": 14,
+   "descent": 3,
+   "cap-height": 9,
+   "x-height": 7,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-hb-16/pixel-operator-hb-16.txt",
+   "license_file": "fonts/pixel-operator-hb-16/LICENSE.txt",
+   "bytes": 37430,
+   "similar": [
+    "pixel-operator-mono-hb-16",
+    "px437-wang-pro-mono",
+    "fixed-9x18b",
+    "clean-9x15-bold",
+    "efont-unicode-14",
+    "leggie-18b"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "pixel-operator-hb-8",
+   "name": "Pixel Operator HB 8 px",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator HB 8 px by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui",
+    "small"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator",
+   "variant": "HB 8 px",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 1.135,
+   "slant": -0.027,
+   "x-ratio": 0.714,
+   "preview": "previews/pixel-operator-hb-8.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-hb-8/pixel-operator-hb-8.txt",
+   "license_file": "fonts/pixel-operator-hb-8/LICENSE.txt",
+   "bytes": 18378,
+   "similar": [
+    "pixel-operator-mono-hb-8",
+    "px437-master-512",
+    "px437-nec-multispeed-bold",
+    "unscii-8",
+    "clean-8x8-bold",
+    "x8y12pxdenkichip"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
+  },
+  {
+   "slug": "pixel-operator-hb-sc-16",
+   "name": "Pixel Operator HB SC 16 px",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator HB SC 16 px by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui",
+    "caps"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator",
+   "variant": "HB SC 16 px",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.222,
+   "width": 0.893,
+   "slant": -0.054,
+   "x-ratio": 0.778,
+   "preview": "previews/pixel-operator-hb-sc-16.txt",
+   "height": 16,
+   "ascent": 13,
+   "descent": 3,
+   "cap-height": 9,
+   "x-height": 7,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-hb-sc-16/pixel-operator-hb-sc-16.txt",
+   "license_file": "fonts/pixel-operator-hb-sc-16/LICENSE.txt",
+   "bytes": 35352,
+   "similar": [
+    "pixel-operator-mono-hb-16",
+    "fixed-9x18b",
+    "clean-9x15-bold",
+    "uw-ttyp0-22-bold",
+    "px437-wang-pro-mono",
+    "px437-acm-vga-9x14"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "pixel-operator-mono-16",
+   "name": "Pixel Operator Mono 16 px",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator Mono 16 px by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui",
+    "monospace"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator Mono",
+   "variant": "16 px",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.111,
+   "width": 0.889,
+   "slant": -0.017,
+   "x-ratio": 0.778,
+   "preview": "previews/pixel-operator-mono-16.txt",
+   "height": 16,
+   "ascent": 13,
+   "descent": 3,
+   "cap-height": 9,
+   "x-height": 7,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-mono-16/pixel-operator-mono-16.txt",
+   "license_file": "fonts/pixel-operator-mono-16/LICENSE.txt",
+   "bytes": 35590,
+   "similar": [
+    "px437-compis",
+    "efont-unicode-12",
+    "px437-olivettithin-9x14",
+    "fixed-9x18",
+    "uw-ttyp0-18",
+    "leggie-18"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "normal"
+  },
+  {
+   "slug": "pixel-operator-mono-16-bold",
+   "name": "Pixel Operator Mono 16 px Bold",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator Mono 16 px Bold by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui",
+    "monospace",
+    "bold"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator Mono",
+   "variant": "16 px Bold",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.222,
+   "width": 0.889,
+   "slant": -0.017,
+   "x-ratio": 0.778,
+   "preview": "previews/pixel-operator-mono-16-bold.txt",
+   "height": 16,
+   "ascent": 13,
+   "descent": 3,
+   "cap-height": 9,
+   "x-height": 7,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-mono-16-bold/pixel-operator-mono-16-bold.txt",
+   "license_file": "fonts/pixel-operator-mono-16-bold/LICENSE.txt",
+   "bytes": 35595,
+   "similar": [
+    "pixel-operator-16-bold",
+    "uw-ttyp0-22-bold",
+    "jersey-15",
+    "unscii-16",
+    "px437-wang-pro-mono",
+    "fixed-9x18b"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "pixel-operator-mono-8",
+   "name": "Pixel Operator Mono 8 px",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator Mono 8 px by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui",
+    "monospace",
+    "small"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator Mono",
+   "variant": "8 px",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 1.143,
+   "slant": -0.027,
+   "x-ratio": 0.714,
+   "preview": "previews/pixel-operator-mono-8.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-mono-8/pixel-operator-mono-8.txt",
+   "license_file": "fonts/pixel-operator-mono-8/LICENSE.txt",
+   "bytes": 18526,
+   "similar": [
+    "px437-vtech-bios",
+    "px437-compaqthin-8x8",
+    "unscii-8-thin",
+    "fixed-12x13ja",
+    "efont-unicode-12",
+    "pixel-operator-hb-8"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "wide"
+  },
+  {
+   "slug": "pixel-operator-mono-8-bold",
+   "name": "Pixel Operator Mono 8 px Bold",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator Mono 8 px Bold by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui",
+    "monospace",
+    "small",
+    "bold"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator Mono",
+   "variant": "8 px Bold",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 1.143,
+   "slant": -0.027,
+   "x-ratio": 0.714,
+   "preview": "previews/pixel-operator-mono-8-bold.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-mono-8-bold/pixel-operator-mono-8-bold.txt",
+   "license_file": "fonts/pixel-operator-mono-8-bold/LICENSE.txt",
+   "bytes": 18531,
+   "similar": [
+    "pixel-operator-hb-8",
+    "unscii-8",
+    "px437-tridentearly-8x8",
+    "px437-master-512",
+    "x8y12pxdenkichip",
+    "fixed-7x14b"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
+  },
+  {
+   "slug": "pixel-operator-mono-hb-16",
+   "name": "Pixel Operator Mono HB 16 px",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator Mono HB 16 px by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui",
+    "monospace"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator Mono",
+   "variant": "HB 16 px",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.222,
+   "width": 0.889,
+   "slant": -0.017,
+   "x-ratio": 0.778,
+   "preview": "previews/pixel-operator-mono-hb-16.txt",
+   "height": 17,
+   "ascent": 13,
+   "descent": 4,
+   "cap-height": 9,
+   "x-height": 7,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-mono-hb-16/pixel-operator-mono-hb-16.txt",
+   "license_file": "fonts/pixel-operator-mono-hb-16/LICENSE.txt",
+   "bytes": 37729,
+   "similar": [
+    "pixel-operator-16-bold",
+    "uw-ttyp0-22-bold",
+    "jersey-15",
+    "fixed-9x18b",
+    "px437-wang-pro-mono",
+    "clean-9x15-bold"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "pixel-operator-mono-hb-8",
+   "name": "Pixel Operator Mono HB 8 px",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator Mono HB 8 px by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui",
+    "monospace",
+    "small"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator Mono",
+   "variant": "HB 8 px",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 1.143,
+   "slant": -0.027,
+   "x-ratio": 0.714,
+   "preview": "previews/pixel-operator-mono-hb-8.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-mono-hb-8/pixel-operator-mono-hb-8.txt",
+   "license_file": "fonts/pixel-operator-mono-hb-8/LICENSE.txt",
+   "bytes": 18532,
+   "similar": [
+    "pixel-operator-hb-8",
+    "px437-master-512",
+    "unscii-8",
+    "px437-tridentearly-8x8",
+    "clean-8x8-bold",
+    "x8y12pxdenkichip"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
+  },
+  {
+   "slug": "pixel-operator-sc-16",
+   "name": "Pixel Operator SC 16 px",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator SC 16 px by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui",
+    "caps"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator",
+   "variant": "SC 16 px",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.111,
+   "width": 0.786,
+   "slant": -0.054,
+   "x-ratio": 0.778,
+   "preview": "previews/pixel-operator-sc-16.txt",
+   "height": 16,
+   "ascent": 13,
+   "descent": 3,
+   "cap-height": 9,
+   "x-height": 7,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-sc-16/pixel-operator-sc-16.txt",
+   "license_file": "fonts/pixel-operator-sc-16/LICENSE.txt",
+   "bytes": 31714,
+   "similar": [
+    "departure-mono",
+    "unixel",
+    "jacquarda-bastarda-9",
+    "px437-mbytepc230-mono",
+    "uw-ttyp0-14",
+    "leggie-12"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "normal"
+  },
+  {
+   "slug": "pixel-operator-sc-16-bold",
+   "name": "Pixel Operator SC 16 px Bold",
+   "author": "Jayvee Enaguas",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixel Operator SC 16 px Bold by Jayvee Enaguas, CC0 1.0",
+   "source": "https://www.dafont.com/pixel-operator.font",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "ui",
+    "caps",
+    "bold"
+   ],
+   "added": "2026-12-07",
+   "family": "Pixel Operator",
+   "variant": "SC 16 px Bold",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.222,
+   "width": 0.889,
+   "slant": -0.054,
+   "x-ratio": 0.778,
+   "preview": "previews/pixel-operator-sc-16-bold.txt",
+   "height": 16,
+   "ascent": 13,
+   "descent": 3,
+   "cap-height": 9,
+   "x-height": 7,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 237,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixel-operator-sc-16-bold/pixel-operator-sc-16-bold.txt",
+   "license_file": "fonts/pixel-operator-sc-16-bold/LICENSE.txt",
+   "bytes": 35319,
+   "similar": [
+    "pixel-operator-mono-hb-16",
+    "clean-9x15-bold",
+    "fixed-9x18b",
+    "px437-acm-vga-9x14",
+    "uw-ttyp0-22-bold",
+    "px437-wang-pro-mono"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
    "slug": "proggy-clean",
    "name": "Proggy Clean",
    "author": "Tristan Grimmer",
@@ -13221,10 +14081,10 @@
    "similar": [
     "uw-ttyp0-14",
     "curie",
+    "pixel-operator-16",
     "px437-mbytepc230-8x16",
     "unixel",
-    "clean-7x12",
-    "kirsch"
+    "clean-7x12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -13337,10 +14197,10 @@
    "similar": [
     "curie",
     "uw-ttyp0-14",
+    "pixel-operator-8",
     "cherry-11-r",
     "px437-mbytepc230-mono",
-    "clean-6x10",
-    "cozette"
+    "clean-6x10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -13809,9 +14669,9 @@
     "clean-8x8-bold",
     "px437-le-model-d-cga",
     "px437-master-512",
-    "px437-acer710-cga",
-    "px437-dtk-bios",
-    "pxplus-hp-100lx-10x11"
+    "pixel-operator-mono-hb-8",
+    "pixel-operator-hb-8",
+    "px437-acer710-cga"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -13984,11 +14844,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "px437-master-512",
+    "pixel-operator-hb-8",
+    "pixel-operator-mono-hb-8",
     "px437-le-model-d-cga",
     "px437-nec-multispeed-bold",
-    "px437-tridentearly-8x8",
-    "clean-8x8-bold",
-    "unscii-8"
+    "px437-tridentearly-8x8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -15639,10 +16499,10 @@
    "similar": [
     "px437-epsonmga-alt",
     "px437-vtech-bios",
+    "pixel-operator-mono-8",
     "px437-sperrypc-cga",
     "px437-toshibatxl2-8x8",
-    "px437-kaypro2k-g",
-    "unscii-8-thin"
+    "px437-kaypro2k-g"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -15696,12 +16556,12 @@
    "bytes": 38185,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "pixel-operator-mono-16",
     "px437-olivettithin-9x16",
     "px437-ibm-dos-iso9",
     "px437-robotron-a7100",
     "px437-dos-v-re-prc19",
-    "uw-ttyp0-16",
-    "px437-compaqthin-8x16"
+    "uw-ttyp0-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -17586,11 +18446,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "px437-master-512",
+    "pixel-operator-8-bold",
+    "pixel-operator-mono-hb-8",
     "px437-nec-multispeed-bold",
     "pxplus-hp-100lx-8x8",
-    "px437-le-model-d-cga",
-    "px437-acm-vga-9x8",
-    "px437-acer710-cga"
+    "px437-le-model-d-cga"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -18531,10 +19391,10 @@
    "similar": [
     "px437-acm-vga-9x8",
     "px437-master-512",
+    "pixel-operator-mono-hb-8",
+    "pixel-operator-hb-8",
     "px437-acer710-cga",
-    "px437-dtk-bios",
-    "px437-tandy1k-i-200l",
-    "px437-tridentearly-8x8"
+    "px437-dtk-bios"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -18647,12 +19507,12 @@
    "bytes": 19904,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "pixel-operator-8-bold",
+    "pixel-operator-mono-hb-8",
     "px437-nec-multispeed-bold",
     "px437-acm-vga-9x8",
     "unscii-8",
-    "px437-tridentearly-8x8",
-    "px437-le-model-d-cga",
-    "px437-nix8810-m35"
+    "px437-tridentearly-8x8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -18890,7 +19750,7 @@
     "departure-mono",
     "cozette",
     "unixel",
-    "leggie-12"
+    "pixel-operator-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -19067,7 +19927,7 @@
     "cozette",
     "clean-7x14",
     "leggie-12",
-    "kirsch"
+    "pixel-operator-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -19358,12 +20218,12 @@
    "bytes": 19917,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "pixel-operator-8-bold",
     "px437-master-512",
+    "pixel-operator-mono-8-bold",
     "px437-tridentearly-8x8",
     "unscii-8",
-    "px437-acm-vga-9x8",
-    "px437-nix8810-m35",
-    "px437-ibm-conv"
+    "px437-acm-vga-9x8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -19540,7 +20400,7 @@
     "px437-tridentearly-8x8",
     "px437-ami-ega-8x8",
     "pxplus-tandy1k-ii-200l",
-    "px437-sigma-rm-8x8"
+    "pixel-operator-mono-8-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -19598,8 +20458,8 @@
     "px437-tridentearly-9x8",
     "px437-nix8810-m35",
     "px437-wang-pro-color",
-    "px437-eaglespcga-alt2",
-    "pxplus-toshibatxl1-8x16"
+    "pixel-operator-mono-8-bold",
+    "px437-eaglespcga-alt2"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -19948,12 +20808,12 @@
    "bytes": 19914,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "pixel-operator-8",
     "cherry-11-r",
     "clean-6x10",
     "uw-ttyp0-12",
     "pxplus-hp-100lx-6x8",
-    "px437-zenith-z-100",
-    "px437-mbytepc230-mono"
+    "px437-zenith-z-100"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -23252,12 +24112,12 @@
    "bytes": 19916,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "pixel-operator-mono-8-bold",
     "unscii-8-alt",
     "px437-nix8810-m35",
     "px437-nec-multispeed-bold",
-    "px437-master-512",
-    "px437-acer-vga-8x8",
-    "px437-olivetti-m15"
+    "pixel-operator-hb-8",
+    "px437-master-512"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -23430,11 +24290,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "unscii-8-alt",
+    "pixel-operator-mono-8-bold",
     "px437-nix8810-m35",
     "px437-nec-multispeed-bold",
-    "px437-acer-vga-9x8",
-    "px437-olivetti-m15",
-    "px437-master-512"
+    "pixel-operator-hb-8",
+    "px437-acer-vga-9x8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -23961,11 +24821,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "px437-compaqthin-8x8",
+    "pixel-operator-mono-8",
     "px437-epsonmga-alt",
     "px437-everexme-7x8",
     "px437-sperrypc-cga",
-    "px437-toshibatxl2-8x8",
-    "px437-kaypro2k-g"
+    "px437-toshibatxl2-8x8"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -24023,8 +24883,8 @@
     "fixed-7x13b",
     "unscii-16",
     "px437-tridentearly-9x8",
-    "mplus-bitmap-system-10-bold",
-    "pxplus-toshibatxl1-8x16"
+    "pixel-operator-mono-8-bold",
+    "pixel-operator-hb-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -24079,11 +24939,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "fixed-9x18b",
+    "pixel-operator-hb-16",
+    "pixel-operator-mono-hb-16",
     "leggie-18b",
     "clean-9x15-bold",
-    "uw-ttyp0-18-bold",
-    "jersey-15",
-    "px437-ibm-ps-55-re"
+    "uw-ttyp0-18-bold"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -24758,9 +25618,9 @@
     "clean-6x8",
     "px437-dos-v-re-jpn12",
     "px437-paradise132-7x9",
+    "pixel-operator-8",
     "cozette",
-    "cherry-11-r",
-    "px437-mbytepc230-ega"
+    "cherry-11-r"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -27720,11 +28580,11 @@
    "variant": "Regular",
    "similar": [
     "departure-mono",
+    "pixel-operator-sc-16",
     "cherry-13-r",
     "leggie-12",
     "px437-mbytepc230-mono",
-    "clean-7x14",
-    "unixel"
+    "clean-7x14"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -27778,12 +28638,12 @@
    "family": "Silkscreen",
    "variant": "Bold",
    "similar": [
+    "pixel-operator-16-bold",
     "fixed-12x13ja",
+    "pixel-operator-mono-16-bold",
     "px437-wyse700a",
     "departure-mono",
-    "leggie-12",
-    "cherry-13-r",
-    "px437-tandy1k-ii-mono"
+    "leggie-12"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -28203,7 +29063,7 @@
     "jacquard-24",
     "pxplus-cordata-ppc-400",
     "px437-dos-v-re-jpn30",
-    "newspaper-arabic-24"
+    "vt323"
    ],
    "italic": false,
    "weight-class": "light",
@@ -28765,12 +29625,12 @@
    "family": "Unixel",
    "variant": "Regular",
    "similar": [
+    "pixel-operator-16",
     "clearlyu-12",
     "departure-mono",
     "px437-mbytepc230-8x16",
     "jacquarda-bastarda-9",
-    "kirsch",
-    "proggy-clean"
+    "kirsch"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -28831,12 +29691,12 @@
    "license_file": "fonts/unscii-16/LICENSE.txt",
    "bytes": 342176,
    "similar": [
+    "pixel-operator-mono-16-bold",
     "pxplus-toshibatxl1-8x16",
     "px437-ati-8x14",
+    "pixel-operator-16-bold",
     "uw-ttyp0-22-bold",
-    "fixed-10x20",
-    "mplus-bitmap-sans-12-bold",
-    "limes-20-bold"
+    "fixed-10x20"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -28897,12 +29757,12 @@
    "license_file": "fonts/unscii-8/LICENSE.txt",
    "bytes": 164385,
    "similar": [
+    "pixel-operator-mono-8-bold",
     "px437-tridentearly-8x8",
+    "pixel-operator-hb-8",
     "px437-master-512",
     "x8y12pxdenkichip",
-    "fixed-8x13b",
-    "k12x8",
-    "curie-bold"
+    "fixed-8x13b"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -28965,10 +29825,10 @@
    "similar": [
     "px437-nix8810-m35",
     "px437-tridentearly-8x8",
+    "pixel-operator-mono-8-bold",
+    "pixel-operator-hb-8",
     "x8y12pxdenkichip",
-    "fixed-8x13b",
-    "curie-bold",
-    "gohufont-11b"
+    "fixed-8x13b"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -29031,10 +29891,10 @@
    "similar": [
     "px437-tridentearly-9x8",
     "px437-nix8810-m35",
+    "pixel-operator-mono-8-bold",
+    "pixel-operator-hb-8",
     "x8y12pxdenkichip",
-    "curie-bold",
-    "fixed-8x13b",
-    "gohufont-11b"
+    "curie-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -29161,12 +30021,12 @@
    "license_file": "fonts/unscii-8-tall/LICENSE.txt",
    "bytes": 316606,
    "similar": [
+    "pixel-operator-mono-8-bold",
     "px437-tridentearly-8x8",
+    "pixel-operator-hb-8",
     "px437-master-512",
     "x8y12pxdenkichip",
-    "fixed-7x14b",
-    "curie-bold",
-    "k12x8"
+    "fixed-7x14b"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -29229,10 +30089,10 @@
    "similar": [
     "px437-sperrypc-cga",
     "px437-fmtowns-re-8x8",
+    "pixel-operator-mono-8",
     "gohufont-14",
     "fixed-9x15",
-    "sony-fixed-8x16",
-    "clean-8x8"
+    "sony-fixed-8x16"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -29431,10 +30291,10 @@
    "similar": [
     "proggy-clean",
     "curie",
+    "pixel-operator-16",
     "clean-7x14",
     "departure-mono",
-    "px437-mbytepc230-mono",
-    "cherry-11-r"
+    "px437-mbytepc230-mono"
    ],
    "italic": false,
    "weight-class": "light",
@@ -29839,7 +30699,7 @@
     "px437-le-model-d-mono",
     "px437-acm-vga-9x14",
     "limes-20-bold",
-    "leggie-18b"
+    "pixel-operator-16-bold"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -29968,12 +30828,12 @@
    "license_file": "fonts/uw-ttyp0-22/LICENSE.txt",
    "bytes": 884007,
    "similar": [
+    "pixel-operator-16",
     "clean-7x14",
     "departure-mono",
     "proggy-clean",
     "px437-mbytepc230-8x16",
-    "unixel",
-    "fixed-9x18b"
+    "unixel"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -30036,16 +30896,75 @@
    "license_file": "fonts/uw-ttyp0-22-bold/LICENSE.txt",
    "bytes": 884012,
    "similar": [
+    "pixel-operator-mono-16-bold",
     "fixed-9x18b",
     "jersey-15",
+    "pixel-operator-16-bold",
     "clean-9x15-bold",
-    "px437-le-model-d-mono",
-    "px437-wang-pro-mono",
-    "unscii-16"
+    "px437-le-model-d-mono"
    ],
    "italic": false,
    "weight-class": "bold",
    "width-class": "normal"
+  },
+  {
+   "slug": "vt323",
+   "name": "VT323",
+   "author": "Peter Hull",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "VT323 by Peter Hull, SIL Open Font License 1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/vt323",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-07",
+   "tags": [
+    "terminal",
+    "retro",
+    "monospace"
+   ],
+   "added": "2026-12-07",
+   "family": "VT323",
+   "variant": "Regular",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 2,
+   "weight": 0.143,
+   "width": 0.714,
+   "slant": -0.013,
+   "x-ratio": 0.714,
+   "preview": "previews/vt323.txt",
+   "height": 32,
+   "ascent": 26,
+   "descent": 6,
+   "cap-height": 14,
+   "x-height": 10,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 564,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/vt323/vt323.txt",
+   "license_file": "fonts/vt323/LICENSE.txt",
+   "bytes": 195102,
+   "similar": [
+    "clearlyu-12",
+    "px437-wang-pro-mono",
+    "px437-dos-v-re-ank30",
+    "pixel-operator-hb-16",
+    "jacquard-24",
+    "limes-32"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "condensed"
   },
   {
    "slug": "x8y12pxdenkichip",
@@ -30099,8 +31018,8 @@
     "px437-sharp-pc3k",
     "fixed-7x14b",
     "unscii-8-tall",
-    "curie-bold",
-    "galmuri-11-bold"
+    "pixel-operator-mono-8-bold",
+    "curie-bold"
    ],
    "italic": false,
    "weight-class": "bold",

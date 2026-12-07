@@ -13,20 +13,20 @@ Korean and dozens of other scripts.
 <img src="docs/library.png" alt="The library in hashfont, in grid view: each family's name drawn in its own font, filters by style, height, writing system, weight and width" width="100%">
 
 <!-- stats -->
-**492 fonts in 169 families, 1,328,123 glyphs**, from 5 to 64 pixels tall.
+**508 fonts in 172 families, 1,332,242 glyphs**, from 5 to 64 pixels tall.
 
 | License | Fonts |
 |---|---|
 | CC-BY-SA-4.0 | 221 |
-| OFL-1.1 | 95 |
+| OFL-1.1 | 96 |
 | HPND | 35 |
 | Public domain | 35 |
+| CC0-1.0 | 24 |
 | MIT | 22 |
 | CC-BY-4.0 | 12 |
 | TTYP0 | 12 |
 | Baekmuk license | 11 |
 | M+ License | 11 |
-| CC0-1.0 | 9 |
 | Kadoma license | 6 |
 | BSD-2-Clause | 6 |
 | 0BSD | 4 |
@@ -35,7 +35,7 @@ Korean and dozens of other scripts.
 | ISAS license | 3 |
 | LicenseRef-Misaki | 3 |
 
-Writing systems (families): Latin 169, Greek 58, Cyrillic 56, Latin Extended 47, Box drawing 33, Hebrew 29, Japanese kana 27, Chinese characters 23, Braille 20, Korean 12, Armenian 9, Georgian 7, Arabic 6, Thai 6, Devanagari 3.
+Writing systems (families): Latin 172, Greek 58, Cyrillic 56, Latin Extended 48, Box drawing 33, Hebrew 29, Japanese kana 27, Chinese characters 23, Braille 20, Korean 12, Armenian 9, Georgian 7, Arabic 6, Thai 6, Devanagari 3.
 <!-- /stats -->
 
 ## Use a font
@@ -95,9 +95,9 @@ commercial use"), read it, change a few glyphs in the text and check the result 
 <!-- catalogue -->
 Click a specimen to open the font's page in hashfont.
 
-[Terminal and code](#terminal-and-code-18-families) · [Game, display and interface](#game-display-and-interface-12-families) · [Blackletter](#blackletter-2-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-31-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
+[Terminal and code](#terminal-and-code-20-families) · [Game, display and interface](#game-display-and-interface-13-families) · [Blackletter](#blackletter-2-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-31-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
 
-### Terminal and code (18 families)
+### Terminal and code (20 families)
 
 #### Cherry
 
@@ -190,6 +190,13 @@ Vinícius Menézio · CC0-1.0 · 13 px · 105 glyphs<br>
 Qwerasd · OFL-1.1 · 12 px · 1,573 glyphs · Greek, Cyrillic, Hebrew, Box drawing, Braille<br>
 [Pixel Code](fonts/pixel-code/)
 
+#### Pixel Operator Mono
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/pixel-operator-mono-8"><img src="specimens/pixel-operator-mono.png" alt="Pixel Operator Mono, specimen" width="800"></a>
+
+Jayvee Enaguas · CC0-1.0 · 6 styles, 8 to 17 px · 237 glyphs<br>
+[8 px](fonts/pixel-operator-mono-8/) · [HB 8 px](fonts/pixel-operator-mono-hb-8/) · [8 px Bold](fonts/pixel-operator-mono-8-bold/) · [16 px](fonts/pixel-operator-mono-16/) · [16 px Bold](fonts/pixel-operator-mono-16-bold/) · [HB 16 px](fonts/pixel-operator-mono-hb-16/)
+
 #### Proggy
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/proggy-small"><img src="specimens/proggy.png" alt="Proggy, specimen" width="829"></a>
@@ -225,7 +232,14 @@ Frederic Cambus · BSD-2-Clause · 6 styles, 8 to 64 px · 1,012 glyphs · Brail
 Brian Swetland and Robey Pointer · MIT · 6 px · 201 glyphs<br>
 [Tom Thumb](fonts/tom-thumb/)
 
-### Game, display and interface (12 families)
+#### VT323
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/vt323"><img src="specimens/vt323.png" alt="VT323, specimen" width="800"></a>
+
+Peter Hull · OFL-1.1 · 32 px · 564 glyphs<br>
+[VT323](fonts/vt323/)
+
+### Game, display and interface (13 families)
 
 #### Bytesized
 
@@ -236,7 +250,7 @@ balt-dev · OFL-1.1 · 10 px · 346 glyphs<br>
 
 #### Carreau
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/carreau-light"><img src="specimens/carreau.png" alt="Carreau, specimen" width="847"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/carreau-light"><img src="specimens/carreau.png" alt="Carreau, specimen" width="643"></a>
 
 Tristan Ulrich · OFL-1.1 · 2 styles, 13 px · 170 glyphs<br>
 [Light](fonts/carreau-light/) · [Bold](fonts/carreau/)
@@ -289,6 +303,13 @@ Steve Gigou · OFL-1.1 · 12 px · 206 glyphs<br>
 
 Joseph White (zep), Lexaloffle Games · CC0-1.0 · 5 px · 95 glyphs<br>
 [PICO-8](fonts/pico-8/)
+
+#### Pixel Operator
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/pixel-operator-8"><img src="specimens/pixel-operator.png" alt="Pixel Operator, specimen" width="800"></a>
+
+Jayvee Enaguas · CC0-1.0 · 9 styles, 8 to 17 px · 237 glyphs<br>
+[8 px](fonts/pixel-operator-8/) · [HB 8 px](fonts/pixel-operator-hb-8/) · [8 px Bold](fonts/pixel-operator-8-bold/) · [16 px](fonts/pixel-operator-16/) · [HB SC 16 px](fonts/pixel-operator-hb-sc-16/) · [SC 16 px](fonts/pixel-operator-sc-16/) · [16 px Bold](fonts/pixel-operator-16-bold/) · [SC 16 px Bold](fonts/pixel-operator-sc-16-bold/) · [HB 16 px](fonts/pixel-operator-hb-16/)
 
 #### Silkscreen
 
@@ -1387,6 +1408,7 @@ To every author whose work is here:
 - **Idrees Hassan**: Monocraft
 - **Institute of Software, Academia Sinica**: GB Fangsong, GB Song
 - **Jason Kottke**: Silkscreen
+- **Jayvee Enaguas**: Pixel Operator, Pixel Operator Mono
 - **Joseph White (zep), Lexaloffle Games**: PICO-8
 - **Kim Jeong-Hwan**: Baekmuk Batang, Baekmuk Dotum, Baekmuk Gulim, Baekmuk Headline
 - **Lee Minseo**: Galmuri
@@ -1395,6 +1417,7 @@ To every author whose work is here:
 - **Mohammad Darvishi**: Unixel
 - **molarmanful**: Kirsch
 - **Num Kadoma**: k12x8, k6x8, k8x12, Misaki
+- **Peter Hull**: VT323
 - **Qwerasd**: Pixel Code
 - **Rebecca Bettencourt (Kreative Software)**: Fairfax
 - **Roman Czyborra, Paul Hardy and contributors**: Unifont

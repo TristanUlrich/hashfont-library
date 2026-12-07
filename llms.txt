@@ -1,6 +1,6 @@
 # hashfont library
 
-> 492 free pixel (bitmap) fonts in 169 families, each with its original license, author and source, measured metrics and downloads (TTF, WOFF2, BDF and the hashfont text source). Every font may be used in commercial products. Part of hashfont, an open source pixel font editor: https://tristanulrich.github.io/hashfont/
+> 508 free pixel (bitmap) fonts in 172 families, each with its original license, author and source, measured metrics and downloads (TTF, WOFF2, BDF and the hashfont text source). Every font may be used in commercial products. Part of hashfont, an open source pixel font editor: https://tristanulrich.github.io/hashfont/
 
 Each font is a plain text file where every glyph is a block of `#` (pixel on) and `.` (pixel off). The machine-readable index of every font (name, author, license, height, glyph count, scripts, coverage, weight, width, look-alikes, file paths) is https://tristanulrich.github.io/hashfont-library/index.json.
 
@@ -14,12 +14,12 @@ Each font is a plain text file where every glyph is a block of `#` (pixel on) an
 - [Free Devanagari pixel fonts](https://tristanulrich.github.io/hashfont-library/c/devanagari/): 3 families
 - [Free Cyrillic pixel fonts](https://tristanulrich.github.io/hashfont-library/c/cyrillic/): 56 families
 - [Free Greek pixel fonts](https://tristanulrich.github.io/hashfont-library/c/greek/): 58 families
-- [Free monospace pixel fonts for terminals and code](https://tristanulrich.github.io/hashfont-library/c/monospace/): 22 families
-- [Free pixel fonts for games](https://tristanulrich.github.io/hashfont-library/c/games/): 15 families
+- [Free monospace pixel fonts for terminals and code](https://tristanulrich.github.io/hashfont-library/c/monospace/): 23 families
+- [Free pixel fonts for games](https://tristanulrich.github.io/hashfont-library/c/games/): 16 families
 - [Free old PC fonts: DOS, CGA, EGA and VGA bitmap fonts](https://tristanulrich.github.io/hashfont-library/c/old-pc/): 103 families
-- [Free tiny pixel fonts, 8 pixels tall or less](https://tristanulrich.github.io/hashfont-library/c/tiny/): 72 families
-- [Free bold pixel fonts](https://tristanulrich.github.io/hashfont-library/c/bold/): 87 families
-- [Free proportional pixel fonts](https://tristanulrich.github.io/hashfont-library/c/proportional/): 24 families
+- [Free tiny pixel fonts, 8 pixels tall or less](https://tristanulrich.github.io/hashfont-library/c/tiny/): 74 families
+- [Free bold pixel fonts](https://tristanulrich.github.io/hashfont-library/c/bold/): 89 families
+- [Free proportional pixel fonts](https://tristanulrich.github.io/hashfont-library/c/proportional/): 25 families
 - [Free blackletter pixel fonts](https://tristanulrich.github.io/hashfont-library/c/blackletter/): 2 families
 
 ## Families
@@ -74,6 +74,8 @@ Each font is a plain text file where every glyph is a block of `#` (pixel on) an
 - [NF Pixels](https://tristanulrich.github.io/hashfont-library/f/nf-pixels/): Steve Gigou, OFL-1.1, 12 px, Latin
 - [PICO-8](https://tristanulrich.github.io/hashfont-library/f/pico-8/): Joseph White (zep), Lexaloffle Games, CC0-1.0, 5 px, Latin
 - [Pixel Code](https://tristanulrich.github.io/hashfont-library/f/pixel-code/): Qwerasd, OFL-1.1, 12 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [Pixel Operator](https://tristanulrich.github.io/hashfont-library/f/pixel-operator/): Jayvee Enaguas, CC0-1.0, 8 to 17 px, Latin
+- [Pixel Operator Mono](https://tristanulrich.github.io/hashfont-library/f/pixel-operator-mono/): Jayvee Enaguas, CC0-1.0, 8 to 17 px, Latin
 - [Proggy](https://tristanulrich.github.io/hashfont-library/f/proggy/): Tristan Grimmer, MIT, 10 to 14 px, Latin
 - [Px437 Acer](https://tristanulrich.github.io/hashfont-library/f/px437-acer/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
 - [Px437 Acer710](https://tristanulrich.github.io/hashfont-library/f/px437-acer710/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin
@@ -191,6 +193,7 @@ Each font is a plain text file where every glyph is a block of `#` (pixel on) an
 - [Unixel](https://tristanulrich.github.io/hashfont-library/f/unixel/): Mohammad Darvishi, OFL-1.1, 20 px, Latin and Arabic
 - [Unscii](https://tristanulrich.github.io/hashfont-library/f/unscii/): viznut, CC0-1.0, 8 to 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
 - [UW ttyp0](https://tristanulrich.github.io/hashfont-library/f/uw-ttyp0/): Uwe Waldmann, TTYP0, 12 to 22 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
+- [VT323](https://tristanulrich.github.io/hashfont-library/f/vt323/): Peter Hull, OFL-1.1, 32 px, Latin and Latin Extended
 - [x8y12pxDenkiChip](https://tristanulrich.github.io/hashfont-library/f/x8y12pxdenkichip/): hicchicc, OFL-1.1, 12 px, Latin, Japanese kana and Chinese characters
 
 ## Optional

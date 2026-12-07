@@ -1,0 +1,19 @@
+{
+  "name": "VT323",
+  "author": "Peter Hull",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "VT323 by Peter Hull, SIL Open Font License 1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/vt323",
+  "original_format": "TTF",
+  "reserved_font_name": false,
+  "converted": "2026-12-07",
+  "tags": [
+    "terminal",
+    "retro",
+    "monospace"
+  ],
+  "added": "2026-12-07",
+  "family": "VT323",
+  "variant": "Regular"
+}

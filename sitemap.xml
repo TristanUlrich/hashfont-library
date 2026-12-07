@@ -10,10 +10,10 @@
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/devanagari/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/cyrillic/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/greek/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://tristanulrich.github.io/hashfont-library/c/monospace/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/c/monospace/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/games/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/old-pc/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://tristanulrich.github.io/hashfont-library/c/tiny/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/c/tiny/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/bold/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/proportional/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/blackletter/</loc><lastmod>2026-12-01</lastmod></url>
@@ -68,6 +68,8 @@
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/nf-pixels/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/pico-8/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/pixel-code/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/f/pixel-operator/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/f/pixel-operator-mono/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/proggy/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/px437-acer/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/px437-acer710/</loc><lastmod>2026-12-01</lastmod></url>
@@ -185,5 +187,6 @@
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/unixel/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/unscii/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/uw-ttyp0/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/f/vt323/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/x8y12pxdenkichip/</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>
