@@ -45,6 +45,34 @@ const familles = [...parFam].sort((a, b) => a[0].localeCompare(b[0])).map(([nom,
 const parSlug = new Map(index.fonts.map((f) => [f.slug, f]));
 const famDe = new Map(familles.flatMap((F) => F.vs.map((v) => [v.slug, F])));
 
+// the hashfont editor's folder, as for build.mjs: node tools/site.mjs <path to hashfont>
+const { pathToFileURL } = await import('node:url');
+const OUTIL_DIR = resolve(process.argv[2] || '..');
+const { lire, poser } = await import(pathToFileURL(join(OUTIL_DIR, 'core/format.js')).href);
+const { COLLECTIONS } = await import(pathToFileURL(join(OUTIL_DIR, 'core/collections.js')).href);
+const mesures = {};
+// the characters of every font, for the library's "has every character of my text" filter:
+// code points as ranges in base 36, each distinct set written once (the old PC fonts share theirs)
+{
+  const parFont = {};
+  const PHRASE = 'The quick brown fox jumps over the lazy dog 1234567890';
+  for (const f of index.fonts) {
+    let texte; try { texte = await readFile(join(racine, f.file), 'utf8'); } catch { continue; }
+    const p = lire(texte);
+    const cps = [...p.glyphes.keys(), ...p.composes.keys()].filter((n) => [...n].length === 1).map((n) => n.codePointAt(0)).sort((a, b) => a - b);
+    const r = []; for (const c of cps) { const l = r.at(-1); if (l && c === l[1] + 1) l[1] = c; else if (!l || c > l[1]) r.push([c, c]); }
+    // for the collections by use: how many characters of ordinary text fit on a 128-pixel line
+    // (an OLED of 128x64), and whether the ten digits all have the same width (scores, clocks)
+    const larg = poser(p, PHRASE).largeur + (p.meta.spacing ?? 1);
+    const ch = [...'0123456789'].map((c) => p.glyphes.has(c) ? poser(p, c).largeur : -1);
+    mesures[f.slug] = [Math.floor(128 * [...PHRASE].length / larg), ch.every((w) => w > 0 && w === ch[0]) ? 1 : 0];
+    parFont[f.slug] = r.map(([a, b]) => (a === b ? a.toString(36) : a.toString(36) + '-' + (b - a).toString(36))).join(',');
+  }
+  const sets = [...new Set(Object.values(parFont))], ix = new Map(sets.map((x, i) => [x, i]));
+  await writeFile(join(racine, 'files', 'mesures.json'), JSON.stringify(mesures) + '\n');
+  await writeFile(join(racine, 'files', 'chars.json'), JSON.stringify({ sets, fonts: Object.fromEntries(Object.entries(parFont).map(([k, v]) => [k, ix.get(v)])) }) + '\n');
+}
+
 // ---------- categories: each answers a real search and lists families that truly fit ----------
 const aEcriture = (sc) => (F) => F.scripts.includes(sc);
 const CATS = [
@@ -64,6 +92,8 @@ const CATS = [
   ['bold', 'Bold pixel fonts', 'Free bold pixel fonts', 'Pixel fonts with thick strokes, measured on their pixels: stems of two pixels or more, or a bold style.', (F) => F.vs.some((v) => v['weight-class'] === 'bold' || /Bold/.test(v.variant || ''))],
   ['proportional', 'Proportional pixel fonts', 'Free proportional pixel fonts', 'Pixel fonts where an i is narrower than an m, for text that reads like print rather than like a terminal.', (F) => F.vs.some((v) => !v.monospace && v.lowercase)],
   ['blackletter', 'Blackletter pixel fonts', 'Free blackletter pixel fonts', 'Gothic letters in pixels.', (F) => F.vs.some((v) => (v.tags || []).includes('blackletter'))],
+  // the collections by use, with the same rules as the editor's "Made for" filter (core/collections.js)
+  ...COLLECTIONS.map((C) => [C.page, `Pixel fonts for ${C.pour}`, `Free pixel fonts for ${C.pour}`, C.regle, (F) => F.vs.some((v) => C.garde(v, mesures[v.slug]))]),
 ].map(([slug, court, titre, intro, garde]) => ({ slug, court, titre, intro, fams: familles.filter(garde) })).filter((c) => c.fams.length >= 2);
 // the list a family belongs to first: what it is made for (its own script for CJK and Arabic, its use otherwise)
 const PRIORITE = ['korean', 'japanese', 'chinese', 'arabic', 'thai', 'devanagari', 'old-pc', 'blackletter', 'monospace', 'games', 'proportional', 'tiny', 'bold', 'hebrew', 'cyrillic', 'greek'];
@@ -244,23 +274,6 @@ ${proches.length ? `<section class="bloc"><h2>Fonts that look like ${E(nom)}</h2
 await mkdir(join(racine, 'files'), { recursive: true });
 await writeFile(join(racine, 'files', 'zips.json'), JSON.stringify(zips) + '\n');
 
-// the characters of every font, for the library's "has every character of my text" filter:
-// code points as ranges in base 36, each distinct set written once (the old PC fonts share theirs)
-{
-  // the hashfont editor's folder, as for build.mjs: node tools/site.mjs <path to hashfont>
-  const { pathToFileURL } = await import('node:url');
-  const { lire } = await import(pathToFileURL(join(resolve(process.argv[2] || '..'), 'core/format.js')).href);
-  const parFont = {};
-  for (const f of index.fonts) {
-    let texte; try { texte = await readFile(join(racine, f.file), 'utf8'); } catch { continue; }
-    const p = lire(texte);
-    const cps = [...p.glyphes.keys(), ...p.composes.keys()].filter((n) => [...n].length === 1).map((n) => n.codePointAt(0)).sort((a, b) => a - b);
-    const r = []; for (const c of cps) { const l = r.at(-1); if (l && c === l[1] + 1) l[1] = c; else if (!l || c > l[1]) r.push([c, c]); }
-    parFont[f.slug] = r.map(([a, b]) => (a === b ? a.toString(36) : a.toString(36) + '-' + (b - a).toString(36))).join(',');
-  }
-  const sets = [...new Set(Object.values(parFont))], ix = new Map(sets.map((x, i) => [x, i]));
-  await writeFile(join(racine, 'files', 'chars.json'), JSON.stringify({ sets, fonts: Object.fromEntries(Object.entries(parFont).map(([k, v]) => [k, ix.get(v)])) }) + '\n');
-}
 
 // ---------- category pages ----------
 for (const c of CATS) {

@@ -21,6 +21,12 @@ Each font is a plain text file where every glyph is a block of `#` (pixel on) an
 - [Free bold pixel fonts](https://tristanulrich.github.io/hashfont-library/c/bold/): 89 families
 - [Free proportional pixel fonts](https://tristanulrich.github.io/hashfont-library/c/proportional/): 25 families
 - [Free blackletter pixel fonts](https://tristanulrich.github.io/hashfont-library/c/blackletter/): 2 families
+- [Free pixel fonts for small screens](https://tristanulrich.github.io/hashfont-library/c/small-screens/): 18 families
+- [Free pixel fonts for scores and clocks](https://tristanulrich.github.io/hashfont-library/c/scores-and-clocks/): 13 families
+- [Free pixel fonts for game dialogue](https://tristanulrich.github.io/hashfont-library/c/game-dialogue/): 10 families
+- [Free pixel fonts for title screens](https://tristanulrich.github.io/hashfont-library/c/title-screens/): 10 families
+- [Free pixel fonts for code and terminals](https://tristanulrich.github.io/hashfont-library/c/code-and-terminals/): 24 families
+- [Free pixel fonts for all of Europe](https://tristanulrich.github.io/hashfont-library/c/all-of-europe/): 41 families
 
 ## Families
 - [Abacus 11](https://tristanulrich.github.io/hashfont-library/f/abacus-11/): ACh-K, OFL-1.1, 15 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
