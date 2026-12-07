@@ -70,25 +70,38 @@ const PRIORITE = ['korean', 'japanese', 'chinese', 'arabic', 'thai', 'devanagari
 const catsDe = (F) => CATS.filter((c) => c.fams.includes(F)).sort((a, b) => PRIORITE.indexOf(a.slug) - PRIORITE.indexOf(b.slug));
 
 // ---------- page frame ----------
-const CSS = `:root{--fond:#fbfbf9;--encre:#17181c;--gris:#62646c;--trait:#e4e4df;--doux:#f1f1ec}
-@media (prefers-color-scheme:dark){:root{--fond:#121316;--encre:#efefe9;--gris:#a3a5ad;--trait:#2a2c32;--doux:#1b1c20}img.spec{filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen}}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--fond);color:var(--encre);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:980px;margin:0 auto;padding:22px 16px 80px}a{color:var(--encre);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
-nav.top{display:flex;gap:6px 18px;align-items:center;flex-wrap:wrap;font-size:15px;margin-bottom:26px}nav.top a{text-decoration:none;font-weight:600}nav.top .moi{margin-right:auto;font-weight:700}
-nav.fil{font-size:14px;color:var(--gris);margin-bottom:10px}nav.fil a{color:var(--gris)}
-h1{font-size:clamp(28px,6vw,40px);line-height:1.12;margin:0 0 10px;letter-spacing:-.02em}h2{font-size:21px;margin:44px 0 12px;letter-spacing:-.01em}h3{font-size:16px;margin:22px 0 6px}
-p{margin:0 0 14px;max-width:70ch}p.meta{color:var(--gris)}.lead{font-size:18px}
-img.spec{display:block;max-width:100%;height:auto;margin:14px 0;image-rendering:pixelated}
-.vif{overflow-wrap:anywhere;margin:10px 0;line-height:1.25;-webkit-font-smoothing:none;font-smooth:never;font-synthesis:none}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.actions a{display:inline-block;padding:10px 16px;border:1px solid var(--trait);border-radius:9px;text-decoration:none;font-weight:600;background:var(--fond)}
-.actions a.plein{background:var(--encre);color:var(--fond);border-color:var(--encre)}
-.tab{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--trait);vertical-align:top;white-space:nowrap}td.l{white-space:normal}th{color:var(--gris);font-weight:500}
-.fam{display:block;padding:20px 0;border-bottom:1px solid var(--trait);text-decoration:none}.fam b{font-size:18px}.fam span{color:var(--gris);font-size:14px;display:block}
-.cats{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 6px;padding:0;list-style:none}.cats a{display:inline-block;padding:6px 12px;border-radius:99px;background:var(--doux);text-decoration:none;font-size:14px}
-.glyphes{font-size:var(--t);line-height:1.3;word-break:break-all;letter-spacing:.15em;background:var(--doux);padding:14px;border-radius:10px}
-code,pre{font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}code{background:var(--doux);padding:1px 6px;border-radius:5px}pre{background:var(--doux);padding:14px;border-radius:10px;overflow-x:auto}
-dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 18px;margin:0}dt{color:var(--gris)}dd{margin:0;overflow-wrap:anywhere}
-footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--trait);font-size:14px;color:var(--gris)}footer a{color:var(--gris)}`;
+const POL = '/hashfont/app/polices/';
+const CSS = `@font-face{font-family:Ronzino;src:url(${POL}Ronzino-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:Ronzino;src:url(${POL}Ronzino-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:Ronzino;src:url(${POL}Ronzino-Bold.woff2) format('woff2');font-weight:700;font-display:swap}@font-face{font-family:Necto;src:url(${POL}NectoMono-Regular.woff2) format('woff2');font-display:swap}
+:root{--fond:#fbfbf9;--blanc:#fff;--tete:#f3f3f0;--encre:#17181c;--gris:#6c6e76;--gris-2:#9a9ca3;--trait:#e4e4df;--texte:#393b42}
+@media (prefers-color-scheme:dark){:root{--fond:#121316;--blanc:#18191d;--tete:#1f2025;--encre:#efefe9;--gris:#a3a5ad;--gris-2:#75777f;--trait:#2a2c32;--texte:#c9cbd2}img.spec{filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--fond);color:var(--encre);font:15px/1.55 Ronzino,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--encre);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+.barre{display:flex;align-items:center;justify-content:space-between;gap:12px;height:52px;padding:0 12px;border-bottom:1px solid var(--trait)}
+.marque{display:inline-flex;align-items:center;gap:8px;padding:0 10px 0 3px;height:32px;text-decoration:none;font-weight:700;font-size:16px;letter-spacing:-.01em}.marque i{display:grid;place-items:center;width:26px;height:26px;border-radius:7px;background:var(--encre);color:var(--fond)}.marque svg{width:17px;height:17px;fill:currentColor;shape-rendering:crispEdges}
+.vues{display:inline-flex;gap:2px;padding:3px;border-radius:10px;background:var(--tete)}.vues a{display:inline-flex;align-items:center;min-height:30px;padding:0 13px;border-radius:8px;color:var(--gris);text-decoration:none;font-weight:500;font-size:13.5px}.vues a:hover{color:var(--encre)}.vues a[aria-current]{background:var(--blanc);color:var(--encre);box-shadow:0 1px 2px rgba(23,24,28,.08)}
+main{max-width:1240px;margin:0 auto;padding:20px 16px 80px}
+.haut{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin-bottom:18px;color:var(--gris);font-size:14px}.retour{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 14px 0 10px;border:1px solid var(--trait);border-radius:10px;background:var(--blanc);text-decoration:none;font-weight:600}.retour:hover{border-color:var(--encre)}
+nav.fil a{color:var(--gris)}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.08;margin:0 0 8px;letter-spacing:-.02em}h2{font-size:16px;margin:0 0 12px}h3{font-size:14px;margin:18px 0 6px}
+p{margin:0 0 12px;max-width:72ch}.qui{color:var(--gris)}.lead,.desc{color:var(--texte);font-size:15.5px;line-height:1.6}.meta{color:var(--gris);font-size:14px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 20px}.actions a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--trait);border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;background:var(--blanc)}.actions a:hover{border-color:var(--encre)}.actions a.plein{background:var(--encre);color:var(--fond);border-color:var(--encre)}
+.carte{background:var(--blanc);border:1px solid var(--trait);border-radius:16px;padding:18px 20px 20px;margin:0 0 14px;min-width:0}
+.cols{display:grid;gap:14px}.cols>div{min-width:0}@media (min-width:1000px){main{padding:20px 40px 96px}.cols{grid-template-columns:minmax(0,1fr) 380px;align-items:start}}
+img.spec{display:block;max-width:100%;height:auto;image-rendering:pixelated}
+.vif{overflow-wrap:anywhere;margin:12px 0 0;line-height:1.25;-webkit-font-smoothing:none;font-smooth:never;font-synthesis:none}
+.tab{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--trait);vertical-align:top;white-space:nowrap}tr:last-child td{border-bottom:0}td.l{white-space:normal}th{color:var(--gris);font-weight:500;font-size:13px}
+.fams{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}.fam{display:grid;gap:6px;align-content:start;padding:16px 18px;background:var(--blanc);border:1px solid var(--trait);border-radius:14px;text-decoration:none;overflow:hidden}.fam:hover{border-color:var(--gris-2)}.fam b{font-size:16px}.fam span{color:var(--gris);font-size:13px}.fam img{margin-top:6px}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}.cats a{display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:99px;background:var(--blanc);border:1px solid var(--trait);text-decoration:none;font-size:14px;font-weight:500}.cats a:hover{border-color:var(--encre)}
+.insignes{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.insignes span{padding:2px 8px;border-radius:6px;background:var(--tete);font-size:12.5px;color:var(--gris)}
+.couv{display:grid;gap:6px;font-size:14px}.couv div{display:grid;grid-template-columns:120px 1fr 44px;align-items:center;gap:10px}.couv i{display:block;height:4px;border-radius:2px;background:var(--tete);overflow:hidden}.couv i b{display:block;height:100%;background:var(--gris)}.couv span:last-child{text-align:right;font:12px Necto,monospace;color:var(--gris)}
+.fmt{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;padding:10px 10px 10px 14px;border:1px solid var(--trait);border-radius:10px;background:var(--fond);margin-bottom:6px}.fmt b{display:block;font-weight:600}.fmt small{color:var(--gris);font-size:12.5px}.fmt a{display:inline-flex;align-items:center;justify-content:center;min-width:64px;min-height:34px;border:1px solid var(--trait);border-radius:8px;background:var(--blanc);text-decoration:none;font:13px Necto,monospace}
+.zip{display:flex;justify-content:center;align-items:center;min-height:44px;margin-top:10px;border-radius:10px;background:var(--encre);color:var(--fond);text-decoration:none;font-weight:600}
+.glyphes{font-size:var(--t);line-height:1.3;word-break:break-all;letter-spacing:.15em;background:var(--fond);border:1px solid var(--trait);padding:14px;border-radius:10px}
+code,pre{font:13px/1.55 Necto,ui-monospace,SFMono-Regular,Menlo,monospace}code{background:var(--tete);padding:1px 6px;border-radius:5px}pre{background:var(--fond);border:1px solid var(--trait);padding:14px 16px;border-radius:10px;overflow-x:auto;margin:0}
+.lic{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px;margin:0;font-size:14px}.lic dt{color:var(--gris)}.lic dd{margin:0;overflow-wrap:anywhere}
+.bloc{margin-top:36px}
+main>h2{margin-top:36px}main>h1+p.lead{margin-bottom:4px}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--trait);font-size:13.5px;color:var(--gris)}footer a{color:var(--gris)}`;
 const page = ({ titre, description, chemin, image, corps, jsonld = [], head = '' }) => `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${E(titre)}</title><meta name="description" content="${E(description)}"><link rel="canonical" href="${E(SITE + chemin)}">
@@ -96,13 +109,13 @@ const page = ({ titre, description, chemin, image, corps, jsonld = [], head = ''
 <meta property="og:url" content="${E(SITE + chemin)}">${image ? `<meta property="og:image" content="${E(image)}"><meta name="twitter:card" content="summary_large_image">` : ''}
 <meta name="referrer" content="strict-origin-when-cross-origin"><meta name="color-scheme" content="light dark"><link rel="alternate" type="application/json" href="${SITE}index.json" title="Library index">
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...j }).replace(/</g, '\\u003c')}</script>`).join('\n')}
-<style>${CSS}</style>${head}</head><body><main>
-<nav class="top" aria-label="Site"><a class="moi" href="${SITE}">hashfont library</a><a href="${SITE}#by-writing-system">Writing systems</a><a href="${SITE}#by-use">Uses</a><a href="${APP}#library">Browse in the editor</a><a href="${REPO}">GitHub</a></nav>
+<style>${CSS}</style>${head}</head><body>
+<header class="barre"><a class="marque" href="${OUTIL}"><i><svg viewBox="-.25 -.25 5.5 5.5" aria-hidden="true"><rect x="1" y="0" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="2" y="1" width="1" height="1"/><rect x="3" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/></svg></i>hashfont</a><nav class="vues" aria-label="Views"><a href="${APP}">Editor</a><a href="${APP}#library" aria-current="page">Library</a></nav></header><main>
 ${corps}
 <footer><p>${nb(index.count)} free pixel fonts in ${familles.length} families, each kept with its original license and a link to its source. Every font is a <a href="https://github.com/TristanUlrich/hashfont/blob/main/docs/FORMAT.md">hashfont text file</a> that you can open and change in <a href="${OUTIL}">hashfont</a>, the pixel font editor. <a href="${REPO}/blob/main/CONTRIBUTING.md">Add your font</a> · <a href="${SITE}index.json">index.json</a> · <a href="${SITE}llms.txt">llms.txt</a> · <a href="https://tristanulrich.github.io/hashfont/legal.html">Legal notice and privacy</a></p></footer>
 </main></body></html>`;
 const fil = (etapes) => ({ '@type': 'BreadcrumbList', itemListElement: etapes.map(([nom, u], i) => ({ '@type': 'ListItem', position: i + 1, name: nom, item: SITE + u })) });
-const filHtml = (etapes) => `<nav class="fil" aria-label="Breadcrumb">${etapes.map(([nom, u], i) => (i < etapes.length - 1 ? `<a href="${SITE + u}">${E(nom)}</a> › ` : E(nom))).join('')}</nav>`;
+const filHtml = (etapes) => `<div class="haut"><a class="retour" href="${APP}#library"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>All fonts</a><nav class="fil" aria-label="Breadcrumb">${etapes.map(([nom, u], i) => (i < etapes.length - 1 ? `<a href="${SITE + u}">${E(nom)}</a> › ` : E(nom))).join('')}</nav></div>`;
 const carte = (F, rel) => { const [w, h] = tailles[F.sl] || [1600, 600]; const v = F.vs;
   return `<a class="fam" href="${rel}f/${F.sl}/"><b>${E(F.nom)}</b><span>${E(F.rep.author)} · ${E(F.rep.license)} · ${v.length > 1 ? `${v.length} styles, ${F.h0 === F.h1 ? F.h0 : F.h0 + ' to ' + F.h1} px` : F.h0 + ' px'} · ${nb(Math.max(...v.map((x) => x.glyphs)))} glyphs</span><img class="spec" src="${rel}specimens/${F.sl}.png" alt="${E(F.nom)} pixel font specimen" width="${Math.round(w / 2)}" height="${Math.round(h / 2)}" loading="lazy" decoding="async"></a>`; };
 
@@ -129,6 +142,7 @@ const TEXTES = { 'Japanese kana': 'いろはにほへと ちりぬるを', 'Chin
 await rm(join(racine, 'f'), { recursive: true, force: true });
 await rm(join(racine, 'c'), { recursive: true, force: true });
 let pagesOk = 0;
+const zips = {};
 for (const F of familles) {
   const { nom, sl, vs, rep: f } = F, [w, h] = tailles[sl] || [1600, 600];
   const woff = await existe(`files/${f.slug}/${f.slug}.woff2`), zipT = await existe(`dist/zips/${sl}.zip`);
@@ -149,23 +163,27 @@ for (const F of familles) {
   const proches = [...new Set((f.similar || []).map((s) => famDe.get(s)).filter((x) => x && x !== F))].slice(0, 6);
   const cats = catsDe(F);
   const latin = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?&@#%+-=/()[]{}<>.,;:\'"'].join('');
+  const zipUrl = zipT ? `${DL}${sl}.zip` : '';
+  if (zipT) zips[sl] = zipT;
+  const dlRep = [[`${DL}${f.slug}.ttf`, 'TrueType', 'Computers, apps, Unity, GameMaker', '.ttf'], woff ? [`../../files/${f.slug}/${f.slug}.woff2`, 'WOFF2', 'Websites', '.woff2'] : null,
+    [`../../${E(f.file)}`, 'Text file', 'Every glyph in # and ., to change it', '.txt']].filter(Boolean);
   const corps = `${filHtml([['Library', ''], ...(cats[0] ? [[cats[0].court, `c/${cats[0].slug}/`]] : []), [nom, `f/${sl}/`]])}
 <h1>${E(nom)}</h1>
-<p class="lead">${E(presentation(F))}</p>
-<img class="spec" src="../../specimens/${sl}.png" alt="${E(nom)} pixel font specimen: its name, a pangram and its digits drawn in the font" width="${Math.round(w / 2)}" height="${Math.round(h / 2)}">
-<div class="actions"><a class="plein" href="${APP}#font/${E(f.slug)}">Try it with your own text</a>${zipT ? `<a href="${DL}${sl}.zip">${vs.length > 1 ? `Download all ${vs.length} styles` : 'Download'} (.zip, ${ko(zipT)})</a>` : ''}<a href="${APP}#font/${E(f.slug)}">Open in the editor</a>${url(f.source) ? `<a href="${E(f.source)}" rel="nofollow noopener ugc">Original release</a>` : ''}</div>
-${vif ? `<h2>Live sample</h2><p class="meta">Real text in ${E(f.name)}, at ${echelle}× its size so every pixel stays square. Select it, copy it.</p>${essais.map((t) => `<p class="vif" lang="${/[ぁ-ゟ]/.test(t) ? 'ja' : /[가-힣]/.test(t) ? 'ko' : /[一-鿿]/.test(t) ? 'zh' : /[؀-ۿ]/.test(t) ? 'ar' : /[֐-׿]/.test(t) ? 'he' : 'en'}"${/[؀-ۿ֐-׿]/.test(t) ? ' dir="rtl"' : ''} style="font-family:'${E(f.slug)}',monospace;font-size:${f.height * echelle}px">${E(t)}</p>`).join('')}
-${latinOk ? `<p class="glyphes vif" style="font-family:'${E(f.slug)}',monospace;--t:${f.height * Math.max(1, echelle - (echelle > 2 ? 1 : 0))}px">${E(latin)}</p>` : ''}` : ''}
-<h2>Styles and downloads</h2>
-<div class="tab"><table><tr><th>Style</th><th>Height</th><th>Glyphs</th><th>Look</th><th>Files</th></tr>
+<p class="qui">by ${E(f.author)} · ${E(f.license)} · ${nb(Math.max(...vs.map((x) => x.glyphs)))} glyphs${vs.length > 1 ? ` · ${vs.length} styles` : ''}</p>
+<p class="desc">${E(presentation(F))}</p>
+<div class="actions"><a class="plein" href="${APP}#font/${E(f.slug)}">Open in the editor</a>${zipUrl ? `<a href="#download">Download</a>` : ''}<a href="${APP}#font/${E(f.slug)}">Try it with your own text</a>${url(f.source) ? `<a href="${E(f.source)}" rel="nofollow noopener ugc">Original release</a>` : ''}</div>
+<section class="carte"><img class="spec" src="../../specimens/${sl}.png" alt="${E(nom)} pixel font specimen: its name, a pangram and its digits drawn in the font" width="${Math.round(w / 2)}" height="${Math.round(h / 2)}">
+${vif ? `${essais.map((t) => `<p class="vif" lang="${/[ぁ-ゟ]/.test(t) ? 'ja' : /[가-힣]/.test(t) ? 'ko' : /[一-鿿]/.test(t) ? 'zh' : /[؀-ۿ]/.test(t) ? 'ar' : /[֐-׿]/.test(t) ? 'he' : 'en'}"${/[؀-ۿ֐-׿]/.test(t) ? ' dir="rtl"' : ''} style="font-family:'${E(f.slug)}',monospace;font-size:${f.height * echelle}px">${E(t)}</p>`).join('\n')}
+${latinOk ? `<p class="glyphes vif" style="font-family:'${E(f.slug)}',monospace;--t:${f.height * Math.max(1, echelle - (echelle > 2 ? 1 : 0))}px">${E(latin)}</p>` : ''}
+<p class="meta" style="margin:12px 0 0">Live text in ${E(f.name)}, at ${echelle}× its size so every pixel stays square. Select it, copy it.</p>` : ''}</section>
+${vs.length > 1 ? `<section class="carte"><h2>Styles</h2><div class="tab"><table><tr><th>Style</th><th>Height</th><th>Glyphs</th><th>Look</th><th>Files</th></tr>
 ${lignes.join('\n')}
-</table></div>
-<p class="meta">TTF works in every program; WOFF2 is the compressed file for websites; the .txt is the source, a block of <code>#</code> and <code>.</code> per glyph. The .zip holds every style as TTF, WOFF2 and BDF (for X11, terminals, game engines and microcontroller libraries), the sources and the license.</p>
-<h2>Writing systems and languages</h2>
-<p>${E(liste(F.scripts))}.</p>
-${cv.length ? `<div class="tab"><table><tr><th>Character set</th><th>Covered</th></tr>${cv.map(([k, p]) => `<tr><td>${E(k)}</td><td>${+p}%</td></tr>`).join('')}</table></div>` : ''}
-<h2>Use it in a game, on a screen or on the web</h2>
-<p>The .zip has ${E(f.name)} ready for each of these. Pixel fonts stay sharp at whole multiples of their height: ${f.height}, ${f.height * 2} or ${f.height * 3} pixels.</p>
+</table></div></section>` : ''}
+<div class="cols"><div>
+<section class="carte"><h2>Writing systems and languages</h2><p class="insignes">${F.scripts.map((x) => `<span>${E(x)}</span>`).join('')}</p>
+${cv.length ? `<div class="couv">${cv.map(([k, p]) => `<div><span>${E(k)}</span><i><b style="width:${+p}%"></b></i><span>${+p}%</span></div>`).join('')}</div>` : ''}</section>
+<section class="carte"><h2>Use it in a game, on a screen or on the web</h2>
+<p class="meta">The .zip has ${E(f.name)} ready for each of these. Pixel fonts stay sharp at whole multiples of their height: ${f.height}, ${f.height * 2} or ${f.height * 3} pixels.</p>
 <h3>Godot, LÖVE, libGDX, MonoGame (BMFont)</h3>
 <pre># Godot 4: copy bmfont/${E(f.slug)}.fnt and its PNG into the project, set
 # Project Settings > Rendering > Textures > Default Texture Filter to Nearest,
@@ -181,7 +199,7 @@ this.add.bitmapText(8, 8, '${E(f.slug)}', 'Hello', ${f.height});</pre>
 display.setFont(&amp;${E(gfxNom(f))});
 display.setCursor(0, ${f.ascent ?? f.height});
 display.print("Hello");</pre>
-<p class="meta">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font ${E(f.slug)}.ttf --size ${f.height} --bpp 1 --format lvgl</code>.</p>
+<p class="meta" style="margin-top:10px">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font ${E(f.slug)}.ttf --size ${f.height} --bpp 1 --format lvgl</code>.</p>
 <h3>Web</h3>
 <pre>@font-face {
   font-family: "${E(nom)}";
@@ -192,16 +210,22 @@ display.print("Hello");</pre>
   font-family: "${E(nom)}", monospace;
   font-size: ${f.height * 2}px;
   -webkit-font-smoothing: none;
-}</pre>
-<h2>License</h2>
-<dl><dt>License</dt><dd>${SPDX[f.license] ? `<a href="${SPDX[f.license]}" rel="license">${E(f.license)}</a>` : E(f.license)}, <a href="../../${E(f.license_file)}">full text</a></dd>
+}</pre></section>
+</div><aside>
+<section class="carte" id="download"><h2>Download</h2>
+${dlRep.map(([u2, t, q, x]) => `<div class="fmt"><div><b>${t}</b><small>${q}</small></div><a href="${u2}" download>${x}</a></div>`).join('')}
+${zipUrl ? `<a class="zip" href="${zipUrl}">${vs.length > 1 ? `All ${vs.length} styles, every format` : 'Every format'} (.zip, ${ko(zipT)})</a>
+<p class="meta" style="margin:8px 0 0">TTF, WOFF2, BDF, BMFont for game engines and Arduino headers, with the sources and the license.</p>` : ''}</section>
+<section class="carte"><h2>License</h2>
+<dl class="lic"><dt>License</dt><dd>${SPDX[f.license] ? `<a href="${SPDX[f.license]}" rel="license">${E(f.license)}</a>` : E(f.license)}, <a href="../../${E(f.license_file)}">full text</a></dd>
 <dt>Commercial use</dt><dd>${f.commercial ? 'Yes, in work you sell; check the license before selling the font itself' : 'Check the license first'}</dd>
 <dt>Credit line</dt><dd><code>${E(f.attribution || `${f.name} by ${f.author}`)}</code></dd>
 <dt>Author</dt><dd>${E(f.author)}</dd>
 ${f.based_on ? `<dt>Based on</dt><dd>${url(f.based_on.source) ? `<a href="${E(f.based_on.source)}" rel="nofollow noopener ugc">${E(f.based_on.name)}</a>` : E(f.based_on.name)} by ${E(f.based_on.author)}, renamed as its license asks</dd>` : ''}
-<dt>Source</dt><dd>${url(f.source) ? `<a href="${E(f.source)}" rel="nofollow noopener ugc">${E(f.source.replace(/^https:\/\//, ''))}</a>` : 'see the license file'}, converted from ${E(f.original_format || 'the original')} on ${E(f.converted || f.added || '')}</dd></dl>
-${proches.length ? `<h2>Fonts that look like ${E(nom)}</h2><p class="meta">Found by comparing the shapes of their letters, pixel by pixel.</p>${proches.map((P) => carte(P, '../../')).join('\n')}` : ''}
-${cats.length ? `<h2>In these lists</h2><ul class="cats">${cats.map((c) => `<li><a href="../../c/${c.slug}/">${E(c.court)}</a></li>`).join('')}</ul>` : ''}`;
+<dt>Source</dt><dd>${url(f.source) ? `<a href="${E(f.source)}" rel="nofollow noopener ugc">${E(f.source.replace(/^https:\/\//, ''))}</a>` : 'see the license file'}, converted from ${E(f.original_format || 'the original')} on ${E(f.converted || f.added || '')}</dd></dl></section>
+</aside></div>
+${cats.length ? `<section class="bloc"><h2>In these lists</h2><ul class="cats">${cats.map((c) => `<li><a href="../../c/${c.slug}/">${E(c.court)}</a></li>`).join('')}</ul></section>` : ''}
+${proches.length ? `<section class="bloc"><h2>Fonts that look like ${E(nom)}</h2><p class="meta">Found by comparing the shapes of their letters, pixel by pixel.</p><div class="fams">${proches.map((P) => carte(P, '../../')).join('\n')}</div></section>` : ''}`;
   const head = vif ? `<link rel="preload" href="../../files/${f.slug}/${f.slug}.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:'${f.slug.replace(/'/g, '')}';src:url("../../files/${f.slug}/${f.slug}.woff2") format("woff2");font-display:swap}</style>` : '';
   const oeuvre = { '@type': 'CreativeWork', '@id': `${SITE}f/${sl}/#font`, name: nom, alternateName: vs.map((x) => x.name).filter((x) => x !== nom).slice(0, 20), description: presentation(F),
     genre: 'Pixel font', keywords: ['pixel font', 'bitmap font', ...F.scripts.filter((s) => s !== 'Latin').map((s) => s + ' pixel font'), ...(f.monospace ? ['monospace font'] : [])].join(', '),
@@ -216,6 +240,28 @@ ${cats.length ? `<h2>In these lists</h2><ul class="cats">${cats.map((c) => `<li>
   pagesOk++;
 }
 
+// the size of each family .zip, for the library of the editor
+await mkdir(join(racine, 'files'), { recursive: true });
+await writeFile(join(racine, 'files', 'zips.json'), JSON.stringify(zips) + '\n');
+
+// the characters of every font, for the library's "has every character of my text" filter:
+// code points as ranges in base 36, each distinct set written once (the old PC fonts share theirs)
+{
+  // the hashfont editor's folder, as for build.mjs: node tools/site.mjs <path to hashfont>
+  const { pathToFileURL } = await import('node:url');
+  const { lire } = await import(pathToFileURL(join(resolve(process.argv[2] || '..'), 'core/format.js')).href);
+  const parFont = {};
+  for (const f of index.fonts) {
+    let texte; try { texte = await readFile(join(racine, f.file), 'utf8'); } catch { continue; }
+    const p = lire(texte);
+    const cps = [...p.glyphes.keys(), ...p.composes.keys()].filter((n) => [...n].length === 1).map((n) => n.codePointAt(0)).sort((a, b) => a - b);
+    const r = []; for (const c of cps) { const l = r.at(-1); if (l && c === l[1] + 1) l[1] = c; else if (!l || c > l[1]) r.push([c, c]); }
+    parFont[f.slug] = r.map(([a, b]) => (a === b ? a.toString(36) : a.toString(36) + '-' + (b - a).toString(36))).join(',');
+  }
+  const sets = [...new Set(Object.values(parFont))], ix = new Map(sets.map((x, i) => [x, i]));
+  await writeFile(join(racine, 'files', 'chars.json'), JSON.stringify({ sets, fonts: Object.fromEntries(Object.entries(parFont).map(([k, v]) => [k, ix.get(v)])) }) + '\n');
+}
+
 // ---------- category pages ----------
 for (const c of CATS) {
   const nf = c.fams.reduce((s, F) => s + F.vs.length, 0);
@@ -224,7 +270,7 @@ for (const c of CATS) {
 <p class="lead">${E(c.intro)}</p>
 <p class="meta">${c.fams.length} families, ${nb(nf)} fonts. Each one may be downloaded, changed and shared, and keeps its license and its author's name.</p>
 <div class="tab"><table><tr><th>Family</th><th>Heights</th><th>Glyphs</th><th>License</th></tr>${c.fams.map((F) => `<tr><td><a href="../../f/${F.sl}/">${E(F.nom)}</a></td><td>${F.h0 === F.h1 ? F.h0 : F.h0 + '–' + F.h1} px</td><td>${nb(Math.max(...F.vs.map((x) => x.glyphs)))}</td><td>${E(F.rep.license)}</td></tr>`).join('')}</table></div>
-${c.fams.map((F) => carte(F, '../../')).join('\n')}
+<div class="fams" style="margin-top:18px">${c.fams.map((F) => carte(F, '../../')).join('\n')}</div>
 <h2>Other lists</h2><ul class="cats">${CATS.filter((x) => x !== c).map((x) => `<li><a href="../${x.slug}/">${E(x.court)}</a></li>`).join('')}</ul>`;
   await mkdir(join(racine, 'c', c.slug), { recursive: true });
   await writeFile(join(racine, 'c', c.slug, 'index.html'), page({ titre: `${c.titre} · hashfont library`, description: `${c.titre}: ${c.fams.length} families, ${nf} fonts, free for commercial use. ${c.intro}`.slice(0, 300),
@@ -246,7 +292,7 @@ const accueil = `<h1>Free pixel fonts</h1>
 <p>Every license was read at the source before a font came in. Fonts whose license reserves their name were renamed, as the license asks, and say what they are based on. Old X11 fonts numbered in Japanese, Chinese and Korean encodings were renumbered in Unicode. Each font is a plain text file where every glyph is a block of <code>#</code> and <code>.</code>; the weight, width, stroke and look-alikes on every page are measured on those pixels, not guessed from names. The fonts are checked automatically on every change.</p>
 <div class="tab"><table><tr><th>License</th><th>Fonts</th></tr>${licences.map(([l, n]) => `<tr><td>${SPDX[l] ? `<a href="${SPDX[l]}">${E(l)}</a>` : E(l)}</td><td>${n}</td></tr>`).join('')}</table></div>
 <h2>All ${familles.length} families</h2>
-${familles.map((F) => carte(F, '')).join('\n')}`;
+<div class="fams">${familles.map((F) => carte(F, '')).join('\n')}</div>`;
 await writeFile(join(racine, 'index.html'), page({ titre: 'Free pixel fonts: 488 bitmap fonts for games, terminals and every script · hashfont library'.replace('488', index.count),
   description: `${index.count} free pixel fonts in ${familles.length} families: terminal, game, old PC (DOS, VGA), blackletter, Japanese, Chinese, Korean and Arabic bitmap fonts. Download TTF, WOFF2, BDF, each with its license.`,
   chemin: '', image: `${SITE}docs/library.png`, corps: accueil,
