@@ -76,7 +76,8 @@ this.add.bitmapText(8, 8, 'spleen-6x12', 'Hello', 12);</pre>
 <pre>#include "spleen-6x12.h"   // from arduino/ in the .zip
 display.setFont(&amp;Spleen6x12);
 display.setCursor(0, 9);
-display.print("Hello");</pre>
+display.print("Hello");
+hashfontPrint(display, "Café");   // accents up to U+00FF</pre>
 <p class="meta" style="margin-top:10px">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font spleen-6x12.ttf --size 12 --bpp 1 --format lvgl</code>.</p>
 <h3>Web</h3>
 <pre>@font-face {
@@ -92,7 +93,7 @@ display.print("Hello");</pre>
 </div><aside>
 <section class="carte" id="download"><h2>Download</h2>
 <div class="fmt"><div><b>TrueType</b><small>Computers, apps, Unity, GameMaker</small></div><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/spleen-6x12.ttf" download>.ttf</a></div><div class="fmt"><div><b>WOFF2</b><small>Websites</small></div><a href="../../files/spleen-6x12/spleen-6x12.woff2" download>.woff2</a></div><div class="fmt"><div><b>Text file</b><small>Every glyph in # and ., to change it</small></div><a href="../../fonts/spleen-6x12/spleen-6x12.txt" download>.txt</a></div>
-<a class="zip" href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/spleen.zip">All 6 styles, every format (.zip, 485 KB)</a>
+<a class="zip" href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/spleen.zip">All 6 styles, every format (.zip, 500 KB)</a>
 <p class="meta" style="margin:8px 0 0">TTF, WOFF2, BDF, BMFont for game engines and Arduino headers, with the sources and the license.</p></section>
 <section class="carte"><h2>License</h2>
 <dl class="lic"><dt>License</dt><dd><a href="https://opensource.org/license/bsd-2-clause" rel="license">BSD-2-Clause</a>, <a href="../../fonts/spleen-6x12/LICENSE.txt">full text</a></dd>

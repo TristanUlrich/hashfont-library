@@ -69,7 +69,8 @@ this.add.bitmapText(8, 8, 'x8y12pxdenkichip', 'Hello', 12);</pre>
 <pre>#include "x8y12pxdenkichip.h"   // from arduino/ in the .zip
 display.setFont(&amp;x8y12pxDenkiChip12);
 display.setCursor(0, 11);
-display.print("Hello");</pre>
+display.print("Hello");
+hashfontPrint(display, "Café");   // accents up to U+00FF</pre>
 <p class="meta" style="margin-top:10px">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font x8y12pxdenkichip.ttf --size 12 --bpp 1 --format lvgl</code>.</p>
 <h3>Web</h3>
 <pre>@font-face {

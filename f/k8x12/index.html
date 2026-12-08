@@ -73,7 +73,8 @@ this.add.bitmapText(8, 8, 'k8x12', 'Hello', 12);</pre>
 <pre>#include "k8x12.h"   // from arduino/ in the .zip
 display.setFont(&amp;k8x12);
 display.setCursor(0, 10);
-display.print("Hello");</pre>
+display.print("Hello");
+hashfontPrint(display, "Café");   // accents up to U+00FF</pre>
 <p class="meta" style="margin-top:10px">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font k8x12.ttf --size 12 --bpp 1 --format lvgl</code>.</p>
 <h3>Web</h3>
 <pre>@font-face {

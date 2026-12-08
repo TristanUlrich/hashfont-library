@@ -74,7 +74,8 @@ this.add.bitmapText(8, 8, 'retro-pixel-cute-mono', 'Hello', 15);</pre>
 <pre>#include "retro-pixel-cute-mono.h"   // from arduino/ in the .zip
 display.setFont(&amp;RetroPixelCuteMono15);
 display.setCursor(0, 11);
-display.print("Hello");</pre>
+display.print("Hello");
+hashfontPrint(display, "Café");   // accents up to U+00FF</pre>
 <p class="meta" style="margin-top:10px">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font retro-pixel-cute-mono.ttf --size 15 --bpp 1 --format lvgl</code>.</p>
 <h3>Web</h3>
 <pre>@font-face {
@@ -90,7 +91,7 @@ display.print("Hello");</pre>
 </div><aside>
 <section class="carte" id="download"><h2>Download</h2>
 <div class="fmt"><div><b>TrueType</b><small>Computers, apps, Unity, GameMaker</small></div><a href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/retro-pixel-cute-mono.ttf" download>.ttf</a></div><div class="fmt"><div><b>WOFF2</b><small>Websites</small></div><a href="../../files/retro-pixel-cute-mono/retro-pixel-cute-mono.woff2" download>.woff2</a></div><div class="fmt"><div><b>Text file</b><small>Every glyph in # and ., to change it</small></div><a href="../../fonts/retro-pixel-cute-mono/retro-pixel-cute-mono.txt" download>.txt</a></div>
-<a class="zip" href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/retro-pixel.zip">All 6 styles, every format (.zip, 84 KB)</a>
+<a class="zip" href="https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/retro-pixel.zip">All 6 styles, every format (.zip, 88 KB)</a>
 <p class="meta" style="margin:8px 0 0">TTF, WOFF2, BDF, BMFont for game engines and Arduino headers, with the sources and the license.</p></section>
 <section class="carte"><h2>License</h2>
 <dl class="lic"><dt>License</dt><dd><a href="https://openfontlicense.org/" rel="license">OFL-1.1</a>, <a href="../../fonts/retro-pixel-cute-mono/LICENSE.txt">full text</a></dd>

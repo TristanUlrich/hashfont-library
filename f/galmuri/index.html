@@ -78,7 +78,8 @@ this.add.bitmapText(8, 8, 'galmuri-9', 'Hello', 12);</pre>
 <pre>#include "galmuri-9.h"   // from arduino/ in the .zip
 display.setFont(&amp;Galmuri9);
 display.setCursor(0, 11);
-display.print("Hello");</pre>
+display.print("Hello");
+hashfontPrint(display, "Café");   // accents up to U+00FF</pre>
 <p class="meta" style="margin-top:10px">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font galmuri-9.ttf --size 12 --bpp 1 --format lvgl</code>.</p>
 <h3>Web</h3>
 <pre>@font-face {

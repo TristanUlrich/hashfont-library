@@ -67,7 +67,8 @@ this.add.bitmapText(8, 8, 'pico-8', 'Hello', 5);</pre>
 <pre>#include "pico-8.h"   // from arduino/ in the .zip
 display.setFont(&amp;PICO8);
 display.setCursor(0, 5);
-display.print("Hello");</pre>
+display.print("Hello");
+hashfontPrint(display, "Café");   // accents up to U+00FF</pre>
 <p class="meta" style="margin-top:10px">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font pico-8.ttf --size 5 --bpp 1 --format lvgl</code>.</p>
 <h3>Web</h3>
 <pre>@font-face {

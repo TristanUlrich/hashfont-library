@@ -228,7 +228,8 @@ this.add.bitmapText(8, 8, '${E(f.slug)}', 'Hello', ${f.height});</pre>
 <pre>#include "${E(f.slug)}.h"   // from arduino/ in the .zip
 display.setFont(&amp;${E(gfxNom(f))});
 display.setCursor(0, ${f.ascent ?? f.height});
-display.print("Hello");</pre>
+display.print("Hello");
+hashfontPrint(display, "Café");   // accents up to U+00FF</pre>
 <p class="meta" style="margin-top:10px">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font ${E(f.slug)}.ttf --size ${f.height} --bpp 1 --format lvgl</code>.</p>
 <h3>Web</h3>
 <pre>@font-face {
@@ -296,7 +297,7 @@ On a website:
 
 In Godot 4: import the TTF, turn off Antialiasing and Subpixel Positioning in its Import tab, set Project Settings > Rendering > Textures > Canvas Textures > Default Texture Filter to Nearest, and use a size of ${f.height}, ${f.height * 2} or ${f.height * 3}.
 
-On an Arduino or ESP32 screen: the archive has an Adafruit GFX header in arduino/; U8g2 and ESPHome read the BDF.
+On an Arduino or ESP32 screen: the archive has an Adafruit GFX header in arduino/, with every character up to U+00FF; print accented text with hashfontPrint(display, "Café"). U8g2 and ESPHome read the BDF.
 `);
   pagesOk++;
 }

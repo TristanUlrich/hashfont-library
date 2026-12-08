@@ -28,4 +28,4 @@ On a website:
 
 In Godot 4: import the TTF, turn off Antialiasing and Subpixel Positioning in its Import tab, set Project Settings > Rendering > Textures > Canvas Textures > Default Texture Filter to Nearest, and use a size of 5, 10 or 15.
 
-On an Arduino or ESP32 screen: the archive has an Adafruit GFX header in arduino/; U8g2 and ESPHome read the BDF.
+On an Arduino or ESP32 screen: the archive has an Adafruit GFX header in arduino/, with every character up to U+00FF; print accented text with hashfontPrint(display, "Café"). U8g2 and ESPHome read the BDF.

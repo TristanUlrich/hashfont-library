@@ -67,7 +67,8 @@ this.add.bitmapText(8, 8, 'gb-fangsong-16', 'Hello', 16);</pre>
 <pre>#include "gb-fangsong-16.h"   // from arduino/ in the .zip
 display.setFont(&amp;GBFangsong16);
 display.setCursor(0, 14);
-display.print("Hello");</pre>
+display.print("Hello");
+hashfontPrint(display, "Café");   // accents up to U+00FF</pre>
 <p class="meta" style="margin-top:10px">U8g2 and ESPHome read the BDF file in bdf/. LVGL converts the TTF with <code>npx lv_font_conv --font gb-fangsong-16.ttf --size 16 --bpp 1 --format lvgl</code>.</p>
 <h3>Web</h3>
 <pre>@font-face {
