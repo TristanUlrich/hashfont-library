@@ -1,6 +1,6 @@
 # Cozette
 
-Cozette is a free proportional pixel font by the-moonwitch, 13 pixels tall. Besides Latin, it writes Greek, Cyrillic and Japanese kana, with 4,048 glyphs in its largest style. Measured on its pixels, it has stems 1 pixel thick, a regular weight and a normal width. It is released under the MIT license and may be used in anything, including products you sell; keep the author's name and the license with the font.
+Cozette is a free monospace pixel font by the-moonwitch, 13 pixels tall. Besides Latin, it writes Greek, Cyrillic and Japanese kana, with 4,048 glyphs in its largest style. Measured on its pixels, it has stems 1 pixel thick, a regular weight and a normal width. It is released under the MIT license and may be used in anything, including products you sell; keep the author's name and the license with the font.
 
 - Author: the-moonwitch
 - License: MIT (credit line: Cozette by the-moonwitch, MIT License), free for commercial use

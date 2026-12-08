@@ -14,18 +14,18 @@ Each font is a plain text file where every glyph is a block of `#` (pixel on) an
 - [Free Devanagari pixel fonts](https://tristanulrich.github.io/hashfont-library/c/devanagari/): 3 families
 - [Free Cyrillic pixel fonts](https://tristanulrich.github.io/hashfont-library/c/cyrillic/): 56 families
 - [Free Greek pixel fonts](https://tristanulrich.github.io/hashfont-library/c/greek/): 58 families
-- [Free monospace pixel fonts for terminals and code](https://tristanulrich.github.io/hashfont-library/c/monospace/): 23 families
+- [Free monospace pixel fonts for terminals and code](https://tristanulrich.github.io/hashfont-library/c/monospace/): 24 families
 - [Free pixel fonts for games](https://tristanulrich.github.io/hashfont-library/c/games/): 16 families
 - [Free old PC fonts: DOS, CGA, EGA and VGA bitmap fonts](https://tristanulrich.github.io/hashfont-library/c/old-pc/): 103 families
 - [Free tiny pixel fonts, 8 pixels tall or less](https://tristanulrich.github.io/hashfont-library/c/tiny/): 74 families
 - [Free bold pixel fonts](https://tristanulrich.github.io/hashfont-library/c/bold/): 89 families
-- [Free proportional pixel fonts](https://tristanulrich.github.io/hashfont-library/c/proportional/): 25 families
+- [Free proportional pixel fonts](https://tristanulrich.github.io/hashfont-library/c/proportional/): 24 families
 - [Free blackletter pixel fonts](https://tristanulrich.github.io/hashfont-library/c/blackletter/): 2 families
 - [Free pixel fonts for small screens](https://tristanulrich.github.io/hashfont-library/c/small-screens/): 18 families
 - [Free pixel fonts for scores and clocks](https://tristanulrich.github.io/hashfont-library/c/scores-and-clocks/): 13 families
-- [Free pixel fonts for game dialogue](https://tristanulrich.github.io/hashfont-library/c/game-dialogue/): 10 families
+- [Free pixel fonts for game dialogue](https://tristanulrich.github.io/hashfont-library/c/game-dialogue/): 9 families
 - [Free pixel fonts for title screens](https://tristanulrich.github.io/hashfont-library/c/title-screens/): 10 families
-- [Free pixel fonts for code and terminals](https://tristanulrich.github.io/hashfont-library/c/code-and-terminals/): 24 families
+- [Free pixel fonts for code and terminals](https://tristanulrich.github.io/hashfont-library/c/code-and-terminals/): 25 families
 - [Free pixel fonts for all of Europe](https://tristanulrich.github.io/hashfont-library/c/all-of-europe/): 41 families
 - [Free pixel fonts for Japanese](https://tristanulrich.github.io/hashfont-library/c/japanese-for-games/): 27 families
 - [Free pixel fonts for Chinese](https://tristanulrich.github.io/hashfont-library/c/chinese-for-games/): 23 families

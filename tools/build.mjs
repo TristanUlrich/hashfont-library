@@ -70,7 +70,7 @@ for (const slug of (await readdir(join(racine, 'fonts'))).sort()) {
   const aspect = mesurerAspect(p);
   vecteurs.set(slug, aspect.vecteur);
   polices.push({ slug, ...meta, scripts, ...aspect.public, preview: `previews/${slug}.txt`, height: hauteur(p), ascent: p.meta.ascent, descent: p.meta.descent, 'cap-height': p.meta['cap-height'] || null, 'x-height': p.meta['x-height'] || null,
-    monospace: largeurs.size === 1, lowercase: p.glyphes.has('a') || p.composes.has('a'), glyphs: p.glyphes.size + p.composes.size, coverage: cv,
+    monospace: largeurs.size === 1 || (meta.tags || []).includes('monospace'), lowercase: p.glyphes.has('a') || p.composes.has('a'), glyphs: p.glyphes.size + p.composes.size, coverage: cv,
     file: `fonts/${slug}/${slug}.txt`, license_file: `fonts/${slug}/LICENSE.txt`, bytes: Buffer.byteLength(txt) });
 }
 // Families: "Spleen 5x8", "Spleen 8x16" and "Cherry 11 Bold" group under their family name

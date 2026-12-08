@@ -3581,7 +3581,7 @@
    "descent": 3,
    "cap-height": 7,
    "x-height": 5,
-   "monospace": false,
+   "monospace": true,
    "lowercase": true,
    "glyphs": 4048,
    "coverage": {
