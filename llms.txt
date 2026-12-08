@@ -27,180 +27,188 @@ Each font is a plain text file where every glyph is a block of `#` (pixel on) an
 - [Free pixel fonts for title screens](https://tristanulrich.github.io/hashfont-library/c/title-screens/): 10 families
 - [Free pixel fonts for code and terminals](https://tristanulrich.github.io/hashfont-library/c/code-and-terminals/): 24 families
 - [Free pixel fonts for all of Europe](https://tristanulrich.github.io/hashfont-library/c/all-of-europe/): 41 families
+- [Free pixel fonts for Japanese](https://tristanulrich.github.io/hashfont-library/c/japanese-for-games/): 27 families
+- [Free pixel fonts for Chinese](https://tristanulrich.github.io/hashfont-library/c/chinese-for-games/): 23 families
+- [Free pixel fonts for Korean](https://tristanulrich.github.io/hashfont-library/c/korean-for-games/): 12 families
+- [Free pixel fonts for old PCs](https://tristanulrich.github.io/hashfont-library/c/old-pc-text-mode/): 103 families
+- [Free pixel fonts for tiny text](https://tristanulrich.github.io/hashfont-library/c/tiny-6-pixels/): 6 families
+- [Free pixel fonts for use without credit](https://tristanulrich.github.io/hashfont-library/c/no-credit-needed/): 10 families
 
 ## Families
-- [Abacus 11](https://tristanulrich.github.io/hashfont-library/f/abacus-11/): ACh-K, OFL-1.1, 15 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
-- [Ark Pixel](https://tristanulrich.github.io/hashfont-library/f/ark-pixel/): TakWolf, OFL-1.1, 10 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Japanese kana and Chinese characters
-- [Baekmuk Batang](https://tristanulrich.github.io/hashfont-library/f/baekmuk-batang/): Kim Jeong-Hwan, Baekmuk license, 14 to 24 px, Latin, Greek, Cyrillic, Japanese kana, Chinese characters and Korean
-- [Baekmuk Dotum](https://tristanulrich.github.io/hashfont-library/f/baekmuk-dotum/): Kim Jeong-Hwan, Baekmuk license, 13 to 24 px, Latin, Greek, Cyrillic, Japanese kana, Chinese characters and Korean
-- [Baekmuk Gulim](https://tristanulrich.github.io/hashfont-library/f/baekmuk-gulim/): Kim Jeong-Hwan, Baekmuk license, 12 to 26 px, Latin, Greek, Cyrillic, Japanese kana, Chinese characters and Korean
-- [Baekmuk Headline](https://tristanulrich.github.io/hashfont-library/f/baekmuk-headline/): Kim Jeong-Hwan, Baekmuk license, 17 to 25 px, Latin, Greek, Cyrillic, Japanese kana, Chinese characters and Korean
-- [Bytesized](https://tristanulrich.github.io/hashfont-library/f/bytesized/): balt-dev, OFL-1.1, 10 px, Latin and Latin Extended
-- [Carreau](https://tristanulrich.github.io/hashfont-library/f/carreau/): Tristan Ulrich, OFL-1.1, 13 px, Latin
-- [Cherry](https://tristanulrich.github.io/hashfont-library/f/cherry/): turquoise-hexagon, 0BSD, 11 to 13 px, Latin
-- [Clean](https://tristanulrich.github.io/hashfont-library/f/clean/): Dale Schumacher, HPND, 6 to 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [ClearlyU](https://tristanulrich.github.io/hashfont-library/f/clearlyu/): Mark Leisher, Computing Research Lab, NMSU, MIT, 15 to 29 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
-- [Coin Slot](https://tristanulrich.github.io/hashfont-library/f/coin-slot/): Cody "CodeMan38" Boisclair, OFL-1.1, 11 px, Latin, Latin Extended, Greek and Cyrillic
-- [Cozette](https://tristanulrich.github.io/hashfont-library/f/cozette/): the-moonwitch, MIT, 13 px, Latin, Latin Extended, Greek, Cyrillic and Japanese kana
-- [creep2](https://tristanulrich.github.io/hashfont-library/f/creep2/): Romeo Van Snick and Raymond W. Ko, MIT, 11 px, Latin and Greek
-- [Curie](https://tristanulrich.github.io/hashfont-library/f/curie/): Akshay Oppiliappan, OFL-1.1, 12 px, Latin
-- [Departure Mono](https://tristanulrich.github.io/hashfont-library/f/departure-mono/): Helena Zhang, OFL-1.1, 14 px, Latin, Latin Extended, Greek and Cyrillic
-- [Efont Unicode](https://tristanulrich.github.io/hashfont-library/f/efont-unicode/): The Electronic Font Open Laboratory (/efont/), BSD-3-Clause, 12 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
-- [Eldur](https://tristanulrich.github.io/hashfont-library/f/eldur/): Benjamin Pang, OFL-1.1, 13 px, Latin, Latin Extended, Greek and Cyrillic
-- [Fairfax](https://tristanulrich.github.io/hashfont-library/f/fairfax/): Rebecca Bettencourt (Kreative Software), OFL-1.1, 15 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Hebrew
-- [Fixed](https://tristanulrich.github.io/hashfont-library/f/fixed/): Markus Kuhn and contributors, Public domain, 6 to 20 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
-- [Fusion Pixel](https://tristanulrich.github.io/hashfont-library/f/fusion-pixel/): TakWolf, OFL-1.1, 8 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Japanese kana and Chinese characters
-- [Galmuri](https://tristanulrich.github.io/hashfont-library/f/galmuri/): Lee Minseo, OFL-1.1, 9 to 21 px, Latin, Latin Extended, Greek, Cyrillic, Japanese kana and Chinese characters
-- [GB Fangsong](https://tristanulrich.github.io/hashfont-library/f/gb-fangsong/): Institute of Software, Academia Sinica, ISAS license, 16 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
-- [GB Song](https://tristanulrich.github.io/hashfont-library/f/gb-song/): Institute of Software, Academia Sinica, ISAS license, 16 to 24 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
-- [Gohufont](https://tristanulrich.github.io/hashfont-library/f/gohufont/): Hugo Chargois, WTFPL, 11 to 14 px, Latin
-- [Jacquard](https://tristanulrich.github.io/hashfont-library/f/jacquard/): Sarah Cadigan-Fried, OFL-1.1, 21 to 43 px, Latin and Latin Extended
-- [Jacquarda Bastarda 9](https://tristanulrich.github.io/hashfont-library/f/jacquarda-bastarda-9/): Sarah Cadigan-Fried, OFL-1.1, 17 px, Latin and Latin Extended
-- [Jersey](https://tristanulrich.github.io/hashfont-library/f/jersey/): Sarah Cadigan-Fried, OFL-1.1, 20 to 43 px, Latin and Latin Extended
-- [k12x8](https://tristanulrich.github.io/hashfont-library/f/k12x8/): Num Kadoma, Kadoma license, 8 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
-- [k6x8](https://tristanulrich.github.io/hashfont-library/f/k6x8/): Num Kadoma, Kadoma license, 8 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
-- [k8x12](https://tristanulrich.github.io/hashfont-library/f/k8x12/): Num Kadoma, Kadoma license, 12 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
-- [Kiosk](https://tristanulrich.github.io/hashfont-library/f/kiosk/): scott0107000, OFL-1.1, 14 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Japanese kana and Chinese characters
-- [Kirsch](https://tristanulrich.github.io/hashfont-library/f/kirsch/): molarmanful, OFL-1.1, 16 px, Latin, Latin Extended, Greek and Cyrillic
-- [Leggie](https://tristanulrich.github.io/hashfont-library/f/leggie/): Wiktor Kerr, CC-BY-4.0, 12 to 24 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
-- [Limes](https://tristanulrich.github.io/hashfont-library/f/limes/): Dimitar Zhekov, OFL-1.1, 12 to 32 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [M+ Bitmap](https://tristanulrich.github.io/hashfont-library/f/m-bitmap/): Coji Morishita (M+ FONTS PROJECT), M+ License, 10 to 14 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
-- [MaruMinya](https://tristanulrich.github.io/hashfont-library/f/maruminya/): hicc, OFL-1.1, 12 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
-- [Matrix](https://tristanulrich.github.io/hashfont-library/f/matrix/): Trip5, MIT, 6 to 8 px, Latin, Latin Extended, Greek and Cyrillic
-- [Micro 5](https://tristanulrich.github.io/hashfont-library/f/micro-5/): Sarah Cadigan-Fried, OFL-1.1, 12 px, Latin and Latin Extended
-- [Micro Misc](https://tristanulrich.github.io/hashfont-library/f/micro-misc/): X Consortium contributors, Public domain, 5 px, Latin
-- [Misaki](https://tristanulrich.github.io/hashfont-library/f/misaki/): Num Kadoma, LicenseRef-Misaki, 8 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
-- [Moeum](https://tristanulrich.github.io/hashfont-library/f/moeum/): Eunbin Jeong (Dalgona), OFL-1.1, 16 px, Latin and Korean
-- [Moja](https://tristanulrich.github.io/hashfont-library/f/moja/): Eunbin Jeong, OFL-1.1, 16 px, Latin and Korean
-- [Monocraft](https://tristanulrich.github.io/hashfont-library/f/monocraft/): Idrees Hassan, OFL-1.1, 12 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
-- [Monogram](https://tristanulrich.github.io/hashfont-library/f/monogram/): Vinícius Menézio, CC0-1.0, 13 px, Latin
-- [NegaClip](https://tristanulrich.github.io/hashfont-library/f/negaclip/): hicc, OFL-1.1, 8 px, Latin and Japanese kana
-- [NegaTape](https://tristanulrich.github.io/hashfont-library/f/negatape/): hicc, OFL-1.1, 8 px, Latin and Japanese kana
-- [Newspaper Arabic](https://tristanulrich.github.io/hashfont-library/f/newspaper-arabic/): Computing Research Labs, New Mexico State University, MIT, 35 px, Latin and Arabic
-- [NF Pixels](https://tristanulrich.github.io/hashfont-library/f/nf-pixels/): Steve Gigou, OFL-1.1, 12 px, Latin
-- [PICO-8](https://tristanulrich.github.io/hashfont-library/f/pico-8/): Joseph White (zep), Lexaloffle Games, CC0-1.0, 5 px, Latin
-- [Pixel Code](https://tristanulrich.github.io/hashfont-library/f/pixel-code/): Qwerasd, OFL-1.1, 12 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [Pixel Operator](https://tristanulrich.github.io/hashfont-library/f/pixel-operator/): Jayvee Enaguas, CC0-1.0, 8 to 17 px, Latin
-- [Pixel Operator Mono](https://tristanulrich.github.io/hashfont-library/f/pixel-operator-mono/): Jayvee Enaguas, CC0-1.0, 8 to 17 px, Latin
-- [Proggy](https://tristanulrich.github.io/hashfont-library/f/proggy/): Tristan Grimmer, MIT, 10 to 14 px, Latin
-- [Px437 Acer](https://tristanulrich.github.io/hashfont-library/f/px437-acer/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 Acer710](https://tristanulrich.github.io/hashfont-library/f/px437-acer710/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin
-- [Px437 ACM](https://tristanulrich.github.io/hashfont-library/f/px437-acm/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 AMI](https://tristanulrich.github.io/hashfont-library/f/px437-ami/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin
-- [Px437 Apricot](https://tristanulrich.github.io/hashfont-library/f/px437-apricot/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 ApricotPortable](https://tristanulrich.github.io/hashfont-library/f/px437-apricotportable/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 ApricotXenC](https://tristanulrich.github.io/hashfont-library/f/px437-apricotxenc/): VileR (int10h.org), CC-BY-SA-4.0, 14 px, Latin
-- [Px437 ATI](https://tristanulrich.github.io/hashfont-library/f/px437-ati/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 ATI SmallW](https://tristanulrich.github.io/hashfont-library/f/px437-ati-smallw/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 ATT PC6300](https://tristanulrich.github.io/hashfont-library/f/px437-att-pc6300/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 CL EagleII](https://tristanulrich.github.io/hashfont-library/f/px437-cl-eagleii/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 CL EagleIII](https://tristanulrich.github.io/hashfont-library/f/px437-cl-eagleiii/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 CL Stingray](https://tristanulrich.github.io/hashfont-library/f/px437-cl-stingray/): VileR (int10h.org), CC-BY-SA-4.0, 16 to 19 px, Latin
-- [Px437 Compaq Port3](https://tristanulrich.github.io/hashfont-library/f/px437-compaq-port3/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 CompaqThin](https://tristanulrich.github.io/hashfont-library/f/px437-compaqthin/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 Compis](https://tristanulrich.github.io/hashfont-library/f/px437-compis/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 Copam](https://tristanulrich.github.io/hashfont-library/f/px437-copam/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 DG One](https://tristanulrich.github.io/hashfont-library/f/px437-dg-one/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 DOS-V re ANK](https://tristanulrich.github.io/hashfont-library/f/px437-dos-v-re-ank/): VileR (int10h.org), CC-BY-SA-4.0, 16 to 30 px, Latin
-- [Px437 DOS-V re JPN](https://tristanulrich.github.io/hashfont-library/f/px437-dos-v-re-jpn/): VileR (int10h.org), CC-BY-SA-4.0, 12 to 30 px, Latin
-- [Px437 DOS-V re PRC](https://tristanulrich.github.io/hashfont-library/f/px437-dos-v-re-prc/): VileR (int10h.org), CC-BY-SA-4.0, 16 to 19 px, Latin
-- [Px437 DOS-V TWN](https://tristanulrich.github.io/hashfont-library/f/px437-dos-v-twn/): VileR (int10h.org), CC-BY-SA-4.0, 16 to 19 px, Latin
-- [Px437 DTK](https://tristanulrich.github.io/hashfont-library/f/px437-dtk/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 EagleSpCGA](https://tristanulrich.github.io/hashfont-library/f/px437-eaglespcga/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 EpsonMGA](https://tristanulrich.github.io/hashfont-library/f/px437-epsonmga/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin
-- [Px437 EuroPC](https://tristanulrich.github.io/hashfont-library/f/px437-europc/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin
-- [Px437 EverexME](https://tristanulrich.github.io/hashfont-library/f/px437-everexme/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 FMTowns re](https://tristanulrich.github.io/hashfont-library/f/px437-fmtowns-re/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 IBM 3270pc](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-3270pc/): VileR (int10h.org), CC-BY-SA-4.0, 14 px, Latin
-- [Px437 IBM Conv](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-conv/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 IBM DOS ISO8](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-dos-iso8/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 IBM DOS ISO9](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-dos-iso9/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 IBM Model30r0](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-model30r0/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 IBM Model3x](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-model3x/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 IBM PGC](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-pgc/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 IBM PS-55 re](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-ps-55-re/): VileR (int10h.org), CC-BY-SA-4.0, 29 px, Latin
-- [Px437 IBM XGA-AI](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-xga-ai/): VileR (int10h.org), CC-BY-SA-4.0, 15 to 23 px, Latin
-- [Px437 IGS](https://tristanulrich.github.io/hashfont-library/f/px437-igs/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 ITT Xtra](https://tristanulrich.github.io/hashfont-library/f/px437-itt-xtra/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 Kaypro2K](https://tristanulrich.github.io/hashfont-library/f/px437-kaypro2k/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 LE Model D](https://tristanulrich.github.io/hashfont-library/f/px437-le-model-d/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin
-- [Px437 Master](https://tristanulrich.github.io/hashfont-library/f/px437-master/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 Master 512-M7](https://tristanulrich.github.io/hashfont-library/f/px437-master-512-m7/): VileR (int10h.org), CC-BY-SA-4.0, 20 px, Latin
-- [Px437 MBytePC230](https://tristanulrich.github.io/hashfont-library/f/px437-mbytepc230/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 17 px, Latin
-- [Px437 Mindset](https://tristanulrich.github.io/hashfont-library/f/px437-mindset/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 NEC APC3](https://tristanulrich.github.io/hashfont-library/f/px437-nec-apc3/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 NEC MultiSpeed](https://tristanulrich.github.io/hashfont-library/f/px437-nec-multispeed/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 Nix8810](https://tristanulrich.github.io/hashfont-library/f/px437-nix8810/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 17 px, Latin
-- [Px437 Olivetti](https://tristanulrich.github.io/hashfont-library/f/px437-olivetti/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 OlivettiThin](https://tristanulrich.github.io/hashfont-library/f/px437-olivettithin/): VileR (int10h.org), CC-BY-SA-4.0, 14 to 17 px, Latin
-- [Px437 Paradise132](https://tristanulrich.github.io/hashfont-library/f/px437-paradise132/): VileR (int10h.org), CC-BY-SA-4.0, 9 to 16 px, Latin
-- [Px437 Philips YES](https://tristanulrich.github.io/hashfont-library/f/px437-philips-yes/): VileR (int10h.org), CC-BY-SA-4.0, 10 px, Latin
-- [Px437 Phoenix](https://tristanulrich.github.io/hashfont-library/f/px437-phoenix/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 PhoenixEGA](https://tristanulrich.github.io/hashfont-library/f/px437-phoenixega/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 PhoenixVGA](https://tristanulrich.github.io/hashfont-library/f/px437-phoenixvga/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 Portfolio](https://tristanulrich.github.io/hashfont-library/f/px437-portfolio/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 RM Nimbus](https://tristanulrich.github.io/hashfont-library/f/px437-rm-nimbus/): VileR (int10h.org), CC-BY-SA-4.0, 10 px, Latin
-- [Px437 Robotron A7100](https://tristanulrich.github.io/hashfont-library/f/px437-robotron-a7100/): VileR (int10h.org), CC-BY-SA-4.0, 17 px, Latin
-- [Px437 SanyoMBC16](https://tristanulrich.github.io/hashfont-library/f/px437-sanyombc16/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 SanyoMBC55x](https://tristanulrich.github.io/hashfont-library/f/px437-sanyombc55x/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 SanyoMBC775](https://tristanulrich.github.io/hashfont-library/f/px437-sanyombc775/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 SeequaCm](https://tristanulrich.github.io/hashfont-library/f/px437-seequacm/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 Sharp PC3K](https://tristanulrich.github.io/hashfont-library/f/px437-sharp-pc3k/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 Siemens PC-D](https://tristanulrich.github.io/hashfont-library/f/px437-siemens-pc-d/): VileR (int10h.org), CC-BY-SA-4.0, 14 px, Latin
-- [Px437 Sigma RM](https://tristanulrich.github.io/hashfont-library/f/px437-sigma-rm/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 SperryPC](https://tristanulrich.github.io/hashfont-library/f/px437-sperrypc/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 STB AutoEGA](https://tristanulrich.github.io/hashfont-library/f/px437-stb-autoega/): VileR (int10h.org), CC-BY-SA-4.0, 14 px, Latin
-- [Px437 Tandy1K-I](https://tristanulrich.github.io/hashfont-library/f/px437-tandy1k-i/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 9 px, Latin
-- [Px437 Tandy1K-II](https://tristanulrich.github.io/hashfont-library/f/px437-tandy1k-ii/): VileR (int10h.org), CC-BY-SA-4.0, 14 px, Latin
-- [Px437 Tandy2K](https://tristanulrich.github.io/hashfont-library/f/px437-tandy2k/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 Tandy2K G-TV](https://tristanulrich.github.io/hashfont-library/f/px437-tandy2k-g-tv/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 TelePC](https://tristanulrich.github.io/hashfont-library/f/px437-telepc/): VileR (int10h.org), CC-BY-SA-4.0, 9 px, Latin
-- [Px437 Ti Pro](https://tristanulrich.github.io/hashfont-library/f/px437-ti-pro/): VileR (int10h.org), CC-BY-SA-4.0, 12 px, Latin
-- [Px437 ToshibaT300](https://tristanulrich.github.io/hashfont-library/f/px437-toshibat300/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 ToshibaTxL1](https://tristanulrich.github.io/hashfont-library/f/px437-toshibatxl1/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 ToshibaTxL2](https://tristanulrich.github.io/hashfont-library/f/px437-toshibatxl2/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 Trident](https://tristanulrich.github.io/hashfont-library/f/px437-trident/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 TridentEarly](https://tristanulrich.github.io/hashfont-library/f/px437-tridentearly/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 TsengEVA](https://tristanulrich.github.io/hashfont-library/f/px437-tsengeva/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin
-- [Px437 Verite](https://tristanulrich.github.io/hashfont-library/f/px437-verite/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
-- [Px437 VTech](https://tristanulrich.github.io/hashfont-library/f/px437-vtech/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
-- [Px437 Wang Pro](https://tristanulrich.github.io/hashfont-library/f/px437-wang-pro/): VileR (int10h.org), CC-BY-SA-4.0, 24 px, Latin
-- [Px437 Wang Pro Color](https://tristanulrich.github.io/hashfont-library/f/px437-wang-pro-color/): VileR (int10h.org), CC-BY-SA-4.0, 9 px, Latin
-- [Px437 Wyse700a](https://tristanulrich.github.io/hashfont-library/f/px437-wyse700a/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 Wyse700b](https://tristanulrich.github.io/hashfont-library/f/px437-wyse700b/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
-- [Px437 Zenith Z-100](https://tristanulrich.github.io/hashfont-library/f/px437-zenith-z-100/): VileR (int10h.org), CC-BY-SA-4.0, 18 px, Latin
-- [PxPlus Amstrad PC](https://tristanulrich.github.io/hashfont-library/f/pxplus-amstrad-pc/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus AST PremiumExec](https://tristanulrich.github.io/hashfont-library/f/pxplus-ast-premiumexec/): VileR (int10h.org), CC-BY-SA-4.0, 19 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus Cordata PPC-21](https://tristanulrich.github.io/hashfont-library/f/pxplus-cordata-ppc-21/): VileR (int10h.org), CC-BY-SA-4.0, 26 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus Cordata PPC-400](https://tristanulrich.github.io/hashfont-library/f/pxplus-cordata-ppc-400/): VileR (int10h.org), CC-BY-SA-4.0, 32 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus HP 100LX](https://tristanulrich.github.io/hashfont-library/f/pxplus-hp-100lx/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 12 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus IBM BIOS](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-bios/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus IBM CGA](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-cga/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus IBM CGAthin](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-cgathin/): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus IBM EGA](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-ega/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus IBM MDA](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-mda/): VileR (int10h.org), CC-BY-SA-4.0, 14 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus IBM VGA](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-vga/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus IBM XGA-AI](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-xga-ai/): VileR (int10h.org), CC-BY-SA-4.0, 20 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus Rainbow100](https://tristanulrich.github.io/hashfont-library/f/pxplus-rainbow100/): VileR (int10h.org), CC-BY-SA-4.0, 10 to 20 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus Tandy1K-II](https://tristanulrich.github.io/hashfont-library/f/pxplus-tandy1k-ii/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 9 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus ToshibaSat](https://tristanulrich.github.io/hashfont-library/f/pxplus-toshibasat/): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus ToshibaTxL1](https://tristanulrich.github.io/hashfont-library/f/pxplus-toshibatxl1/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [PxPlus ToshibaTxL2](https://tristanulrich.github.io/hashfont-library/f/pxplus-toshibatxl2/): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [Retro Pixel](https://tristanulrich.github.io/hashfont-library/f/retro-pixel/): TakWolf, OFL-1.1, 9 to 20 px, Latin
-- [Scientifica](https://tristanulrich.github.io/hashfont-library/f/scientifica/): Akshay Oppiliappan, OFL-1.1, 11 px, Latin, Latin Extended and Greek
-- [Shinonome](https://tristanulrich.github.io/hashfont-library/f/shinonome/): The Electronic Font Open Laboratory (/efont/), Public domain, 12 to 16 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
-- [Silkscreen](https://tristanulrich.github.io/hashfont-library/f/silkscreen/): Jason Kottke, OFL-1.1, 10 px, Latin
-- [Sony Fixed](https://tristanulrich.github.io/hashfont-library/f/sony-fixed/): Sony Corporation, HPND, 16 to 24 px, Latin
-- [Spleen](https://tristanulrich.github.io/hashfont-library/f/spleen/): Frederic Cambus, BSD-2-Clause, 8 to 64 px, Latin, Latin Extended, Greek and Cyrillic
-- [Tessera 11](https://tristanulrich.github.io/hashfont-library/f/tessera-11/): ACh-K, OFL-1.1, 15 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
-- [Tiny5](https://tristanulrich.github.io/hashfont-library/f/tiny5/): Stefan Schmidt, OFL-1.1, 9 px, Latin, Latin Extended, Greek, Cyrillic and Armenian
-- [Tom Thumb](https://tristanulrich.github.io/hashfont-library/f/tom-thumb/): Brian Swetland and Robey Pointer, MIT, 6 px, Latin
-- [Unifont](https://tristanulrich.github.io/hashfont-library/f/unifont/): Roman Czyborra, Paul Hardy and contributors, OFL-1.1, 16 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
-- [Unixel](https://tristanulrich.github.io/hashfont-library/f/unixel/): Mohammad Darvishi, OFL-1.1, 20 px, Latin and Arabic
-- [Unscii](https://tristanulrich.github.io/hashfont-library/f/unscii/): viznut, CC0-1.0, 8 to 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
-- [UW ttyp0](https://tristanulrich.github.io/hashfont-library/f/uw-ttyp0/): Uwe Waldmann, TTYP0, 12 to 22 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
-- [VT323](https://tristanulrich.github.io/hashfont-library/f/vt323/): Peter Hull, OFL-1.1, 32 px, Latin and Latin Extended
-- [x8y12pxDenkiChip](https://tristanulrich.github.io/hashfont-library/f/x8y12pxdenkichip/): hicchicc, OFL-1.1, 12 px, Latin, Japanese kana and Chinese characters
+Every family page also exists in Markdown, with direct download links and the lines to use it on the web, in Godot and on an Arduino: add `index.md` to its address.
+
+- [Abacus 11](https://tristanulrich.github.io/hashfont-library/f/abacus-11/index.md): ACh-K, OFL-1.1, 15 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [Ark Pixel](https://tristanulrich.github.io/hashfont-library/f/ark-pixel/index.md): TakWolf, OFL-1.1, 10 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Japanese kana and Chinese characters
+- [Baekmuk Batang](https://tristanulrich.github.io/hashfont-library/f/baekmuk-batang/index.md): Kim Jeong-Hwan, Baekmuk license, 14 to 24 px, Latin, Greek, Cyrillic, Japanese kana, Chinese characters and Korean
+- [Baekmuk Dotum](https://tristanulrich.github.io/hashfont-library/f/baekmuk-dotum/index.md): Kim Jeong-Hwan, Baekmuk license, 13 to 24 px, Latin, Greek, Cyrillic, Japanese kana, Chinese characters and Korean
+- [Baekmuk Gulim](https://tristanulrich.github.io/hashfont-library/f/baekmuk-gulim/index.md): Kim Jeong-Hwan, Baekmuk license, 12 to 26 px, Latin, Greek, Cyrillic, Japanese kana, Chinese characters and Korean
+- [Baekmuk Headline](https://tristanulrich.github.io/hashfont-library/f/baekmuk-headline/index.md): Kim Jeong-Hwan, Baekmuk license, 17 to 25 px, Latin, Greek, Cyrillic, Japanese kana, Chinese characters and Korean
+- [Bytesized](https://tristanulrich.github.io/hashfont-library/f/bytesized/index.md): balt-dev, OFL-1.1, 10 px, Latin and Latin Extended
+- [Carreau](https://tristanulrich.github.io/hashfont-library/f/carreau/index.md): Tristan Ulrich, OFL-1.1, 13 px, Latin
+- [Cherry](https://tristanulrich.github.io/hashfont-library/f/cherry/index.md): turquoise-hexagon, 0BSD, 11 to 13 px, Latin
+- [Clean](https://tristanulrich.github.io/hashfont-library/f/clean/index.md): Dale Schumacher, HPND, 6 to 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [ClearlyU](https://tristanulrich.github.io/hashfont-library/f/clearlyu/index.md): Mark Leisher, Computing Research Lab, NMSU, MIT, 15 to 29 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
+- [Coin Slot](https://tristanulrich.github.io/hashfont-library/f/coin-slot/index.md): Cody "CodeMan38" Boisclair, OFL-1.1, 11 px, Latin, Latin Extended, Greek and Cyrillic
+- [Cozette](https://tristanulrich.github.io/hashfont-library/f/cozette/index.md): the-moonwitch, MIT, 13 px, Latin, Latin Extended, Greek, Cyrillic and Japanese kana
+- [creep2](https://tristanulrich.github.io/hashfont-library/f/creep2/index.md): Romeo Van Snick and Raymond W. Ko, MIT, 11 px, Latin and Greek
+- [Curie](https://tristanulrich.github.io/hashfont-library/f/curie/index.md): Akshay Oppiliappan, OFL-1.1, 12 px, Latin
+- [Departure Mono](https://tristanulrich.github.io/hashfont-library/f/departure-mono/index.md): Helena Zhang, OFL-1.1, 14 px, Latin, Latin Extended, Greek and Cyrillic
+- [Efont Unicode](https://tristanulrich.github.io/hashfont-library/f/efont-unicode/index.md): The Electronic Font Open Laboratory (/efont/), BSD-3-Clause, 12 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
+- [Eldur](https://tristanulrich.github.io/hashfont-library/f/eldur/index.md): Benjamin Pang, OFL-1.1, 13 px, Latin, Latin Extended, Greek and Cyrillic
+- [Fairfax](https://tristanulrich.github.io/hashfont-library/f/fairfax/index.md): Rebecca Bettencourt (Kreative Software), OFL-1.1, 15 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Hebrew
+- [Fixed](https://tristanulrich.github.io/hashfont-library/f/fixed/index.md): Markus Kuhn and contributors, Public domain, 6 to 20 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
+- [Fusion Pixel](https://tristanulrich.github.io/hashfont-library/f/fusion-pixel/index.md): TakWolf, OFL-1.1, 8 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Japanese kana and Chinese characters
+- [Galmuri](https://tristanulrich.github.io/hashfont-library/f/galmuri/index.md): Lee Minseo, OFL-1.1, 9 to 21 px, Latin, Latin Extended, Greek, Cyrillic, Japanese kana and Chinese characters
+- [GB Fangsong](https://tristanulrich.github.io/hashfont-library/f/gb-fangsong/index.md): Institute of Software, Academia Sinica, ISAS license, 16 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [GB Song](https://tristanulrich.github.io/hashfont-library/f/gb-song/index.md): Institute of Software, Academia Sinica, ISAS license, 16 to 24 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [Gohufont](https://tristanulrich.github.io/hashfont-library/f/gohufont/index.md): Hugo Chargois, WTFPL, 11 to 14 px, Latin
+- [Jacquard](https://tristanulrich.github.io/hashfont-library/f/jacquard/index.md): Sarah Cadigan-Fried, OFL-1.1, 21 to 43 px, Latin and Latin Extended
+- [Jacquarda Bastarda 9](https://tristanulrich.github.io/hashfont-library/f/jacquarda-bastarda-9/index.md): Sarah Cadigan-Fried, OFL-1.1, 17 px, Latin and Latin Extended
+- [Jersey](https://tristanulrich.github.io/hashfont-library/f/jersey/index.md): Sarah Cadigan-Fried, OFL-1.1, 20 to 43 px, Latin and Latin Extended
+- [k12x8](https://tristanulrich.github.io/hashfont-library/f/k12x8/index.md): Num Kadoma, Kadoma license, 8 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [k6x8](https://tristanulrich.github.io/hashfont-library/f/k6x8/index.md): Num Kadoma, Kadoma license, 8 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [k8x12](https://tristanulrich.github.io/hashfont-library/f/k8x12/index.md): Num Kadoma, Kadoma license, 12 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [Kiosk](https://tristanulrich.github.io/hashfont-library/f/kiosk/index.md): scott0107000, OFL-1.1, 14 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Japanese kana and Chinese characters
+- [Kirsch](https://tristanulrich.github.io/hashfont-library/f/kirsch/index.md): molarmanful, OFL-1.1, 16 px, Latin, Latin Extended, Greek and Cyrillic
+- [Leggie](https://tristanulrich.github.io/hashfont-library/f/leggie/index.md): Wiktor Kerr, CC-BY-4.0, 12 to 24 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
+- [Limes](https://tristanulrich.github.io/hashfont-library/f/limes/index.md): Dimitar Zhekov, OFL-1.1, 12 to 32 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [M+ Bitmap](https://tristanulrich.github.io/hashfont-library/f/m-bitmap/index.md): Coji Morishita (M+ FONTS PROJECT), M+ License, 10 to 14 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [MaruMinya](https://tristanulrich.github.io/hashfont-library/f/maruminya/index.md): hicc, OFL-1.1, 12 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [Matrix](https://tristanulrich.github.io/hashfont-library/f/matrix/index.md): Trip5, MIT, 6 to 8 px, Latin, Latin Extended, Greek and Cyrillic
+- [Micro 5](https://tristanulrich.github.io/hashfont-library/f/micro-5/index.md): Sarah Cadigan-Fried, OFL-1.1, 12 px, Latin and Latin Extended
+- [Micro Misc](https://tristanulrich.github.io/hashfont-library/f/micro-misc/index.md): X Consortium contributors, Public domain, 5 px, Latin
+- [Misaki](https://tristanulrich.github.io/hashfont-library/f/misaki/index.md): Num Kadoma, LicenseRef-Misaki, 8 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [Moeum](https://tristanulrich.github.io/hashfont-library/f/moeum/index.md): Eunbin Jeong (Dalgona), OFL-1.1, 16 px, Latin and Korean
+- [Moja](https://tristanulrich.github.io/hashfont-library/f/moja/index.md): Eunbin Jeong, OFL-1.1, 16 px, Latin and Korean
+- [Monocraft](https://tristanulrich.github.io/hashfont-library/f/monocraft/index.md): Idrees Hassan, OFL-1.1, 12 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
+- [Monogram](https://tristanulrich.github.io/hashfont-library/f/monogram/index.md): Vinícius Menézio, CC0-1.0, 13 px, Latin
+- [NegaClip](https://tristanulrich.github.io/hashfont-library/f/negaclip/index.md): hicc, OFL-1.1, 8 px, Latin and Japanese kana
+- [NegaTape](https://tristanulrich.github.io/hashfont-library/f/negatape/index.md): hicc, OFL-1.1, 8 px, Latin and Japanese kana
+- [Newspaper Arabic](https://tristanulrich.github.io/hashfont-library/f/newspaper-arabic/index.md): Computing Research Labs, New Mexico State University, MIT, 35 px, Latin and Arabic
+- [NF Pixels](https://tristanulrich.github.io/hashfont-library/f/nf-pixels/index.md): Steve Gigou, OFL-1.1, 12 px, Latin
+- [PICO-8](https://tristanulrich.github.io/hashfont-library/f/pico-8/index.md): Joseph White (zep), Lexaloffle Games, CC0-1.0, 5 px, Latin
+- [Pixel Code](https://tristanulrich.github.io/hashfont-library/f/pixel-code/index.md): Qwerasd, OFL-1.1, 12 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [Pixel Operator](https://tristanulrich.github.io/hashfont-library/f/pixel-operator/index.md): Jayvee Enaguas, CC0-1.0, 8 to 17 px, Latin
+- [Pixel Operator Mono](https://tristanulrich.github.io/hashfont-library/f/pixel-operator-mono/index.md): Jayvee Enaguas, CC0-1.0, 8 to 17 px, Latin
+- [Proggy](https://tristanulrich.github.io/hashfont-library/f/proggy/index.md): Tristan Grimmer, MIT, 10 to 14 px, Latin
+- [Px437 Acer](https://tristanulrich.github.io/hashfont-library/f/px437-acer/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 Acer710](https://tristanulrich.github.io/hashfont-library/f/px437-acer710/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin
+- [Px437 ACM](https://tristanulrich.github.io/hashfont-library/f/px437-acm/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 AMI](https://tristanulrich.github.io/hashfont-library/f/px437-ami/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin
+- [Px437 Apricot](https://tristanulrich.github.io/hashfont-library/f/px437-apricot/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 ApricotPortable](https://tristanulrich.github.io/hashfont-library/f/px437-apricotportable/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 ApricotXenC](https://tristanulrich.github.io/hashfont-library/f/px437-apricotxenc/index.md): VileR (int10h.org), CC-BY-SA-4.0, 14 px, Latin
+- [Px437 ATI](https://tristanulrich.github.io/hashfont-library/f/px437-ati/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 ATI SmallW](https://tristanulrich.github.io/hashfont-library/f/px437-ati-smallw/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 ATT PC6300](https://tristanulrich.github.io/hashfont-library/f/px437-att-pc6300/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 CL EagleII](https://tristanulrich.github.io/hashfont-library/f/px437-cl-eagleii/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 CL EagleIII](https://tristanulrich.github.io/hashfont-library/f/px437-cl-eagleiii/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 CL Stingray](https://tristanulrich.github.io/hashfont-library/f/px437-cl-stingray/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 to 19 px, Latin
+- [Px437 Compaq Port3](https://tristanulrich.github.io/hashfont-library/f/px437-compaq-port3/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 CompaqThin](https://tristanulrich.github.io/hashfont-library/f/px437-compaqthin/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 Compis](https://tristanulrich.github.io/hashfont-library/f/px437-compis/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 Copam](https://tristanulrich.github.io/hashfont-library/f/px437-copam/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 DG One](https://tristanulrich.github.io/hashfont-library/f/px437-dg-one/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 DOS-V re ANK](https://tristanulrich.github.io/hashfont-library/f/px437-dos-v-re-ank/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 to 30 px, Latin
+- [Px437 DOS-V re JPN](https://tristanulrich.github.io/hashfont-library/f/px437-dos-v-re-jpn/index.md): VileR (int10h.org), CC-BY-SA-4.0, 12 to 30 px, Latin
+- [Px437 DOS-V re PRC](https://tristanulrich.github.io/hashfont-library/f/px437-dos-v-re-prc/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 to 19 px, Latin
+- [Px437 DOS-V TWN](https://tristanulrich.github.io/hashfont-library/f/px437-dos-v-twn/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 to 19 px, Latin
+- [Px437 DTK](https://tristanulrich.github.io/hashfont-library/f/px437-dtk/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 EagleSpCGA](https://tristanulrich.github.io/hashfont-library/f/px437-eaglespcga/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 EpsonMGA](https://tristanulrich.github.io/hashfont-library/f/px437-epsonmga/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin
+- [Px437 EuroPC](https://tristanulrich.github.io/hashfont-library/f/px437-europc/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin
+- [Px437 EverexME](https://tristanulrich.github.io/hashfont-library/f/px437-everexme/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 FMTowns re](https://tristanulrich.github.io/hashfont-library/f/px437-fmtowns-re/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 IBM 3270pc](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-3270pc/index.md): VileR (int10h.org), CC-BY-SA-4.0, 14 px, Latin
+- [Px437 IBM Conv](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-conv/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 IBM DOS ISO8](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-dos-iso8/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 IBM DOS ISO9](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-dos-iso9/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 IBM Model30r0](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-model30r0/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 IBM Model3x](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-model3x/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 IBM PGC](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-pgc/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 IBM PS-55 re](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-ps-55-re/index.md): VileR (int10h.org), CC-BY-SA-4.0, 29 px, Latin
+- [Px437 IBM XGA-AI](https://tristanulrich.github.io/hashfont-library/f/px437-ibm-xga-ai/index.md): VileR (int10h.org), CC-BY-SA-4.0, 15 to 23 px, Latin
+- [Px437 IGS](https://tristanulrich.github.io/hashfont-library/f/px437-igs/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 ITT Xtra](https://tristanulrich.github.io/hashfont-library/f/px437-itt-xtra/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 Kaypro2K](https://tristanulrich.github.io/hashfont-library/f/px437-kaypro2k/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 LE Model D](https://tristanulrich.github.io/hashfont-library/f/px437-le-model-d/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin
+- [Px437 Master](https://tristanulrich.github.io/hashfont-library/f/px437-master/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 Master 512-M7](https://tristanulrich.github.io/hashfont-library/f/px437-master-512-m7/index.md): VileR (int10h.org), CC-BY-SA-4.0, 20 px, Latin
+- [Px437 MBytePC230](https://tristanulrich.github.io/hashfont-library/f/px437-mbytepc230/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 17 px, Latin
+- [Px437 Mindset](https://tristanulrich.github.io/hashfont-library/f/px437-mindset/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 NEC APC3](https://tristanulrich.github.io/hashfont-library/f/px437-nec-apc3/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 NEC MultiSpeed](https://tristanulrich.github.io/hashfont-library/f/px437-nec-multispeed/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 Nix8810](https://tristanulrich.github.io/hashfont-library/f/px437-nix8810/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 17 px, Latin
+- [Px437 Olivetti](https://tristanulrich.github.io/hashfont-library/f/px437-olivetti/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 OlivettiThin](https://tristanulrich.github.io/hashfont-library/f/px437-olivettithin/index.md): VileR (int10h.org), CC-BY-SA-4.0, 14 to 17 px, Latin
+- [Px437 Paradise132](https://tristanulrich.github.io/hashfont-library/f/px437-paradise132/index.md): VileR (int10h.org), CC-BY-SA-4.0, 9 to 16 px, Latin
+- [Px437 Philips YES](https://tristanulrich.github.io/hashfont-library/f/px437-philips-yes/index.md): VileR (int10h.org), CC-BY-SA-4.0, 10 px, Latin
+- [Px437 Phoenix](https://tristanulrich.github.io/hashfont-library/f/px437-phoenix/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 PhoenixEGA](https://tristanulrich.github.io/hashfont-library/f/px437-phoenixega/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 PhoenixVGA](https://tristanulrich.github.io/hashfont-library/f/px437-phoenixvga/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 Portfolio](https://tristanulrich.github.io/hashfont-library/f/px437-portfolio/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 RM Nimbus](https://tristanulrich.github.io/hashfont-library/f/px437-rm-nimbus/index.md): VileR (int10h.org), CC-BY-SA-4.0, 10 px, Latin
+- [Px437 Robotron A7100](https://tristanulrich.github.io/hashfont-library/f/px437-robotron-a7100/index.md): VileR (int10h.org), CC-BY-SA-4.0, 17 px, Latin
+- [Px437 SanyoMBC16](https://tristanulrich.github.io/hashfont-library/f/px437-sanyombc16/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 SanyoMBC55x](https://tristanulrich.github.io/hashfont-library/f/px437-sanyombc55x/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 SanyoMBC775](https://tristanulrich.github.io/hashfont-library/f/px437-sanyombc775/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 SeequaCm](https://tristanulrich.github.io/hashfont-library/f/px437-seequacm/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 Sharp PC3K](https://tristanulrich.github.io/hashfont-library/f/px437-sharp-pc3k/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 Siemens PC-D](https://tristanulrich.github.io/hashfont-library/f/px437-siemens-pc-d/index.md): VileR (int10h.org), CC-BY-SA-4.0, 14 px, Latin
+- [Px437 Sigma RM](https://tristanulrich.github.io/hashfont-library/f/px437-sigma-rm/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 SperryPC](https://tristanulrich.github.io/hashfont-library/f/px437-sperrypc/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 STB AutoEGA](https://tristanulrich.github.io/hashfont-library/f/px437-stb-autoega/index.md): VileR (int10h.org), CC-BY-SA-4.0, 14 px, Latin
+- [Px437 Tandy1K-I](https://tristanulrich.github.io/hashfont-library/f/px437-tandy1k-i/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 9 px, Latin
+- [Px437 Tandy1K-II](https://tristanulrich.github.io/hashfont-library/f/px437-tandy1k-ii/index.md): VileR (int10h.org), CC-BY-SA-4.0, 14 px, Latin
+- [Px437 Tandy2K](https://tristanulrich.github.io/hashfont-library/f/px437-tandy2k/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 Tandy2K G-TV](https://tristanulrich.github.io/hashfont-library/f/px437-tandy2k-g-tv/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 TelePC](https://tristanulrich.github.io/hashfont-library/f/px437-telepc/index.md): VileR (int10h.org), CC-BY-SA-4.0, 9 px, Latin
+- [Px437 Ti Pro](https://tristanulrich.github.io/hashfont-library/f/px437-ti-pro/index.md): VileR (int10h.org), CC-BY-SA-4.0, 12 px, Latin
+- [Px437 ToshibaT300](https://tristanulrich.github.io/hashfont-library/f/px437-toshibat300/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 ToshibaTxL1](https://tristanulrich.github.io/hashfont-library/f/px437-toshibatxl1/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 ToshibaTxL2](https://tristanulrich.github.io/hashfont-library/f/px437-toshibatxl2/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 Trident](https://tristanulrich.github.io/hashfont-library/f/px437-trident/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 TridentEarly](https://tristanulrich.github.io/hashfont-library/f/px437-tridentearly/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 TsengEVA](https://tristanulrich.github.io/hashfont-library/f/px437-tsengeva/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin
+- [Px437 Verite](https://tristanulrich.github.io/hashfont-library/f/px437-verite/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin
+- [Px437 VTech](https://tristanulrich.github.io/hashfont-library/f/px437-vtech/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
+- [Px437 Wang Pro](https://tristanulrich.github.io/hashfont-library/f/px437-wang-pro/index.md): VileR (int10h.org), CC-BY-SA-4.0, 24 px, Latin
+- [Px437 Wang Pro Color](https://tristanulrich.github.io/hashfont-library/f/px437-wang-pro-color/index.md): VileR (int10h.org), CC-BY-SA-4.0, 9 px, Latin
+- [Px437 Wyse700a](https://tristanulrich.github.io/hashfont-library/f/px437-wyse700a/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 Wyse700b](https://tristanulrich.github.io/hashfont-library/f/px437-wyse700b/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin
+- [Px437 Zenith Z-100](https://tristanulrich.github.io/hashfont-library/f/px437-zenith-z-100/index.md): VileR (int10h.org), CC-BY-SA-4.0, 18 px, Latin
+- [PxPlus Amstrad PC](https://tristanulrich.github.io/hashfont-library/f/pxplus-amstrad-pc/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus AST PremiumExec](https://tristanulrich.github.io/hashfont-library/f/pxplus-ast-premiumexec/index.md): VileR (int10h.org), CC-BY-SA-4.0, 19 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus Cordata PPC-21](https://tristanulrich.github.io/hashfont-library/f/pxplus-cordata-ppc-21/index.md): VileR (int10h.org), CC-BY-SA-4.0, 26 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus Cordata PPC-400](https://tristanulrich.github.io/hashfont-library/f/pxplus-cordata-ppc-400/index.md): VileR (int10h.org), CC-BY-SA-4.0, 32 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus HP 100LX](https://tristanulrich.github.io/hashfont-library/f/pxplus-hp-100lx/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 12 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus IBM BIOS](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-bios/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus IBM CGA](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-cga/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus IBM CGAthin](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-cgathin/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus IBM EGA](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-ega/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 14 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus IBM MDA](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-mda/index.md): VileR (int10h.org), CC-BY-SA-4.0, 14 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus IBM VGA](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-vga/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus IBM XGA-AI](https://tristanulrich.github.io/hashfont-library/f/pxplus-ibm-xga-ai/index.md): VileR (int10h.org), CC-BY-SA-4.0, 20 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus Rainbow100](https://tristanulrich.github.io/hashfont-library/f/pxplus-rainbow100/index.md): VileR (int10h.org), CC-BY-SA-4.0, 10 to 20 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus Tandy1K-II](https://tristanulrich.github.io/hashfont-library/f/pxplus-tandy1k-ii/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 9 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus ToshibaSat](https://tristanulrich.github.io/hashfont-library/f/pxplus-toshibasat/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 to 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus ToshibaTxL1](https://tristanulrich.github.io/hashfont-library/f/pxplus-toshibatxl1/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [PxPlus ToshibaTxL2](https://tristanulrich.github.io/hashfont-library/f/pxplus-toshibatxl2/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [Retro Pixel](https://tristanulrich.github.io/hashfont-library/f/retro-pixel/index.md): TakWolf, OFL-1.1, 9 to 20 px, Latin
+- [Scientifica](https://tristanulrich.github.io/hashfont-library/f/scientifica/index.md): Akshay Oppiliappan, OFL-1.1, 11 px, Latin, Latin Extended and Greek
+- [Shinonome](https://tristanulrich.github.io/hashfont-library/f/shinonome/index.md): The Electronic Font Open Laboratory (/efont/), Public domain, 12 to 16 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [Silkscreen](https://tristanulrich.github.io/hashfont-library/f/silkscreen/index.md): Jason Kottke, OFL-1.1, 10 px, Latin
+- [Sony Fixed](https://tristanulrich.github.io/hashfont-library/f/sony-fixed/index.md): Sony Corporation, HPND, 16 to 24 px, Latin
+- [Spleen](https://tristanulrich.github.io/hashfont-library/f/spleen/index.md): Frederic Cambus, BSD-2-Clause, 8 to 64 px, Latin, Latin Extended, Greek and Cyrillic
+- [Tessera 11](https://tristanulrich.github.io/hashfont-library/f/tessera-11/index.md): ACh-K, OFL-1.1, 15 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [Tiny5](https://tristanulrich.github.io/hashfont-library/f/tiny5/index.md): Stefan Schmidt, OFL-1.1, 9 px, Latin, Latin Extended, Greek, Cyrillic and Armenian
+- [Tom Thumb](https://tristanulrich.github.io/hashfont-library/f/tom-thumb/index.md): Brian Swetland and Robey Pointer, MIT, 6 px, Latin
+- [Unifont](https://tristanulrich.github.io/hashfont-library/f/unifont/index.md): Roman Czyborra, Paul Hardy and contributors, OFL-1.1, 16 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
+- [Unixel](https://tristanulrich.github.io/hashfont-library/f/unixel/index.md): Mohammad Darvishi, OFL-1.1, 20 px, Latin and Arabic
+- [Unscii](https://tristanulrich.github.io/hashfont-library/f/unscii/index.md): viznut, CC0-1.0, 8 to 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- [UW ttyp0](https://tristanulrich.github.io/hashfont-library/f/uw-ttyp0/index.md): Uwe Waldmann, TTYP0, 12 to 22 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
+- [VT323](https://tristanulrich.github.io/hashfont-library/f/vt323/index.md): Peter Hull, OFL-1.1, 32 px, Latin and Latin Extended
+- [x8y12pxDenkiChip](https://tristanulrich.github.io/hashfont-library/f/x8y12pxdenkichip/index.md): hicchicc, OFL-1.1, 12 px, Latin, Japanese kana and Chinese characters
 
 ## Optional
 - [Source repository](https://github.com/TristanUlrich/hashfont-library): fonts, licenses, tools, contribution guide

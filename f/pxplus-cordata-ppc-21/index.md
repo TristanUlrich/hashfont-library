@@ -1,0 +1,31 @@
+# PxPlus Cordata PPC-21
+
+PxPlus Cordata PPC-21 is a free monospace pixel font by VileR (int10h.org), 26 pixels tall. Besides Latin, it writes Greek, Cyrillic and Hebrew, with 746 glyphs in its largest style. Measured on its pixels, it has stems 2 pixels thick, a light weight and a normal width. It is released under the CC-BY-SA-4.0 license and may be used in anything, including products you sell; keep the author's name and the license with the font. It comes from Ultimate Oldschool PC Font Pack, by VileR, which recreates the text-mode fonts of old PCs from their ROMs.
+
+- Author: VileR (int10h.org)
+- License: CC-BY-SA-4.0 (credit line: PxPlus Cordata PPC-21 by VileR (int10h.org), Creative Commons Attribution-ShareAlike 4.0, converted to the hashfont format), free for commercial use
+- Height: 26 px; sharp at whole multiples (26, 52, 78, 104 px for PxPlus Cordata PPC-21)
+- Writes: Latin, Latin Extended, Greek, Cyrillic and Hebrew
+- Web page: https://tristanulrich.github.io/hashfont-library/f/pxplus-cordata-ppc-21/
+- Open and change it in the editor: https://tristanulrich.github.io/hashfont/app/#font/pxplus-cordata-ppc-21
+
+## Styles and downloads
+
+| Style | Height | Glyphs | TrueType | WOFF2 | hashfont source |
+|---|---|---|---|---|---|
+| Regular | 26 px | 746 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pxplus-cordata-ppc-21.ttf | https://tristanulrich.github.io/hashfont-library/files/pxplus-cordata-ppc-21/pxplus-cordata-ppc-21.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/pxplus-cordata-ppc-21/pxplus-cordata-ppc-21.txt |
+
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pxplus-cordata-ppc-21.zip
+
+## Use it
+
+On a website:
+
+```css
+@font-face { font-family: "PxPlus Cordata PPC-21"; src: url("pxplus-cordata-ppc-21.woff2") format("woff2"); }
+.pixel { font-family: "PxPlus Cordata PPC-21"; font-size: 52px; -webkit-font-smoothing: none; }
+```
+
+In Godot 4: import the TTF, turn off Antialiasing and Subpixel Positioning in its Import tab, set Project Settings > Rendering > Textures > Canvas Textures > Default Texture Filter to Nearest, and use a size of 26, 52 or 78.
+
+On an Arduino or ESP32 screen: the archive has an Adafruit GFX header in arduino/; U8g2 and ESPHome read the BDF.

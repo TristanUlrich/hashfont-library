@@ -266,7 +266,38 @@ ${proches.length ? `<section class="bloc"><h2>Fonts that look like ${E(nom)}</h2
     isPartOf: { '@id': `${SITE}#library` } };
   await mkdir(join(racine, 'f', sl), { recursive: true });
   await writeFile(join(racine, 'f', sl, 'index.html'), page({ titre: `${nom} · free pixel font${F.scripts.includes('Korean') ? ' (Korean)' : F.scripts.includes('Japanese kana') ? ' (Japanese)' : F.scripts.includes('Chinese characters') ? ' (Chinese)' : ''} · hashfont library`,
-    description: desc, chemin: `f/${sl}/`, image: `${SITE}specimens/${sl}.png`, corps, head, jsonld: [oeuvre, fil([['Library', ''], ...(cats[0] ? [[cats[0].court, `c/${cats[0].slug}/`]] : []), [nom, `f/${sl}/`]])] }));
+    description: desc, chemin: `f/${sl}/`, image: `${SITE}specimens/${sl}.png`, corps, head: head + `<link rel="alternate" type="text/markdown" href="index.md">`, jsonld: [oeuvre, fil([['Library', ''], ...(cats[0] ? [[cats[0].court, `c/${cats[0].slug}/`]] : []), [nom, `f/${sl}/`]])] }));
+  // the same page in Markdown, for coding agents (they read Markdown far more than HTML: veille 22)
+  await writeFile(join(racine, 'f', sl, 'index.md'), `# ${nom}
+
+${presentation(F)}
+
+- Author: ${f.author}
+- License: ${f.license}${f.attribution ? ` (credit line: ${f.attribution})` : ''}, free for commercial use
+- Height: ${F.h0 === F.h1 ? F.h0 : F.h0 + ' to ' + F.h1} px; sharp at whole multiples (${[1, 2, 3, 4].map((k) => k * f.height).join(', ')} px for ${f.name})
+- Writes: ${liste(F.scripts.filter((s) => !['Box drawing', 'Braille'].includes(s)))}
+- Web page: ${SITE}f/${sl}/
+- Open and change it in the editor: ${APP}#font/${f.slug}
+
+## Styles and downloads
+
+| Style | Height | Glyphs | TrueType | WOFF2 | hashfont source |
+|---|---|---|---|---|---|
+${vs.map((x) => `| ${x.variant || x.name} | ${x.height} px | ${x.glyphs} | ${DL}${x.slug}.ttf | ${SITE}files/${x.slug}/${x.slug}.woff2 | ${SITE}${x.file} |`).join('\n')}
+${zipUrl ? `\nEvery style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): ${zipUrl}\n` : ''}
+## Use it
+
+On a website:
+
+\`\`\`css
+@font-face { font-family: "${nom}"; src: url("${f.slug}.woff2") format("woff2"); }
+.pixel { font-family: "${nom}"; font-size: ${f.height * 2}px; -webkit-font-smoothing: none; }
+\`\`\`
+
+In Godot 4: import the TTF, turn off Antialiasing and Subpixel Positioning in its Import tab, set Project Settings > Rendering > Textures > Canvas Textures > Default Texture Filter to Nearest, and use a size of ${f.height}, ${f.height * 2} or ${f.height * 3}.
+
+On an Arduino or ESP32 screen: the archive has an Adafruit GFX header in arduino/; U8g2 and ESPHome read the BDF.
+`);
   pagesOk++;
 }
 
@@ -331,7 +362,9 @@ Each font is a plain text file where every glyph is a block of \`#\` (pixel on) 
 ${CATS.map((c) => `- [${c.titre}](${SITE}c/${c.slug}/): ${c.fams.length} families`).join('\n')}
 
 ## Families
-${familles.map((F) => `- [${F.nom}](${SITE}f/${F.sl}/): ${F.rep.author}, ${F.rep.license}, ${F.h0 === F.h1 ? F.h0 : F.h0 + ' to ' + F.h1} px, ${liste(F.scripts.filter((s) => !['Box drawing', 'Braille'].includes(s)).slice(0, 6))}`).join('\n')}
+Every family page also exists in Markdown, with direct download links and the lines to use it on the web, in Godot and on an Arduino: add \`index.md\` to its address.
+
+${familles.map((F) => `- [${F.nom}](${SITE}f/${F.sl}/index.md): ${F.rep.author}, ${F.rep.license}, ${F.h0 === F.h1 ? F.h0 : F.h0 + ' to ' + F.h1} px, ${liste(F.scripts.filter((s) => !['Box drawing', 'Braille'].includes(s)).slice(0, 6))}`).join('\n')}
 
 ## Optional
 - [Source repository](${REPO}): fonts, licenses, tools, contribution guide
