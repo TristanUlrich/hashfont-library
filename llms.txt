@@ -14,7 +14,7 @@ Each font is a plain text file where every glyph is a block of `#` (pixel on) an
 - [Free Devanagari pixel fonts](https://tristanulrich.github.io/hashfont-library/c/devanagari/): 3 families
 - [Free Cyrillic pixel fonts](https://tristanulrich.github.io/hashfont-library/c/cyrillic/): 56 families
 - [Free Greek pixel fonts](https://tristanulrich.github.io/hashfont-library/c/greek/): 58 families
-- [Free monospace pixel fonts for terminals and code](https://tristanulrich.github.io/hashfont-library/c/monospace/): 24 families
+- [Free monospace pixel fonts](https://tristanulrich.github.io/hashfont-library/c/monospace/): 24 families
 - [Free pixel fonts for games](https://tristanulrich.github.io/hashfont-library/c/games/): 16 families
 - [Free old PC fonts: DOS, CGA, EGA and VGA bitmap fonts](https://tristanulrich.github.io/hashfont-library/c/old-pc/): 103 families
 - [Free tiny pixel fonts, 8 pixels tall or less](https://tristanulrich.github.io/hashfont-library/c/tiny/): 74 families

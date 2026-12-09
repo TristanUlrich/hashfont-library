@@ -1,10 +1,10 @@
 # hashfont library
 
-Free pixel fonts you can use, change and ship. Every font is a readable
+Free pixel fonts you can use, change and ship. Each font is a
 [hashfont](https://github.com/TristanUlrich/hashfont) text file, where each glyph is a block of
-`#` and `.`, kept with its original license and a link to its source. Terminal faces, game
-and display fonts, blackletter, the fonts of old PCs, and fonts that write Japanese, Chinese,
-Korean and dozens of other scripts.
+`#` and `.`, kept with its original license and a link to its source. There are terminal
+fonts, game and display fonts, blackletter, the fonts of old PCs, and fonts for Japanese,
+Chinese, Korean and dozens of other scripts.
 
 **[Browse the library](https://tristanulrich.github.io/hashfont/app/#library)** · [Website](https://tristanulrich.github.io/hashfont-library/) · [Downloads](https://github.com/TristanUlrich/hashfont-library/releases/tag/fonts) ·
 [Catalogue](#catalogue) · [Add your font](#add-your-font) ·
@@ -44,15 +44,15 @@ Writing systems (families): Latin 172, Greek 58, Cyrillic 56, Latin Extended 48,
 
 In the browser, open the [library](https://tristanulrich.github.io/hashfont/app/#library):
 
-- **Preview** your own text in every font at once, at three sizes, in a list or a grid.
-- **Filter** by style, height, writing system, spacing, and by look: **weight** and **width**
-  are measured on the pixels of each font. Sort from lightest to boldest or narrowest to widest.
-- **Look-alikes**: for any font, the six fonts whose letters are shaped the most like it.
-- **Star** the fonts you like; the page address keeps your filters, so a search can be shared.
-- **Open a font's page** to see every glyph (each one also as text), search a character, read
+- Preview your own text in every font at once, at three sizes, in a list or a grid.
+- Filter by style, height, writing system, spacing and look. Weight and width are measured on
+  the pixels of each font. Sort from lightest to boldest or narrowest to widest.
+- For any font, see the six fonts whose letters are shaped the most like it.
+- Star the fonts you like. The page address keeps your filters, so a search can be shared.
+- Open a font's page to see every glyph (each one also as text), search a character, and read
   its measures, the languages it covers, its license and the credit line to copy.
-- **Take it**: download TTF, WOFF2, BDF or the text source, or open it in the editor to make
-  your own version.
+- Download TTF, WOFF2, BDF or the text source, or open the font in the editor to make your own
+  version.
 
 <img src="docs/font-page.png" alt="The page of Ark Pixel 12: a map of 23,893 glyphs, with the Chinese character 像 shown large and as text" width="100%">
 
@@ -69,7 +69,7 @@ hashfont render fonts/jersey-10/jersey-10.txt "GAME OVER" -o title.png
 
 ## For scripts and AI agents
 
-Everything is plain text and JSON, served as static files:
+Everything is text and JSON, served as static files:
 
 | What | Where |
 |---|---|
