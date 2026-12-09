@@ -17,7 +17,7 @@ Each font is a plain text file where every glyph is a block of `#` (pixel on) an
 - [Free monospace pixel fonts](https://tristanulrich.github.io/hashfont-library/c/monospace/): 24 families
 - [Free pixel fonts for games](https://tristanulrich.github.io/hashfont-library/c/games/): 16 families
 - [Free old PC fonts: DOS, CGA, EGA and VGA bitmap fonts](https://tristanulrich.github.io/hashfont-library/c/old-pc/): 103 families
-- [Free tiny pixel fonts, 8 pixels tall or less](https://tristanulrich.github.io/hashfont-library/c/tiny/): 74 families
+- [Free small pixel fonts, 8 pixels tall or less](https://tristanulrich.github.io/hashfont-library/c/tiny/): 74 families
 - [Free bold pixel fonts](https://tristanulrich.github.io/hashfont-library/c/bold/): 89 families
 - [Free proportional pixel fonts](https://tristanulrich.github.io/hashfont-library/c/proportional/): 24 families
 - [Free blackletter pixel fonts](https://tristanulrich.github.io/hashfont-library/c/blackletter/): 2 families
@@ -31,7 +31,7 @@ Each font is a plain text file where every glyph is a block of `#` (pixel on) an
 - [Free pixel fonts for Chinese](https://tristanulrich.github.io/hashfont-library/c/chinese-for-games/): 23 families
 - [Free pixel fonts for Korean](https://tristanulrich.github.io/hashfont-library/c/korean-for-games/): 12 families
 - [Free pixel fonts for old PCs](https://tristanulrich.github.io/hashfont-library/c/old-pc-text-mode/): 103 families
-- [Free pixel fonts for tiny text](https://tristanulrich.github.io/hashfont-library/c/tiny-6-pixels/): 6 families
+- [Free pixel fonts for tiny text, 6 pixels or less](https://tristanulrich.github.io/hashfont-library/c/tiny-6-pixels/): 6 families
 - [Free pixel fonts for use without credit](https://tristanulrich.github.io/hashfont-library/c/no-credit-needed/): 10 families
 
 ## Families

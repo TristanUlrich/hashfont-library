@@ -13,7 +13,7 @@
    "attribution": "Abacus 11 by ACh-K, based on Cubic 11, SIL Open Font License 1.1",
    "source": "https://github.com/ACh-K/Cubic-11",
    "original_format": "TTF",
-   "reserved_font_name": true,
+   "reserved_font_name": false,
    "converted": "2026-12-02",
    "tags": [
     "cjk",
@@ -8512,7 +8512,7 @@
    "attribution": "Kiosk 7x7 by scott0107000, based on Boutique Bitmap 7x7, SIL Open Font License 1.1",
    "source": "https://github.com/scott0107000/BoutiqueBitmap7x7",
    "original_format": "TTF",
-   "reserved_font_name": true,
+   "reserved_font_name": false,
    "converted": "2026-12-01",
    "tags": [
     "small",
@@ -8581,7 +8581,7 @@
    "attribution": "Kiosk 9x9 by scott0107000, based on Boutique Bitmap 9x9, SIL Open Font License 1.1",
    "source": "https://github.com/scott0107000/BoutiqueBitmap9x9",
    "original_format": "TTF",
-   "reserved_font_name": true,
+   "reserved_font_name": false,
    "converted": "2026-12-01",
    "tags": [
     "ui",
@@ -8650,7 +8650,7 @@
    "attribution": "Kiosk 9x9 Bold by scott0107000, based on Boutique Bitmap 9x9 Bold, SIL Open Font License 1.1",
    "source": "https://github.com/scott0107000/BoutiqueBitmap9x9",
    "original_format": "TTF",
-   "reserved_font_name": true,
+   "reserved_font_name": false,
    "converted": "2026-12-01",
    "tags": [
     "ui",
@@ -29257,7 +29257,7 @@
    "attribution": "Tessera 11 by ACh-K, based on Cubic 11, SIL Open Font License 1.1",
    "source": "https://github.com/ACh-K/Cubic-11",
    "original_format": "TTF",
-   "reserved_font_name": true,
+   "reserved_font_name": false,
    "converted": "2026-12-01",
    "tags": [
     "ui",

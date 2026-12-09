@@ -6,7 +6,7 @@
   "attribution": "Kiosk 9x9 by scott0107000, based on Boutique Bitmap 9x9, SIL Open Font License 1.1",
   "source": "https://github.com/scott0107000/BoutiqueBitmap9x9",
   "original_format": "TTF",
-  "reserved_font_name": true,
+  "reserved_font_name": false,
   "converted": "2026-12-01",
   "tags": [
     "ui",

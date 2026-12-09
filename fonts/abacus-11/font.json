@@ -6,7 +6,7 @@
   "attribution": "Abacus 11 by ACh-K, based on Cubic 11, SIL Open Font License 1.1",
   "source": "https://github.com/ACh-K/Cubic-11",
   "original_format": "TTF",
-  "reserved_font_name": true,
+  "reserved_font_name": false,
   "converted": "2026-12-02",
   "tags": [
     "cjk",
