@@ -1,0 +1,24 @@
+{
+  "name": "Fivefold",
+  "author": "GGBotNet",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Fivefold by GGBotNet, based on QuinqueFive, SIL Open Font License 1.1",
+  "source": "https://ggbot.itch.io/quinquefive-font",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-14",
+  "tags": [
+    "small",
+    "caps",
+    "game"
+  ],
+  "added": "2026-12-14",
+  "based_on": {
+    "name": "QuinqueFive",
+    "author": "GGBotNet",
+    "source": "https://ggbot.itch.io/quinquefive-font"
+  },
+  "family": "Fivefold",
+  "variant": "Regular"
+}

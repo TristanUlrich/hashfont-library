@@ -13,17 +13,17 @@ Chinese, Korean and dozens of other scripts.
 <img src="docs/library.png" alt="The library in hashfont, in grid view: each family's name drawn in its own font, filters by style, height, writing system, weight and width" width="100%">
 
 <!-- stats -->
-**539 fonts in 195 families, 1,384,898 glyphs**, from 4 to 64 pixels tall.
+**558 fonts in 207 families, 1,439,512 glyphs**, from 4 to 64 pixels tall.
 
 | License | Fonts |
 |---|---|
 | CC-BY-SA-4.0 | 221 |
-| OFL-1.1 | 96 |
-| CC0-1.0 | 49 |
+| OFL-1.1 | 103 |
+| CC0-1.0 | 55 |
 | Public domain | 40 |
 | HPND | 36 |
 | MIT | 22 |
-| CC-BY-4.0 | 12 |
+| CC-BY-4.0 | 18 |
 | TTYP0 | 12 |
 | Baekmuk license | 11 |
 | M+ License | 11 |
@@ -35,7 +35,7 @@ Chinese, Korean and dozens of other scripts.
 | ISAS license | 3 |
 | LicenseRef-Misaki | 3 |
 
-Writing systems (families): Latin 195, Greek 66, Cyrillic 66, Latin Extended 56, Box drawing 33, Hebrew 32, Japanese kana 30, Chinese characters 26, Braille 20, Korean 12, Armenian 10, Georgian 8, Arabic 7, Thai 6, Devanagari 3.
+Writing systems (families): Latin 207, Greek 72, Cyrillic 72, Latin Extended 64, Box drawing 34, Hebrew 34, Japanese kana 32, Chinese characters 28, Braille 21, Korean 14, Armenian 13, Arabic 11, Georgian 10, Thai 8, Devanagari 5.
 <!-- /stats -->
 
 ## Use a font
@@ -95,9 +95,9 @@ commercial use"), read it, change a few glyphs in the text and check the result 
 <!-- catalogue -->
 Click a specimen to open the font's page in hashfont.
 
-[Terminal and code](#terminal-and-code-22-families) · [Game, display and interface](#game-display-and-interface-31-families) · [Blackletter](#blackletter-2-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-34-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
+[Terminal and code](#terminal-and-code-23-families) · [Game, display and interface](#game-display-and-interface-40-families) · [Blackletter](#blackletter-2-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-36-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
 
-### Terminal and code (22 families)
+### Terminal and code (23 families)
 
 #### 3x3 Mono
 
@@ -197,6 +197,13 @@ Idrees Hassan · OFL-1.1 · 12 px · 1,448 glyphs · Greek, Cyrillic, Hebrew, Ar
 Vinícius Menézio · CC0-1.0 · 13 px · 105 glyphs<br>
 [Monogram](fonts/monogram/)
 
+#### Pellet
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/pellet-mono"><img src="specimens/pellet.png" alt="Pellet, specimen" width="800"></a>
+
+GGBotNet · OFL-1.1 · 3 styles, 11 px · 1,111 glyphs · Greek, Cyrillic · based on Pixeloid Mono<br>
+[Mono](fonts/pellet-mono/) · [Regular](fonts/pellet-sans/) · [Bold](fonts/pellet-sans-bold/)
+
 #### Pixel Code
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/pixel-code"><img src="specimens/pixel-code.png" alt="Pixel Code, specimen" width="829"></a>
@@ -253,7 +260,14 @@ Brian Swetland and Robey Pointer · MIT · 6 px · 201 glyphs<br>
 Peter Hull · OFL-1.1 · 32 px · 564 glyphs<br>
 [VT323](fonts/vt323/)
 
-### Game, display and interface (31 families)
+### Game, display and interface (40 families)
+
+#### Arabixel
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/arabixel-basic"><img src="specimens/arabixel.png" alt="Arabixel, specimen" width="800"></a>
+
+ArabianDev · CC-BY-4.0 · 3 styles, 17 to 27 px · 240 glyphs · Arabic<br>
+[Basic](fonts/arabixel-basic/) · [Antique](fonts/arabixel-antique/) · [Adventure](fonts/arabixel-adventure/)
 
 #### Bitrimus
 
@@ -297,6 +311,13 @@ GGBotNet · CC0-1.0 · 14 px · 250 glyphs<br>
 GGBotNet · CC0-1.0 · 28 px · 526 glyphs · Cyrillic<br>
 [Delta Block](fonts/delta-block/)
 
+#### Fivefold
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/fivefold"><img src="specimens/fivefold.png" alt="Fivefold, specimen" width="800"></a>
+
+GGBotNet · OFL-1.1 · 6 px · 1,013 glyphs · Greek, Cyrillic, Armenian · based on QuinqueFive<br>
+[Fivefold](fonts/fivefold/)
+
 #### Home Video
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/home-video"><img src="specimens/home-video.png" alt="Home Video, specimen" width="718"></a>
@@ -338,6 +359,13 @@ Kenney · CC0-1.0 · 2 styles, 12 px · 208 glyphs<br>
 
 Kenney · CC0-1.0 · 2 styles, 10 px · 208 glyphs<br>
 [Regular](fonts/kenney-rocket/) · [Square](fonts/kenney-rocket-square/)
+
+#### m5x7
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/m5x7"><img src="specimens/m5x7.png" alt="m5x7, specimen" width="800"></a>
+
+Daniel Linssen · CC0-1.0 · 13 px · 317 glyphs<br>
+[m5x7](fonts/m5x7/)
 
 #### Matrix
 
@@ -381,12 +409,26 @@ Computing Research Labs, New Mexico State University · MIT · 35 px · 428 glyp
 Steve Gigou · OFL-1.1 · 12 px · 206 glyphs<br>
 [NF Pixels](fonts/nf-pixels/)
 
+#### Nile Pixel
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/nile-pixel"><img src="specimens/nile-pixel.png" alt="Nile Pixel, specimen" width="800"></a>
+
+GGBotNet · OFL-1.1 · 15 px · 883 glyphs · Greek, Cyrillic · based on Cairopixel<br>
+[Nile Pixel](fonts/nile-pixel/)
+
 #### PICO-8
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/pico-8"><img src="specimens/pico-8.png" alt="PICO-8, specimen" width="705"></a>
 
 Joseph White (zep), Lexaloffle Games · CC0-1.0 · 5 px · 95 glyphs<br>
 [PICO-8](fonts/pico-8/)
+
+#### Pixel AE
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/pixel-ae"><img src="specimens/pixel-ae.png" alt="Pixel AE, specimen" width="800"></a>
+
+Essssam · CC0-1.0 · 2 styles, 17 px · 227 glyphs · Arabic<br>
+[Regular](fonts/pixel-ae/) · [Bold](fonts/pixel-ae-bold/)
 
 #### Pixel Operator
 
@@ -430,12 +472,33 @@ GGBotNet · CC0-1.0 · 8 px · 1,284 glyphs · Greek, Cyrillic, Hebrew<br>
 GGBotNet · CC0-1.0 · 7 px · 255 glyphs<br>
 [Raster Forge](fonts/raster-forge/)
 
+#### Rhinegrid
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/rhinegrid"><img src="specimens/rhinegrid.png" alt="Rhinegrid, specimen" width="800"></a>
+
+GGBotNet · OFL-1.1 · 15 px · 412 glyphs · based on Pixelbasel<br>
+[Rhinegrid](fonts/rhinegrid/)
+
 #### Silkscreen
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/silkscreen"><img src="specimens/silkscreen.png" alt="Silkscreen, specimen" width="844"></a>
 
 Jason Kottke · OFL-1.1 · 2 styles, 10 px · 223 glyphs<br>
 [Regular](fonts/silkscreen/) · [Bold](fonts/silkscreen-bold/)
+
+#### Thaleah Fat
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/thaleah-fat"><img src="specimens/thaleah-fat.png" alt="Thaleah Fat, specimen" width="800"></a>
+
+Rick Hoppmann · CC-BY-4.0 · 15 px · 104 glyphs<br>
+[Thaleah Fat](fonts/thaleah-fat/)
+
+#### Tiny RPG
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/tiny-rpg-badge"><img src="specimens/tiny-rpg.png" alt="Tiny RPG, specimen" width="800"></a>
+
+Gabriel 'tiopalada' Lima · CC0-1.0 · 3 styles, 16 px · 163 glyphs<br>
+[Badge](fonts/tiny-rpg-badge/) · [Brilliant Strength](fonts/tiny-rpg-brilliant-strength/) · [Fine Fantasy](fonts/tiny-rpg-fine-fantasy/)
 
 #### Tiny5
 
@@ -465,6 +528,13 @@ GGBotNet · CC0-1.0 · 8 px · 133 glyphs<br>
 GGBotNet · CC0-1.0 · 12 px · 472 glyphs · Cyrillic<br>
 [Vyaz Pixel](fonts/vyaz-pixel/)
 
+#### Wayfarer
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/wayfarer"><img src="specimens/wayfarer.png" alt="Wayfarer, specimen" width="800"></a>
+
+GGBotNet · OFL-1.1 · 14 px · 997 glyphs · Greek, Cyrillic · based on Ithaca<br>
+[Wayfarer](fonts/wayfarer/)
+
 #### Y224
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/y224"><img src="specimens/y224.png" alt="Y224, specimen" width="877"></a>
@@ -488,7 +558,7 @@ Sarah Cadigan-Fried · OFL-1.1 · 2 styles, 21 to 43 px · 329 glyphs<br>
 Sarah Cadigan-Fried · OFL-1.1 · 17 px · 329 glyphs<br>
 [Jacquarda Bastarda 9](fonts/jacquarda-bastarda-9/)
 
-### Japanese, Chinese and Korean (34 families)
+### Japanese, Chinese and Korean (36 families)
 
 #### Abacus 11
 
@@ -506,7 +576,7 @@ TakWolf · OFL-1.1 · 4 styles, 10 to 16 px · 24,167 glyphs · Japanese kana, C
 
 #### Ayu
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/ayu-18-gothic"><img src="specimens/ayu.png" alt="Ayu, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/ayu-18-gothic"><img src="specimens/ayu.png" alt="Ayu, specimen" width="718"></a>
 
 Chisato Yamauchi · Public domain · 3 styles, 18 to 20 px · 7,120 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters<br>
 [18 Gothic](fonts/ayu-18-gothic/) · [18 Mincho](fonts/ayu-18-mincho/) · [20 Gothic](fonts/ayu-20-gothic/)
@@ -625,7 +695,7 @@ Num Kadoma · Kadoma license · 3 styles, 12 px · 7,168 glyphs · Greek, Cyrill
 
 #### Kappa 20
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/kappa-20"><img src="specimens/kappa-20.png" alt="Kappa 20, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/kappa-20"><img src="specimens/kappa-20.png" alt="Kappa 20, specimen" width="607"></a>
 
 KANOU Hiroki · Public domain · 2 styles, 20 px · 7,036 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters<br>
 [Mincho](fonts/kappa-20/) · [Mincho Bold](fonts/kappa-20-bold/)
@@ -653,7 +723,7 @@ hicc · OFL-1.1 · 12 px · 7,437 glyphs · Greek, Cyrillic, Japanese kana, Chin
 
 #### Marumoji
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/marumoji-14"><img src="specimens/marumoji.png" alt="Marumoji, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/marumoji-14"><img src="specimens/marumoji.png" alt="Marumoji, specimen" width="700"></a>
 
 K. Odajima and K. Shirakami · HPND · 14 px · 7,036 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters<br>
 [Marumoji 14](fonts/marumoji-14/)
@@ -692,6 +762,20 @@ hicc · OFL-1.1 · 8 px · 434 glyphs · Japanese kana<br>
 
 hicc · OFL-1.1 · 8 px · 434 glyphs · Japanese kana<br>
 [NegaTape](fonts/negatape/)
+
+#### Plain Pixel
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/plain-pixel"><img src="specimens/plain-pixel.png" alt="Plain Pixel, specimen" width="800"></a>
+
+Douglas Vautour · CC-BY-4.0 · 28 px · 20,439 glyphs · Greek, Cyrillic, Hebrew, Armenian, Devanagari, Georgian, Arabic, Thai, Japanese kana, Chinese characters, Korean<br>
+[Plain Pixel](fonts/plain-pixel/)
+
+#### Seven Fifteen
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/seven-fifteen"><img src="specimens/seven-fifteen.png" alt="Seven Fifteen, specimen" width="800"></a>
+
+Douglas Vautour · CC-BY-4.0 · 29 px · 25,482 glyphs · Greek, Cyrillic, Hebrew, Armenian, Devanagari, Georgian, Arabic, Thai, Japanese kana, Chinese characters, Korean, Box drawing, Braille<br>
+[Seven Fifteen](fonts/seven-fifteen/)
 
 #### Shinonome
 
@@ -1551,6 +1635,7 @@ To every author whose work is here:
 <!-- thanks -->
 - **ACh-K**: Abacus 11, Tessera 11
 - **Akshay Oppiliappan**: Curie, Scientifica
+- **ArabianDev**: Arabixel
 - **balt-dev**: Bytesized
 - **Benjamin Pang**: Eldur
 - **Brian Swetland and Robey Pointer**: Tom Thumb
@@ -1559,11 +1644,15 @@ To every author whose work is here:
 - **Coji Morishita (M+ FONTS PROJECT)**: M+ Bitmap
 - **Computing Research Labs, New Mexico State University**: Newspaper Arabic
 - **Dale Schumacher**: Clean
+- **Daniel Linssen**: m5x7
 - **Dimitar Zhekov**: Limes
+- **Douglas Vautour**: Plain Pixel, Seven Fifteen
+- **Essssam**: Pixel AE
 - **Eunbin Jeong**: Moja
 - **Eunbin Jeong (Dalgona)**: Moeum
 - **Frederic Cambus**: Spleen
-- **GGBotNet**: 15 families
+- **Gabriel 'tiopalada' Lima**: Tiny RPG
+- **GGBotNet**: 20 families
 - **Helena Zhang**: Departure Mono
 - **hicc**: MaruMinya, NegaClip, NegaTape
 - **hicchicc**: x8y12pxDenkiChip
@@ -1586,6 +1675,7 @@ To every author whose work is here:
 - **Peter Hull**: VT323
 - **Qwerasd**: Pixel Code
 - **Rebecca Bettencourt (Kreative Software)**: Fairfax
+- **Rick Hoppmann**: Thaleah Fat
 - **Roman Czyborra, Paul Hardy and contributors**: Unifont
 - **Romeo Van Snick and Raymond W. Ko**: creep2
 - **Sarah Cadigan-Fried**: Jacquard, Jacquarda Bastarda 9, Jersey, Micro 5

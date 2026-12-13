@@ -1,0 +1,24 @@
+{
+  "name": "Pellet Sans Bold",
+  "author": "GGBotNet",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Pellet Sans Bold by GGBotNet, based on Pixeloid Sans Bold, SIL Open Font License 1.1",
+  "source": "https://ggbot.itch.io/pixeloid-font",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-14",
+  "tags": [
+    "ui",
+    "multiscript",
+    "bold"
+  ],
+  "added": "2026-12-14",
+  "based_on": {
+    "name": "Pixeloid Sans Bold",
+    "author": "GGBotNet",
+    "source": "https://ggbot.itch.io/pixeloid-font"
+  },
+  "family": "Pellet",
+  "variant": "Bold"
+}

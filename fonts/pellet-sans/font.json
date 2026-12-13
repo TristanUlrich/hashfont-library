@@ -1,0 +1,23 @@
+{
+  "name": "Pellet Sans",
+  "author": "GGBotNet",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Pellet Sans by GGBotNet, based on Pixeloid Sans, SIL Open Font License 1.1",
+  "source": "https://ggbot.itch.io/pixeloid-font",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-14",
+  "tags": [
+    "ui",
+    "multiscript"
+  ],
+  "added": "2026-12-14",
+  "based_on": {
+    "name": "Pixeloid Sans",
+    "author": "GGBotNet",
+    "source": "https://ggbot.itch.io/pixeloid-font"
+  },
+  "family": "Pellet",
+  "variant": "Regular"
+}

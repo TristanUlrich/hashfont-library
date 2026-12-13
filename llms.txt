@@ -1,44 +1,45 @@
 # hashfont library
 
-> 539 free pixel (bitmap) fonts in 195 families, each with its original license, author and source, measured metrics and downloads (TTF, WOFF2, BDF and the hashfont text source). Every font may be used in commercial products. Part of hashfont, an open source pixel font editor: https://tristanulrich.github.io/hashfont/
+> 558 free pixel (bitmap) fonts in 207 families, each with its original license, author and source, measured metrics and downloads (TTF, WOFF2, BDF and the hashfont text source). Every font may be used in commercial products. Part of hashfont, an open source pixel font editor: https://tristanulrich.github.io/hashfont/
 
 Each font is a plain text file where every glyph is a block of `#` (pixel on) and `.` (pixel off). The machine-readable index of every font (name, author, license, height, glyph count, scripts, coverage, weight, width, look-alikes, file paths) is https://tristanulrich.github.io/hashfont-library/index.json.
 
 ## Lists
-- [Free Japanese pixel fonts](https://tristanulrich.github.io/hashfont-library/c/japanese/): 30 families
-- [Free Chinese pixel fonts](https://tristanulrich.github.io/hashfont-library/c/chinese/): 26 families
-- [Free Korean pixel fonts](https://tristanulrich.github.io/hashfont-library/c/korean/): 12 families
-- [Free Arabic pixel fonts](https://tristanulrich.github.io/hashfont-library/c/arabic/): 7 families
-- [Free Hebrew pixel fonts](https://tristanulrich.github.io/hashfont-library/c/hebrew/): 32 families
-- [Free Thai pixel fonts](https://tristanulrich.github.io/hashfont-library/c/thai/): 6 families
-- [Free Devanagari pixel fonts](https://tristanulrich.github.io/hashfont-library/c/devanagari/): 3 families
-- [Free Cyrillic pixel fonts](https://tristanulrich.github.io/hashfont-library/c/cyrillic/): 66 families
-- [Free Greek pixel fonts](https://tristanulrich.github.io/hashfont-library/c/greek/): 66 families
+- [Free Japanese pixel fonts](https://tristanulrich.github.io/hashfont-library/c/japanese/): 32 families
+- [Free Chinese pixel fonts](https://tristanulrich.github.io/hashfont-library/c/chinese/): 28 families
+- [Free Korean pixel fonts](https://tristanulrich.github.io/hashfont-library/c/korean/): 14 families
+- [Free Arabic pixel fonts](https://tristanulrich.github.io/hashfont-library/c/arabic/): 11 families
+- [Free Hebrew pixel fonts](https://tristanulrich.github.io/hashfont-library/c/hebrew/): 34 families
+- [Free Thai pixel fonts](https://tristanulrich.github.io/hashfont-library/c/thai/): 8 families
+- [Free Devanagari pixel fonts](https://tristanulrich.github.io/hashfont-library/c/devanagari/): 5 families
+- [Free Cyrillic pixel fonts](https://tristanulrich.github.io/hashfont-library/c/cyrillic/): 72 families
+- [Free Greek pixel fonts](https://tristanulrich.github.io/hashfont-library/c/greek/): 72 families
 - [Free monospace pixel fonts](https://tristanulrich.github.io/hashfont-library/c/monospace/): 24 families
-- [Free pixel fonts for games](https://tristanulrich.github.io/hashfont-library/c/games/): 33 families
+- [Free pixel fonts for games](https://tristanulrich.github.io/hashfont-library/c/games/): 39 families
 - [Free old PC fonts: DOS, CGA, EGA and VGA bitmap fonts](https://tristanulrich.github.io/hashfont-library/c/old-pc/): 103 families
-- [Free small pixel fonts, 8 pixels tall or less](https://tristanulrich.github.io/hashfont-library/c/tiny/): 80 families
-- [Free bold pixel fonts](https://tristanulrich.github.io/hashfont-library/c/bold/): 97 families
-- [Free proportional pixel fonts](https://tristanulrich.github.io/hashfont-library/c/proportional/): 38 families
+- [Free small pixel fonts, 8 pixels tall or less](https://tristanulrich.github.io/hashfont-library/c/tiny/): 81 families
+- [Free bold pixel fonts](https://tristanulrich.github.io/hashfont-library/c/bold/): 103 families
+- [Free proportional pixel fonts](https://tristanulrich.github.io/hashfont-library/c/proportional/): 46 families
 - [Free blackletter pixel fonts](https://tristanulrich.github.io/hashfont-library/c/blackletter/): 2 families
-- [Free pixel fonts for small screens](https://tristanulrich.github.io/hashfont-library/c/small-screens/): 20 families
-- [Free pixel fonts for scores and clocks](https://tristanulrich.github.io/hashfont-library/c/scores-and-clocks/): 17 families
-- [Free pixel fonts for game dialogue](https://tristanulrich.github.io/hashfont-library/c/game-dialogue/): 13 families
-- [Free pixel fonts for title screens](https://tristanulrich.github.io/hashfont-library/c/title-screens/): 19 families
-- [Free pixel fonts for code and terminals](https://tristanulrich.github.io/hashfont-library/c/code-and-terminals/): 25 families
-- [Free pixel fonts for all of Europe](https://tristanulrich.github.io/hashfont-library/c/all-of-europe/): 45 families
-- [Free pixel fonts for Japanese](https://tristanulrich.github.io/hashfont-library/c/japanese-for-games/): 30 families
-- [Free pixel fonts for Chinese](https://tristanulrich.github.io/hashfont-library/c/chinese-for-games/): 26 families
-- [Free pixel fonts for Korean](https://tristanulrich.github.io/hashfont-library/c/korean-for-games/): 12 families
+- [Free pixel fonts for small screens](https://tristanulrich.github.io/hashfont-library/c/small-screens/): 21 families
+- [Free pixel fonts for scores and clocks](https://tristanulrich.github.io/hashfont-library/c/scores-and-clocks/): 19 families
+- [Free pixel fonts for game dialogue](https://tristanulrich.github.io/hashfont-library/c/game-dialogue/): 17 families
+- [Free pixel fonts for title screens](https://tristanulrich.github.io/hashfont-library/c/title-screens/): 24 families
+- [Free pixel fonts for code and terminals](https://tristanulrich.github.io/hashfont-library/c/code-and-terminals/): 26 families
+- [Free pixel fonts for all of Europe](https://tristanulrich.github.io/hashfont-library/c/all-of-europe/): 51 families
+- [Free pixel fonts for Japanese](https://tristanulrich.github.io/hashfont-library/c/japanese-for-games/): 32 families
+- [Free pixel fonts for Chinese](https://tristanulrich.github.io/hashfont-library/c/chinese-for-games/): 28 families
+- [Free pixel fonts for Korean](https://tristanulrich.github.io/hashfont-library/c/korean-for-games/): 14 families
 - [Free pixel fonts for old PCs](https://tristanulrich.github.io/hashfont-library/c/old-pc-text-mode/): 103 families
-- [Free pixel fonts for tiny text, 6 pixels or less](https://tristanulrich.github.io/hashfont-library/c/tiny-6-pixels/): 6 families
-- [Free pixel fonts for use without credit](https://tristanulrich.github.io/hashfont-library/c/no-credit-needed/): 32 families
+- [Free pixel fonts for tiny text, 6 pixels or less](https://tristanulrich.github.io/hashfont-library/c/tiny-6-pixels/): 7 families
+- [Free pixel fonts for use without credit](https://tristanulrich.github.io/hashfont-library/c/no-credit-needed/): 35 families
 
 ## Families
 Every family page also exists in Markdown, with direct download links and the lines to use it on the web, in Godot and on an Arduino: add `index.md` to its address.
 
 - [3x3 Mono](https://tristanulrich.github.io/hashfont-library/f/3x3-mono/index.md): GGBotNet, CC0-1.0, 4 px, Latin and Greek
 - [Abacus 11](https://tristanulrich.github.io/hashfont-library/f/abacus-11/index.md): ACh-K, OFL-1.1, 15 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [Arabixel](https://tristanulrich.github.io/hashfont-library/f/arabixel/index.md): ArabianDev, CC-BY-4.0, 17 to 27 px, Latin and Arabic
 - [Ark Pixel](https://tristanulrich.github.io/hashfont-library/f/ark-pixel/index.md): TakWolf, OFL-1.1, 10 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Japanese kana and Chinese characters
 - [Ayu](https://tristanulrich.github.io/hashfont-library/f/ayu/index.md): Chisato Yamauchi, Public domain, 18 to 20 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
 - [Baekmuk Batang](https://tristanulrich.github.io/hashfont-library/f/baekmuk-batang/index.md): Kim Jeong-Hwan, Baekmuk license, 14 to 24 px, Latin, Greek, Cyrillic, Japanese kana, Chinese characters and Korean
@@ -62,6 +63,7 @@ Every family page also exists in Markdown, with direct download links and the li
 - [Efont Unicode](https://tristanulrich.github.io/hashfont-library/f/efont-unicode/index.md): The Electronic Font Open Laboratory (/efont/), BSD-3-Clause, 12 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
 - [Eldur](https://tristanulrich.github.io/hashfont-library/f/eldur/index.md): Benjamin Pang, OFL-1.1, 13 px, Latin, Latin Extended, Greek and Cyrillic
 - [Fairfax](https://tristanulrich.github.io/hashfont-library/f/fairfax/index.md): Rebecca Bettencourt (Kreative Software), OFL-1.1, 15 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Hebrew
+- [Fivefold](https://tristanulrich.github.io/hashfont-library/f/fivefold/index.md): GGBotNet, OFL-1.1, 6 px, Latin, Latin Extended, Greek, Cyrillic and Armenian
 - [Fixed](https://tristanulrich.github.io/hashfont-library/f/fixed/index.md): Markus Kuhn and contributors, Public domain, 6 to 20 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
 - [Fusion Pixel](https://tristanulrich.github.io/hashfont-library/f/fusion-pixel/index.md): TakWolf, OFL-1.1, 8 to 16 px, Latin, Latin Extended, Greek, Cyrillic, Japanese kana and Chinese characters
 - [Galmuri](https://tristanulrich.github.io/hashfont-library/f/galmuri/index.md): Lee Minseo, OFL-1.1, 9 to 21 px, Latin, Latin Extended, Greek, Cyrillic, Japanese kana and Chinese characters
@@ -86,6 +88,7 @@ Every family page also exists in Markdown, with direct download links and the li
 - [Leggie](https://tristanulrich.github.io/hashfont-library/f/leggie/index.md): Wiktor Kerr, CC-BY-4.0, 12 to 24 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
 - [Limes](https://tristanulrich.github.io/hashfont-library/f/limes/index.md): Dimitar Zhekov, OFL-1.1, 12 to 32 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
 - [M+ Bitmap](https://tristanulrich.github.io/hashfont-library/f/m-bitmap/index.md): Coji Morishita (M+ FONTS PROJECT), M+ License, 10 to 14 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [m5x7](https://tristanulrich.github.io/hashfont-library/f/m5x7/index.md): Daniel Linssen, CC0-1.0, 13 px, Latin and Latin Extended
 - [MaruMinya](https://tristanulrich.github.io/hashfont-library/f/maruminya/index.md): hicc, OFL-1.1, 12 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
 - [Marumoji](https://tristanulrich.github.io/hashfont-library/f/marumoji/index.md): K. Odajima and K. Shirakami, HPND, 14 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
 - [Matrix](https://tristanulrich.github.io/hashfont-library/f/matrix/index.md): Trip5, MIT, 6 to 8 px, Latin, Latin Extended, Greek and Cyrillic
@@ -101,13 +104,17 @@ Every family page also exists in Markdown, with direct download links and the li
 - [NegaTape](https://tristanulrich.github.io/hashfont-library/f/negatape/index.md): hicc, OFL-1.1, 8 px, Latin and Japanese kana
 - [Newspaper Arabic](https://tristanulrich.github.io/hashfont-library/f/newspaper-arabic/index.md): Computing Research Labs, New Mexico State University, MIT, 35 px, Latin and Arabic
 - [NF Pixels](https://tristanulrich.github.io/hashfont-library/f/nf-pixels/index.md): Steve Gigou, OFL-1.1, 12 px, Latin
+- [Nile Pixel](https://tristanulrich.github.io/hashfont-library/f/nile-pixel/index.md): GGBotNet, OFL-1.1, 15 px, Latin, Latin Extended, Greek and Cyrillic
+- [Pellet](https://tristanulrich.github.io/hashfont-library/f/pellet/index.md): GGBotNet, OFL-1.1, 11 px, Latin, Latin Extended, Greek and Cyrillic
 - [PICO-8](https://tristanulrich.github.io/hashfont-library/f/pico-8/index.md): Joseph White (zep), Lexaloffle Games, CC0-1.0, 5 px, Latin
+- [Pixel AE](https://tristanulrich.github.io/hashfont-library/f/pixel-ae/index.md): Essssam, CC0-1.0, 17 px, Latin and Arabic
 - [Pixel Code](https://tristanulrich.github.io/hashfont-library/f/pixel-code/index.md): Qwerasd, OFL-1.1, 12 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
 - [Pixel Operator](https://tristanulrich.github.io/hashfont-library/f/pixel-operator/index.md): Jayvee Enaguas, CC0-1.0, 8 to 17 px, Latin
 - [Pixel Operator Mono](https://tristanulrich.github.io/hashfont-library/f/pixel-operator-mono/index.md): Jayvee Enaguas, CC0-1.0, 8 to 17 px, Latin
 - [Pixelated Elegance](https://tristanulrich.github.io/hashfont-library/f/pixelated-elegance/index.md): GGBotNet, CC0-1.0, 8 px, Latin and Hebrew
 - [Pixelzone](https://tristanulrich.github.io/hashfont-library/f/pixelzone/index.md): GGBotNet, CC0-1.0, 15 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
 - [Pixtile](https://tristanulrich.github.io/hashfont-library/f/pixtile/index.md): GGBotNet, CC0-1.0, 8 px, Latin and Latin Extended
+- [Plain Pixel](https://tristanulrich.github.io/hashfont-library/f/plain-pixel/index.md): Douglas Vautour, CC-BY-4.0, 28 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
 - [Proggy](https://tristanulrich.github.io/hashfont-library/f/proggy/index.md): Tristan Grimmer, MIT, 10 to 14 px, Latin
 - [Public Pixel](https://tristanulrich.github.io/hashfont-library/f/public-pixel/index.md): GGBotNet, CC0-1.0, 8 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
 - [Px437 Acer](https://tristanulrich.github.io/hashfont-library/f/px437-acer/index.md): VileR (int10h.org), CC-BY-SA-4.0, 8 px, Latin
@@ -215,12 +222,16 @@ Every family page also exists in Markdown, with direct download links and the li
 - [PxPlus ToshibaTxL2](https://tristanulrich.github.io/hashfont-library/f/pxplus-toshibatxl2/index.md): VileR (int10h.org), CC-BY-SA-4.0, 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew
 - [Raster Forge](https://tristanulrich.github.io/hashfont-library/f/raster-forge/index.md): GGBotNet, CC0-1.0, 7 px, Latin
 - [Retro Pixel](https://tristanulrich.github.io/hashfont-library/f/retro-pixel/index.md): TakWolf, OFL-1.1, 9 to 20 px, Latin
+- [Rhinegrid](https://tristanulrich.github.io/hashfont-library/f/rhinegrid/index.md): GGBotNet, OFL-1.1, 15 px, Latin and Latin Extended
 - [Scientifica](https://tristanulrich.github.io/hashfont-library/f/scientifica/index.md): Akshay Oppiliappan, OFL-1.1, 11 px, Latin, Latin Extended and Greek
+- [Seven Fifteen](https://tristanulrich.github.io/hashfont-library/f/seven-fifteen/index.md): Douglas Vautour, CC-BY-4.0, 29 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
 - [Shinonome](https://tristanulrich.github.io/hashfont-library/f/shinonome/index.md): The Electronic Font Open Laboratory (/efont/), Public domain, 12 to 16 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
 - [Silkscreen](https://tristanulrich.github.io/hashfont-library/f/silkscreen/index.md): Jason Kottke, OFL-1.1, 10 px, Latin
 - [Sony Fixed](https://tristanulrich.github.io/hashfont-library/f/sony-fixed/index.md): Sony Corporation, HPND, 16 to 24 px, Latin
 - [Spleen](https://tristanulrich.github.io/hashfont-library/f/spleen/index.md): Frederic Cambus, BSD-2-Clause, 8 to 64 px, Latin, Latin Extended, Greek and Cyrillic
 - [Tessera 11](https://tristanulrich.github.io/hashfont-library/f/tessera-11/index.md): ACh-K, OFL-1.1, 15 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
+- [Thaleah Fat](https://tristanulrich.github.io/hashfont-library/f/thaleah-fat/index.md): Rick Hoppmann, CC-BY-4.0, 15 px, Latin
+- [Tiny RPG](https://tristanulrich.github.io/hashfont-library/f/tiny-rpg/index.md): Gabriel 'tiopalada' Lima, CC0-1.0, 16 px, Latin
 - [Tiny5](https://tristanulrich.github.io/hashfont-library/f/tiny5/index.md): Stefan Schmidt, OFL-1.1, 9 px, Latin, Latin Extended, Greek, Cyrillic and Armenian
 - [Tom Thumb](https://tristanulrich.github.io/hashfont-library/f/tom-thumb/index.md): Brian Swetland and Robey Pointer, MIT, 6 px, Latin
 - [Unifont](https://tristanulrich.github.io/hashfont-library/f/unifont/index.md): Roman Czyborra, Paul Hardy and contributors, OFL-1.1, 16 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
@@ -230,6 +241,7 @@ Every family page also exists in Markdown, with direct download links and the li
 - [Vaticanus](https://tristanulrich.github.io/hashfont-library/f/vaticanus/index.md): GGBotNet, CC0-1.0, 8 px, Latin
 - [VT323](https://tristanulrich.github.io/hashfont-library/f/vt323/index.md): Peter Hull, OFL-1.1, 32 px, Latin and Latin Extended
 - [Vyaz Pixel](https://tristanulrich.github.io/hashfont-library/f/vyaz-pixel/index.md): GGBotNet, CC0-1.0, 12 px, Latin, Latin Extended and Cyrillic
+- [Wayfarer](https://tristanulrich.github.io/hashfont-library/f/wayfarer/index.md): GGBotNet, OFL-1.1, 14 px, Latin, Latin Extended, Greek and Cyrillic
 - [x8y12pxDenkiChip](https://tristanulrich.github.io/hashfont-library/f/x8y12pxdenkichip/index.md): hicchicc, OFL-1.1, 12 px, Latin, Japanese kana and Chinese characters
 - [Y224](https://tristanulrich.github.io/hashfont-library/f/y224/index.md): GGBotNet, CC0-1.0, 10 px, Latin and Cyrillic
 

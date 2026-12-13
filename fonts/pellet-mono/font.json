@@ -1,0 +1,24 @@
+{
+  "name": "Pellet Mono",
+  "author": "GGBotNet",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Pellet Mono by GGBotNet, based on Pixeloid Mono, SIL Open Font License 1.1",
+  "source": "https://ggbot.itch.io/pixeloid-font",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-14",
+  "tags": [
+    "ui",
+    "monospace",
+    "multiscript"
+  ],
+  "added": "2026-12-14",
+  "based_on": {
+    "name": "Pixeloid Mono",
+    "author": "GGBotNet",
+    "source": "https://ggbot.itch.io/pixeloid-font"
+  },
+  "family": "Pellet",
+  "variant": "Mono"
+}

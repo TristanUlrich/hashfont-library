@@ -1,0 +1,23 @@
+{
+  "name": "Wayfarer",
+  "author": "GGBotNet",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Wayfarer by GGBotNet, based on Ithaca, SIL Open Font License 1.1",
+  "source": "https://ggbot.itch.io/ithaca-font",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-14",
+  "tags": [
+    "serif",
+    "multiscript"
+  ],
+  "added": "2026-12-14",
+  "based_on": {
+    "name": "Ithaca",
+    "author": "GGBotNet",
+    "source": "https://ggbot.itch.io/ithaca-font"
+  },
+  "family": "Wayfarer",
+  "variant": "Regular"
+}

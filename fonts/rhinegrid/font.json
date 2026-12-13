@@ -1,0 +1,24 @@
+{
+  "name": "Rhinegrid",
+  "author": "GGBotNet",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Rhinegrid by GGBotNet, based on Pixelbasel, SIL Open Font License 1.1",
+  "source": "https://ggbot.itch.io/pixelbasel-font",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-14",
+  "tags": [
+    "ui",
+    "sans",
+    "multiscript"
+  ],
+  "added": "2026-12-14",
+  "based_on": {
+    "name": "Pixelbasel",
+    "author": "GGBotNet",
+    "source": "https://ggbot.itch.io/pixelbasel-font"
+  },
+  "family": "Rhinegrid",
+  "variant": "Regular"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Nile Pixel",
+  "author": "GGBotNet",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Nile Pixel by GGBotNet, based on Cairopixel, SIL Open Font License 1.1",
+  "source": "https://ggbot.itch.io/cairopixel-font",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-14",
+  "tags": [
+    "display",
+    "game"
+  ],
+  "added": "2026-12-14",
+  "based_on": {
+    "name": "Cairopixel",
+    "author": "GGBotNet",
+    "source": "https://ggbot.itch.io/cairopixel-font"
+  },
+  "family": "Nile Pixel",
+  "variant": "Regular"
+}
