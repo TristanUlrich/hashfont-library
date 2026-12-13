@@ -1,6 +1,6 @@
 # hashfont library
 
-> 558 free pixel (bitmap) fonts in 207 families, each with its original license, author and source, measured metrics and downloads (TTF, WOFF2, BDF and the hashfont text source). Every font may be used in commercial products. Part of hashfont, an open source pixel font editor: https://tristanulrich.github.io/hashfont/
+> 584 free pixel (bitmap) fonts in 230 families, each with its original license, author and source, measured metrics and downloads (TTF, WOFF2, BDF and the hashfont text source). Every font may be used in commercial products. Part of hashfont, an open source pixel font editor: https://tristanulrich.github.io/hashfont/
 
 Each font is a plain text file where every glyph is a block of `#` (pixel on) and `.` (pixel off). The machine-readable index of every font (name, author, license, height, glyph count, scripts, coverage, weight, width, look-alikes, file paths) is https://tristanulrich.github.io/hashfont-library/index.json.
 
@@ -12,27 +12,27 @@ Each font is a plain text file where every glyph is a block of `#` (pixel on) an
 - [Free Hebrew pixel fonts](https://tristanulrich.github.io/hashfont-library/c/hebrew/): 34 families
 - [Free Thai pixel fonts](https://tristanulrich.github.io/hashfont-library/c/thai/): 8 families
 - [Free Devanagari pixel fonts](https://tristanulrich.github.io/hashfont-library/c/devanagari/): 5 families
-- [Free Cyrillic pixel fonts](https://tristanulrich.github.io/hashfont-library/c/cyrillic/): 72 families
+- [Free Cyrillic pixel fonts](https://tristanulrich.github.io/hashfont-library/c/cyrillic/): 73 families
 - [Free Greek pixel fonts](https://tristanulrich.github.io/hashfont-library/c/greek/): 72 families
 - [Free monospace pixel fonts](https://tristanulrich.github.io/hashfont-library/c/monospace/): 24 families
-- [Free pixel fonts for games](https://tristanulrich.github.io/hashfont-library/c/games/): 39 families
+- [Free pixel fonts for games](https://tristanulrich.github.io/hashfont-library/c/games/): 56 families
 - [Free old PC fonts: DOS, CGA, EGA and VGA bitmap fonts](https://tristanulrich.github.io/hashfont-library/c/old-pc/): 103 families
-- [Free small pixel fonts, 8 pixels tall or less](https://tristanulrich.github.io/hashfont-library/c/tiny/): 81 families
-- [Free bold pixel fonts](https://tristanulrich.github.io/hashfont-library/c/bold/): 103 families
-- [Free proportional pixel fonts](https://tristanulrich.github.io/hashfont-library/c/proportional/): 46 families
-- [Free blackletter pixel fonts](https://tristanulrich.github.io/hashfont-library/c/blackletter/): 2 families
-- [Free pixel fonts for small screens](https://tristanulrich.github.io/hashfont-library/c/small-screens/): 21 families
-- [Free pixel fonts for scores and clocks](https://tristanulrich.github.io/hashfont-library/c/scores-and-clocks/): 19 families
+- [Free small pixel fonts, 8 pixels tall or less](https://tristanulrich.github.io/hashfont-library/c/tiny/): 88 families
+- [Free bold pixel fonts](https://tristanulrich.github.io/hashfont-library/c/bold/): 114 families
+- [Free proportional pixel fonts](https://tristanulrich.github.io/hashfont-library/c/proportional/): 60 families
+- [Free blackletter pixel fonts](https://tristanulrich.github.io/hashfont-library/c/blackletter/): 3 families
+- [Free pixel fonts for small screens](https://tristanulrich.github.io/hashfont-library/c/small-screens/): 23 families
+- [Free pixel fonts for scores and clocks](https://tristanulrich.github.io/hashfont-library/c/scores-and-clocks/): 20 families
 - [Free pixel fonts for game dialogue](https://tristanulrich.github.io/hashfont-library/c/game-dialogue/): 17 families
-- [Free pixel fonts for title screens](https://tristanulrich.github.io/hashfont-library/c/title-screens/): 24 families
+- [Free pixel fonts for title screens](https://tristanulrich.github.io/hashfont-library/c/title-screens/): 32 families
 - [Free pixel fonts for code and terminals](https://tristanulrich.github.io/hashfont-library/c/code-and-terminals/): 26 families
 - [Free pixel fonts for all of Europe](https://tristanulrich.github.io/hashfont-library/c/all-of-europe/): 51 families
 - [Free pixel fonts for Japanese](https://tristanulrich.github.io/hashfont-library/c/japanese-for-games/): 32 families
 - [Free pixel fonts for Chinese](https://tristanulrich.github.io/hashfont-library/c/chinese-for-games/): 28 families
 - [Free pixel fonts for Korean](https://tristanulrich.github.io/hashfont-library/c/korean-for-games/): 14 families
 - [Free pixel fonts for old PCs](https://tristanulrich.github.io/hashfont-library/c/old-pc-text-mode/): 103 families
-- [Free pixel fonts for tiny text, 6 pixels or less](https://tristanulrich.github.io/hashfont-library/c/tiny-6-pixels/): 7 families
-- [Free pixel fonts for use without credit](https://tristanulrich.github.io/hashfont-library/c/no-credit-needed/): 35 families
+- [Free pixel fonts for tiny text, 6 pixels or less](https://tristanulrich.github.io/hashfont-library/c/tiny-6-pixels/): 8 families
+- [Free pixel fonts for use without credit](https://tristanulrich.github.io/hashfont-library/c/no-credit-needed/): 58 families
 
 ## Families
 Every family page also exists in Markdown, with direct download links and the lines to use it on the web, in Godot and on an Arduino: add `index.md` to its address.
@@ -48,6 +48,7 @@ Every family page also exists in Markdown, with direct download links and the li
 - [Baekmuk Headline](https://tristanulrich.github.io/hashfont-library/f/baekmuk-headline/index.md): Kim Jeong-Hwan, Baekmuk license, 17 to 25 px, Latin, Greek, Cyrillic, Japanese kana, Chinese characters and Korean
 - [Bitrimus](https://tristanulrich.github.io/hashfont-library/f/bitrimus/index.md): GGBotNet, CC0-1.0, 13 px, Latin and Latin Extended
 - [Blaec](https://tristanulrich.github.io/hashfont-library/f/blaec/index.md): GGBotNet, CC0-1.0, 16 px, Latin, Latin Extended, Greek and Cyrillic
+- [Bore Blasters 16](https://tristanulrich.github.io/hashfont-library/f/bore-blasters-16/index.md): Not Jam, CC0-1.0, 16 px, Latin
 - [Bytesized](https://tristanulrich.github.io/hashfont-library/f/bytesized/index.md): balt-dev, OFL-1.1, 10 px, Latin and Latin Extended
 - [Carreau](https://tristanulrich.github.io/hashfont-library/f/carreau/index.md): Tristan Ulrich, OFL-1.1, 13 px, Latin
 - [Cherry](https://tristanulrich.github.io/hashfont-library/f/cherry/index.md): turquoise-hexagon, 0BSD, 11 to 13 px, Latin
@@ -105,6 +106,27 @@ Every family page also exists in Markdown, with direct download links and the li
 - [Newspaper Arabic](https://tristanulrich.github.io/hashfont-library/f/newspaper-arabic/index.md): Computing Research Labs, New Mexico State University, MIT, 35 px, Latin and Arabic
 - [NF Pixels](https://tristanulrich.github.io/hashfont-library/f/nf-pixels/index.md): Steve Gigou, OFL-1.1, 12 px, Latin
 - [Nile Pixel](https://tristanulrich.github.io/hashfont-library/f/nile-pixel/index.md): GGBotNet, OFL-1.1, 15 px, Latin, Latin Extended, Greek and Cyrillic
+- [Not Jam Atomic 20](https://tristanulrich.github.io/hashfont-library/f/not-jam-atomic-20/index.md): Not Jam, CC0-1.0, 20 px, Latin
+- [Not Jam Blackletter 13](https://tristanulrich.github.io/hashfont-library/f/not-jam-blackletter-13/index.md): Not Jam, CC0-1.0, 13 px, Latin
+- [Not Jam Chunky Sans](https://tristanulrich.github.io/hashfont-library/f/not-jam-chunky-sans/index.md): Not Jam, CC0-1.0, 6 to 8 px, Latin
+- [Not Jam Faithless 9](https://tristanulrich.github.io/hashfont-library/f/not-jam-faithless-9/index.md): Not Jam, CC0-1.0, 9 px, Latin
+- [Not Jam Giant UI 22](https://tristanulrich.github.io/hashfont-library/f/not-jam-giant-ui-22/index.md): Not Jam, CC0-1.0, 22 px, Latin
+- [Not Jam Glasgow 13](https://tristanulrich.github.io/hashfont-library/f/not-jam-glasgow-13/index.md): Not Jam, CC0-1.0, 13 px, Latin
+- [Not Jam Laika 11](https://tristanulrich.github.io/hashfont-library/f/not-jam-laika-11/index.md): Not Jam, CC0-1.0, 11 px, Latin
+- [Not Jam Mono Casual 10](https://tristanulrich.github.io/hashfont-library/f/not-jam-mono-casual-10/index.md): Not Jam, CC0-1.0, 10 px, Latin
+- [Not Jam Mono Clean](https://tristanulrich.github.io/hashfont-library/f/not-jam-mono-clean/index.md): Not Jam, CC0-1.0, 8 to 13 px, Latin
+- [Not Jam Mono Crooked 8](https://tristanulrich.github.io/hashfont-library/f/not-jam-mono-crooked-8/index.md): Not Jam, CC0-1.0, 8 px, Latin, Latin Extended and Cyrillic
+- [Not Jam Mono Manuscript 8](https://tristanulrich.github.io/hashfont-library/f/not-jam-mono-manuscript-8/index.md): Not Jam, CC0-1.0, 8 px, Latin
+- [Not Jam Mono Old Peculiar 8](https://tristanulrich.github.io/hashfont-library/f/not-jam-mono-old-peculiar-8/index.md): Not Jam, CC0-1.0, 8 px, Latin
+- [Not Jam Mono Prophet 8](https://tristanulrich.github.io/hashfont-library/f/not-jam-mono-prophet-8/index.md): Not Jam, CC0-1.0, 8 px, Latin
+- [Not Jam Novel 13](https://tristanulrich.github.io/hashfont-library/f/not-jam-novel-13/index.md): Not Jam, CC0-1.0, 13 px, Latin
+- [Not Jam Play 19](https://tristanulrich.github.io/hashfont-library/f/not-jam-play-19/index.md): Not Jam, CC0-1.0, 19 px, Latin
+- [Not Jam Sci Mono 10](https://tristanulrich.github.io/hashfont-library/f/not-jam-sci-mono-10/index.md): Not Jam, CC0-1.0, 10 px, Latin
+- [Not Jam Scrawl 9](https://tristanulrich.github.io/hashfont-library/f/not-jam-scrawl-9/index.md): Not Jam, CC0-1.0, 9 px, Latin
+- [Not Jam Serif](https://tristanulrich.github.io/hashfont-library/f/not-jam-serif/index.md): Not Jam, CC0-1.0, 11 to 12 px, Latin
+- [Not Jam Third Dimension 15](https://tristanulrich.github.io/hashfont-library/f/not-jam-third-dimension-15/index.md): Not Jam, CC0-1.0, 15 px, Latin
+- [Not Jam UI 12](https://tristanulrich.github.io/hashfont-library/f/not-jam-ui-12/index.md): Not Jam, CC0-1.0, 12 px, Latin
+- [Not Jam UI Condensed 16](https://tristanulrich.github.io/hashfont-library/f/not-jam-ui-condensed-16/index.md): Not Jam, CC0-1.0, 16 px, Latin
 - [Pellet](https://tristanulrich.github.io/hashfont-library/f/pellet/index.md): GGBotNet, OFL-1.1, 11 px, Latin, Latin Extended, Greek and Cyrillic
 - [PICO-8](https://tristanulrich.github.io/hashfont-library/f/pico-8/index.md): Joseph White (zep), Lexaloffle Games, CC0-1.0, 5 px, Latin
 - [Pixel AE](https://tristanulrich.github.io/hashfont-library/f/pixel-ae/index.md): Essssam, CC0-1.0, 17 px, Latin and Arabic
@@ -234,6 +256,7 @@ Every family page also exists in Markdown, with direct download links and the li
 - [Tiny RPG](https://tristanulrich.github.io/hashfont-library/f/tiny-rpg/index.md): Gabriel 'tiopalada' Lima, CC0-1.0, 16 px, Latin
 - [Tiny5](https://tristanulrich.github.io/hashfont-library/f/tiny5/index.md): Stefan Schmidt, OFL-1.1, 9 px, Latin, Latin Extended, Greek, Cyrillic and Armenian
 - [Tom Thumb](https://tristanulrich.github.io/hashfont-library/f/tom-thumb/index.md): Brian Swetland and Robey Pointer, MIT, 6 px, Latin
+- [Undead Pixel Light 8](https://tristanulrich.github.io/hashfont-library/f/undead-pixel-light-8/index.md): Not Jam, CC0-1.0, 8 px, Latin
 - [Unifont](https://tristanulrich.github.io/hashfont-library/f/unifont/index.md): Roman Czyborra, Paul Hardy and contributors, OFL-1.1, 16 px, Latin, Latin Extended, Greek, Cyrillic, Armenian and Georgian
 - [Unixel](https://tristanulrich.github.io/hashfont-library/f/unixel/index.md): Mohammad Darvishi, OFL-1.1, 20 px, Latin and Arabic
 - [Unscii](https://tristanulrich.github.io/hashfont-library/f/unscii/index.md): viznut, CC0-1.0, 8 to 16 px, Latin, Latin Extended, Greek, Cyrillic and Hebrew

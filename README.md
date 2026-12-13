@@ -13,13 +13,13 @@ Chinese, Korean and dozens of other scripts.
 <img src="docs/library.png" alt="The library in hashfont, in grid view: each family's name drawn in its own font, filters by style, height, writing system, weight and width" width="100%">
 
 <!-- stats -->
-**558 fonts in 207 families, 1,439,512 glyphs**, from 4 to 64 pixels tall.
+**584 fonts in 230 families, 1,443,628 glyphs**, from 4 to 64 pixels tall.
 
 | License | Fonts |
 |---|---|
 | CC-BY-SA-4.0 | 221 |
 | OFL-1.1 | 103 |
-| CC0-1.0 | 55 |
+| CC0-1.0 | 81 |
 | Public domain | 40 |
 | HPND | 36 |
 | MIT | 22 |
@@ -35,7 +35,7 @@ Chinese, Korean and dozens of other scripts.
 | ISAS license | 3 |
 | LicenseRef-Misaki | 3 |
 
-Writing systems (families): Latin 207, Greek 72, Cyrillic 72, Latin Extended 64, Box drawing 34, Hebrew 34, Japanese kana 32, Chinese characters 28, Braille 21, Korean 14, Armenian 13, Arabic 11, Georgian 10, Thai 8, Devanagari 5.
+Writing systems (families): Latin 230, Cyrillic 73, Greek 72, Latin Extended 65, Box drawing 34, Hebrew 34, Japanese kana 32, Chinese characters 28, Braille 21, Korean 14, Armenian 13, Arabic 11, Georgian 10, Thai 8, Devanagari 5.
 <!-- /stats -->
 
 ## Use a font
@@ -95,9 +95,9 @@ commercial use"), read it, change a few glyphs in the text and check the result 
 <!-- catalogue -->
 Click a specimen to open the font's page in hashfont.
 
-[Terminal and code](#terminal-and-code-23-families) · [Game, display and interface](#game-display-and-interface-40-families) · [Blackletter](#blackletter-2-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-36-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
+[Terminal and code](#terminal-and-code-30-families) · [Game, display and interface](#game-display-and-interface-55-families) · [Blackletter](#blackletter-3-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-36-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
 
-### Terminal and code (23 families)
+### Terminal and code (30 families)
 
 #### 3x3 Mono
 
@@ -197,9 +197,58 @@ Idrees Hassan · OFL-1.1 · 12 px · 1,448 glyphs · Greek, Cyrillic, Hebrew, Ar
 Vinícius Menézio · CC0-1.0 · 13 px · 105 glyphs<br>
 [Monogram](fonts/monogram/)
 
+#### Not Jam Mono Casual 10
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-casual-10"><img src="specimens/not-jam-mono-casual-10.png" alt="Not Jam Mono Casual 10, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 10 px · 125 glyphs<br>
+[Not Jam Mono Casual 10](fonts/not-jam-mono-casual-10/)
+
+#### Not Jam Mono Clean
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-clean-8"><img src="specimens/not-jam-mono-clean.png" alt="Not Jam Mono Clean, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 2 styles, 8 to 13 px · 214 glyphs<br>
+[8](fonts/not-jam-mono-clean-8/) · [13](fonts/not-jam-mono-clean-13/)
+
+#### Not Jam Mono Crooked 8
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-crooked-8"><img src="specimens/not-jam-mono-crooked-8.png" alt="Not Jam Mono Crooked 8, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 8 px · 736 glyphs · Cyrillic<br>
+[Not Jam Mono Crooked 8](fonts/not-jam-mono-crooked-8/)
+
+#### Not Jam Mono Manuscript 8
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-manuscript-8"><img src="specimens/not-jam-mono-manuscript-8.png" alt="Not Jam Mono Manuscript 8, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 8 px · 214 glyphs<br>
+[Not Jam Mono Manuscript 8](fonts/not-jam-mono-manuscript-8/)
+
+#### Not Jam Mono Old Peculiar 8
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-old-peculiar-8"><img src="specimens/not-jam-mono-old-peculiar-8.png" alt="Not Jam Mono Old Peculiar 8, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 8 px · 214 glyphs<br>
+[Not Jam Mono Old Peculiar 8](fonts/not-jam-mono-old-peculiar-8/)
+
+#### Not Jam Mono Prophet 8
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-prophet-8"><img src="specimens/not-jam-mono-prophet-8.png" alt="Not Jam Mono Prophet 8, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 8 px · 214 glyphs<br>
+[Not Jam Mono Prophet 8](fonts/not-jam-mono-prophet-8/)
+
+#### Not Jam Sci Mono 10
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-sci-mono-10"><img src="specimens/not-jam-sci-mono-10.png" alt="Not Jam Sci Mono 10, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 10 px · 110 glyphs<br>
+[Not Jam Sci Mono 10](fonts/not-jam-sci-mono-10/)
+
 #### Pellet
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/pellet-mono"><img src="specimens/pellet.png" alt="Pellet, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/pellet-mono"><img src="specimens/pellet.png" alt="Pellet, specimen" width="829"></a>
 
 GGBotNet · OFL-1.1 · 3 styles, 11 px · 1,111 glyphs · Greek, Cyrillic · based on Pixeloid Mono<br>
 [Mono](fonts/pellet-mono/) · [Regular](fonts/pellet-sans/) · [Bold](fonts/pellet-sans-bold/)
@@ -260,11 +309,11 @@ Brian Swetland and Robey Pointer · MIT · 6 px · 201 glyphs<br>
 Peter Hull · OFL-1.1 · 32 px · 564 glyphs<br>
 [VT323](fonts/vt323/)
 
-### Game, display and interface (40 families)
+### Game, display and interface (55 families)
 
 #### Arabixel
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/arabixel-basic"><img src="specimens/arabixel.png" alt="Arabixel, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/arabixel-basic"><img src="specimens/arabixel.png" alt="Arabixel, specimen" width="920"></a>
 
 ArabianDev · CC-BY-4.0 · 3 styles, 17 to 27 px · 240 glyphs · Arabic<br>
 [Basic](fonts/arabixel-basic/) · [Antique](fonts/arabixel-antique/) · [Adventure](fonts/arabixel-adventure/)
@@ -282,6 +331,13 @@ GGBotNet · CC0-1.0 · 13 px · 328 glyphs<br>
 
 GGBotNet · CC0-1.0 · 16 px · 828 glyphs · Greek, Cyrillic<br>
 [Blaec](fonts/blaec/)
+
+#### Bore Blasters 16
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/bore-blasters-16"><img src="specimens/bore-blasters-16.png" alt="Bore Blasters 16, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 16 px · 125 glyphs<br>
+[Bore Blasters 16](fonts/bore-blasters-16/)
 
 #### Bytesized
 
@@ -313,7 +369,7 @@ GGBotNet · CC0-1.0 · 28 px · 526 glyphs · Cyrillic<br>
 
 #### Fivefold
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/fivefold"><img src="specimens/fivefold.png" alt="Fivefold, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/fivefold"><img src="specimens/fivefold.png" alt="Fivefold, specimen" width="916"></a>
 
 GGBotNet · OFL-1.1 · 6 px · 1,013 glyphs · Greek, Cyrillic, Armenian · based on QuinqueFive<br>
 [Fivefold](fonts/fivefold/)
@@ -362,7 +418,7 @@ Kenney · CC0-1.0 · 2 styles, 10 px · 208 glyphs<br>
 
 #### m5x7
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/m5x7"><img src="specimens/m5x7.png" alt="m5x7, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/m5x7"><img src="specimens/m5x7.png" alt="m5x7, specimen" width="752"></a>
 
 Daniel Linssen · CC0-1.0 · 13 px · 317 glyphs<br>
 [m5x7](fonts/m5x7/)
@@ -411,10 +467,101 @@ Steve Gigou · OFL-1.1 · 12 px · 206 glyphs<br>
 
 #### Nile Pixel
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/nile-pixel"><img src="specimens/nile-pixel.png" alt="Nile Pixel, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/nile-pixel"><img src="specimens/nile-pixel.png" alt="Nile Pixel, specimen" width="798"></a>
 
 GGBotNet · OFL-1.1 · 15 px · 883 glyphs · Greek, Cyrillic · based on Cairopixel<br>
 [Nile Pixel](fonts/nile-pixel/)
+
+#### Not Jam Atomic 20
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-atomic-20"><img src="specimens/not-jam-atomic-20.png" alt="Not Jam Atomic 20, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 20 px · 125 glyphs<br>
+[Not Jam Atomic 20](fonts/not-jam-atomic-20/)
+
+#### Not Jam Chunky Sans
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-chunky-sans-6"><img src="specimens/not-jam-chunky-sans.png" alt="Not Jam Chunky Sans, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 2 styles, 6 to 8 px · 127 glyphs<br>
+[6](fonts/not-jam-chunky-sans-6/) · [8](fonts/not-jam-chunky-sans-8/)
+
+#### Not Jam Faithless 9
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-faithless-9"><img src="specimens/not-jam-faithless-9.png" alt="Not Jam Faithless 9, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 9 px · 103 glyphs<br>
+[Not Jam Faithless 9](fonts/not-jam-faithless-9/)
+
+#### Not Jam Giant UI 22
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-giant-ui-22"><img src="specimens/not-jam-giant-ui-22.png" alt="Not Jam Giant UI 22, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 22 px · 125 glyphs<br>
+[Not Jam Giant UI 22](fonts/not-jam-giant-ui-22/)
+
+#### Not Jam Glasgow 13
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-glasgow-13"><img src="specimens/not-jam-glasgow-13.png" alt="Not Jam Glasgow 13, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 13 px · 125 glyphs<br>
+[Not Jam Glasgow 13](fonts/not-jam-glasgow-13/)
+
+#### Not Jam Laika 11
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-laika-11"><img src="specimens/not-jam-laika-11.png" alt="Not Jam Laika 11, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 11 px · 125 glyphs<br>
+[Not Jam Laika 11](fonts/not-jam-laika-11/)
+
+#### Not Jam Novel 13
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-novel-13"><img src="specimens/not-jam-novel-13.png" alt="Not Jam Novel 13, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 13 px · 125 glyphs<br>
+[Not Jam Novel 13](fonts/not-jam-novel-13/)
+
+#### Not Jam Play 19
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-play-19"><img src="specimens/not-jam-play-19.png" alt="Not Jam Play 19, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 19 px · 124 glyphs<br>
+[Not Jam Play 19](fonts/not-jam-play-19/)
+
+#### Not Jam Scrawl 9
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-scrawl-9"><img src="specimens/not-jam-scrawl-9.png" alt="Not Jam Scrawl 9, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 9 px · 113 glyphs<br>
+[Not Jam Scrawl 9](fonts/not-jam-scrawl-9/)
+
+#### Not Jam Serif
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-serif-11"><img src="specimens/not-jam-serif.png" alt="Not Jam Serif, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 2 styles, 11 to 12 px · 125 glyphs<br>
+[11](fonts/not-jam-serif-11/) · [12](fonts/not-jam-serif-12/)
+
+#### Not Jam Third Dimension 15
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-third-dimension-15"><img src="specimens/not-jam-third-dimension-15.png" alt="Not Jam Third Dimension 15, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 15 px · 125 glyphs<br>
+[Not Jam Third Dimension 15](fonts/not-jam-third-dimension-15/)
+
+#### Not Jam UI 12
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-ui-12"><img src="specimens/not-jam-ui-12.png" alt="Not Jam UI 12, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 12 px · 125 glyphs<br>
+[Not Jam UI 12](fonts/not-jam-ui-12/)
+
+#### Not Jam UI Condensed 16
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-ui-condensed-16"><img src="specimens/not-jam-ui-condensed-16.png" alt="Not Jam UI Condensed 16, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 16 px · 125 glyphs<br>
+[Not Jam UI Condensed 16](fonts/not-jam-ui-condensed-16/)
 
 #### PICO-8
 
@@ -425,7 +572,7 @@ Joseph White (zep), Lexaloffle Games · CC0-1.0 · 5 px · 95 glyphs<br>
 
 #### Pixel AE
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/pixel-ae"><img src="specimens/pixel-ae.png" alt="Pixel AE, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/pixel-ae"><img src="specimens/pixel-ae.png" alt="Pixel AE, specimen" width="604"></a>
 
 Essssam · CC0-1.0 · 2 styles, 17 px · 227 glyphs · Arabic<br>
 [Regular](fonts/pixel-ae/) · [Bold](fonts/pixel-ae-bold/)
@@ -474,7 +621,7 @@ GGBotNet · CC0-1.0 · 7 px · 255 glyphs<br>
 
 #### Rhinegrid
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/rhinegrid"><img src="specimens/rhinegrid.png" alt="Rhinegrid, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/rhinegrid"><img src="specimens/rhinegrid.png" alt="Rhinegrid, specimen" width="575"></a>
 
 GGBotNet · OFL-1.1 · 15 px · 412 glyphs · based on Pixelbasel<br>
 [Rhinegrid](fonts/rhinegrid/)
@@ -488,14 +635,14 @@ Jason Kottke · OFL-1.1 · 2 styles, 10 px · 223 glyphs<br>
 
 #### Thaleah Fat
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/thaleah-fat"><img src="specimens/thaleah-fat.png" alt="Thaleah Fat, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/thaleah-fat"><img src="specimens/thaleah-fat.png" alt="Thaleah Fat, specimen" width="854"></a>
 
 Rick Hoppmann · CC-BY-4.0 · 15 px · 104 glyphs<br>
 [Thaleah Fat](fonts/thaleah-fat/)
 
 #### Tiny RPG
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/tiny-rpg-badge"><img src="specimens/tiny-rpg.png" alt="Tiny RPG, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/tiny-rpg-badge"><img src="specimens/tiny-rpg.png" alt="Tiny RPG, specimen" width="690"></a>
 
 Gabriel 'tiopalada' Lima · CC0-1.0 · 3 styles, 16 px · 163 glyphs<br>
 [Badge](fonts/tiny-rpg-badge/) · [Brilliant Strength](fonts/tiny-rpg-brilliant-strength/) · [Fine Fantasy](fonts/tiny-rpg-fine-fantasy/)
@@ -506,6 +653,13 @@ Gabriel 'tiopalada' Lima · CC0-1.0 · 3 styles, 16 px · 163 glyphs<br>
 
 Stefan Schmidt · OFL-1.1 · 9 px · 3,635 glyphs · Greek, Cyrillic, Armenian, Braille<br>
 [Tiny5](fonts/tiny5/)
+
+#### Undead Pixel Light 8
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/undead-pixel-light-8"><img src="specimens/undead-pixel-light-8.png" alt="Undead Pixel Light 8, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 8 px · 125 glyphs<br>
+[Undead Pixel Light 8](fonts/undead-pixel-light-8/)
 
 #### Unixel
 
@@ -530,7 +684,7 @@ GGBotNet · CC0-1.0 · 12 px · 472 glyphs · Cyrillic<br>
 
 #### Wayfarer
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/wayfarer"><img src="specimens/wayfarer.png" alt="Wayfarer, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/wayfarer"><img src="specimens/wayfarer.png" alt="Wayfarer, specimen" width="542"></a>
 
 GGBotNet · OFL-1.1 · 14 px · 997 glyphs · Greek, Cyrillic · based on Ithaca<br>
 [Wayfarer](fonts/wayfarer/)
@@ -542,7 +696,7 @@ GGBotNet · OFL-1.1 · 14 px · 997 glyphs · Greek, Cyrillic · based on Ithaca
 GGBotNet · CC0-1.0 · 10 px · 351 glyphs · Cyrillic<br>
 [Y224](fonts/y224/)
 
-### Blackletter (2 families)
+### Blackletter (3 families)
 
 #### Jacquard
 
@@ -557,6 +711,13 @@ Sarah Cadigan-Fried · OFL-1.1 · 2 styles, 21 to 43 px · 329 glyphs<br>
 
 Sarah Cadigan-Fried · OFL-1.1 · 17 px · 329 glyphs<br>
 [Jacquarda Bastarda 9](fonts/jacquarda-bastarda-9/)
+
+#### Not Jam Blackletter 13
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-blackletter-13"><img src="specimens/not-jam-blackletter-13.png" alt="Not Jam Blackletter 13, specimen" width="800"></a>
+
+Not Jam · CC0-1.0 · 13 px · 120 glyphs<br>
+[Not Jam Blackletter 13](fonts/not-jam-blackletter-13/)
 
 ### Japanese, Chinese and Korean (36 families)
 
@@ -765,14 +926,14 @@ hicc · OFL-1.1 · 8 px · 434 glyphs · Japanese kana<br>
 
 #### Plain Pixel
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/plain-pixel"><img src="specimens/plain-pixel.png" alt="Plain Pixel, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/plain-pixel"><img src="specimens/plain-pixel.png" alt="Plain Pixel, specimen" width="496"></a>
 
 Douglas Vautour · CC-BY-4.0 · 28 px · 20,439 glyphs · Greek, Cyrillic, Hebrew, Armenian, Devanagari, Georgian, Arabic, Thai, Japanese kana, Chinese characters, Korean<br>
 [Plain Pixel](fonts/plain-pixel/)
 
 #### Seven Fifteen
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/seven-fifteen"><img src="specimens/seven-fifteen.png" alt="Seven Fifteen, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/seven-fifteen"><img src="specimens/seven-fifteen.png" alt="Seven Fifteen, specimen" width="496"></a>
 
 Douglas Vautour · CC-BY-4.0 · 29 px · 25,482 glyphs · Greek, Cyrillic, Hebrew, Armenian, Devanagari, Georgian, Arabic, Thai, Japanese kana, Chinese characters, Korean, Box drawing, Braille<br>
 [Seven Fifteen](fonts/seven-fifteen/)
@@ -1671,6 +1832,7 @@ To every author whose work is here:
 - **Markus Kuhn and contributors**: Fixed
 - **Mohammad Darvishi**: Unixel
 - **molarmanful**: Kirsch
+- **Not Jam**: 23 families
 - **Num Kadoma**: k12x8, k6x8, k8x12, Misaki
 - **Peter Hull**: VT323
 - **Qwerasd**: Pixel Code

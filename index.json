@@ -1,8 +1,8 @@
 {
  "updated": "2026-12-13",
- "count": 558,
- "families": 207,
- "glyphs": 1439512,
+ "count": 584,
+ "families": 230,
+ "glyphs": 1443628,
  "fonts": [
   {
    "slug": "3x3-mono",
@@ -57,7 +57,7 @@
     "raster-forge",
     "galmuri-mono-7",
     "public-pixel",
-    "fusion-pixel-8"
+    "not-jam-mono-crooked-8"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -1565,6 +1565,64 @@
    "width-class": "wide"
   },
   {
+   "slug": "bore-blasters-16",
+   "name": "Bore Blasters 16",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Bore Blasters 16 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/bore-blasters-16",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "game",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 4,
+   "weight": 0.333,
+   "width": 1.083,
+   "slant": -0.117,
+   "x-ratio": 0.833,
+   "preview": "previews/bore-blasters-16.txt",
+   "height": 16,
+   "ascent": 12,
+   "descent": 4,
+   "cap-height": 12,
+   "x-height": 10,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 125,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/bore-blasters-16/bore-blasters-16.txt",
+   "license_file": "fonts/bore-blasters-16/LICENSE.txt",
+   "bytes": 28865,
+   "family": "Bore Blasters 16",
+   "variant": "Regular",
+   "similar": [
+    "not-jam-giant-ui-22",
+    "not-jam-chunky-sans-8",
+    "not-jam-atomic-20",
+    "not-jam-third-dimension-15",
+    "not-jam-laika-11",
+    "px437-nix8810-m15"
+   ],
+   "italic": false,
+   "weight-class": "heavy",
+   "width-class": "wide"
+  },
+  {
    "slug": "bytesized",
    "name": "Bytesized",
    "author": "balt-dev",
@@ -2950,7 +3008,7 @@
     "px437-philips-yes-g",
     "fixed-9x15",
     "limes-14",
-    "ayu-18-gothic"
+    "not-jam-mono-casual-10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -3532,10 +3590,10 @@
    "similar": [
     "px437-tandy2k-g-tv",
     "px437-mbytepc230-cga",
+    "not-jam-mono-casual-10",
     "gohufont-14",
     "unscii-8-thin",
-    "sony-fixed-8x16",
-    "fixed-9x15"
+    "sony-fixed-8x16"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -3652,7 +3710,7 @@
     "pixel-operator-hb-8",
     "pixel-operator-mono-8-bold",
     "unscii-8-alt",
-    "tiny-rpg-brilliant-strength"
+    "not-jam-mono-old-peculiar-8"
    ],
    "italic": true,
    "weight-class": "bold",
@@ -4074,11 +4132,11 @@
    "variant": "Regular",
    "similar": [
     "px437-nix8810-m15",
+    "not-jam-mono-clean-13",
+    "undead-pixel-light-8",
     "limes-16-bold",
     "px437-epsonmga-mono",
-    "spleen-8x16",
-    "moeum",
-    "moja"
+    "spleen-8x16"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -4315,11 +4373,11 @@
    "bytes": 48757,
    "similar": [
     "px437-cl-stingray-8x19-bold",
+    "not-jam-ui-condensed-16",
     "wayfarer",
     "mplus-bitmap-12-bold",
     "gohufont-11b",
-    "fixed-7x14b",
-    "px437-trident-8x11"
+    "fixed-7x14b"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -4430,11 +4488,11 @@
    "bytes": 52475,
    "similar": [
     "px437-dg-one-bold",
+    "not-jam-glasgow-13",
+    "not-jam-chunky-sans-8",
     "x8y12pxdenkichip",
     "unscii-8-mcr",
-    "px437-master-512-bold",
-    "blaec",
-    "pixel-operator-mono-8-bold"
+    "px437-master-512-bold"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -4492,8 +4550,8 @@
     "uw-ttyp0-22-bold",
     "unscii-16",
     "pixel-operator-16-bold",
-    "pixel-operator-mono-16-bold",
-    "leggie-24b"
+    "not-jam-ui-condensed-16",
+    "pixel-operator-mono-16-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -5418,8 +5476,8 @@
     "kenney-mini-square-mono",
     "public-pixel",
     "mplus-bitmap-cube-6",
-    "galmuri-7",
-    "raster-forge"
+    "not-jam-mono-crooked-8",
+    "galmuri-7"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -6389,9 +6447,9 @@
     "mplus-bitmap-system-10-bold",
     "gohufont-11b",
     "pxplus-toshibasat-8x14",
+    "not-jam-ui-condensed-16",
     "limes-14-bold",
-    "pellet-sans-bold",
-    "wayfarer"
+    "pellet-sans-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -6579,11 +6637,11 @@
    "bytes": 118381,
    "similar": [
     "pxplus-toshibasat-8x14",
+    "not-jam-ui-condensed-16",
     "mplus-bitmap-system-10-bold",
     "gohufont-11b",
     "limes-14-bold",
-    "galmuri-11-bold",
-    "wayfarer"
+    "galmuri-11-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -6712,9 +6770,9 @@
     "pxplus-toshibasat-8x14",
     "limes-14-bold",
     "px437-phoenixega-8x14",
+    "not-jam-mono-clean-13",
     "spleen-5x8",
-    "mplus-bitmap-sans-12-bold",
-    "galmuri-11-bold"
+    "mplus-bitmap-sans-12-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -8324,8 +8382,8 @@
     "fixed-7x13b",
     "curie-bold",
     "px437-cl-stingray-8x19-bold",
-    "px437-phoenixega-8x14",
-    "wayfarer"
+    "not-jam-ui-condensed-16",
+    "px437-phoenixega-8x14"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -8733,7 +8791,7 @@
     "px437-ibm-pgc",
     "limes-16-bold",
     "kiosk-9x9-bold",
-    "uw-ttyp0-16-bold"
+    "not-jam-ui-condensed-16"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -8969,7 +9027,7 @@
     "matrix-light-8x6",
     "spleen-5x8",
     "fixed-6x10",
-    "limes-12"
+    "not-jam-mono-clean-8"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -9031,8 +9089,8 @@
     "px437-master-512-bold",
     "px437-acm-vga-8x8",
     "clean-8x8-bold",
-    "x8y12pxdenkichip",
-    "fixed-6x13b"
+    "not-jam-play-19",
+    "x8y12pxdenkichip"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -9094,8 +9152,8 @@
     "px437-master-512-bold",
     "px437-acm-vga-8x8",
     "clean-8x8-bold",
-    "x8y12pxdenkichip",
-    "fixed-6x13b"
+    "not-jam-play-19",
+    "x8y12pxdenkichip"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12549,10 +12607,10 @@
    "similar": [
     "px437-itt-xtra",
     "pxplus-toshibasat-9x8",
-    "unscii-8-mcr",
-    "tom-thumb",
-    "fixed-8x13b",
-    "clean-4x6"
+    "not-jam-mono-prophet-8",
+    "not-jam-mono-clean-8",
+    "not-jam-scrawl-9",
+    "unscii-8-mcr"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12609,10 +12667,10 @@
    "similar": [
     "px437-itt-xtra",
     "pxplus-toshibasat-9x8",
+    "not-jam-mono-clean-8",
     "x8y12pxdenkichip",
-    "unscii-8-mcr",
-    "public-pixel",
-    "fixed-8x13b"
+    "not-jam-mono-prophet-8",
+    "unscii-8-mcr"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12670,10 +12728,10 @@
    "similar": [
     "px437-itt-xtra",
     "px437-phoenix-bios",
-    "unscii-8-mcr",
-    "vyaz-pixel",
-    "fixed-8x13b",
-    "misaki-gothic-2nd"
+    "not-jam-mono-prophet-8",
+    "not-jam-mono-clean-13",
+    "not-jam-scrawl-9",
+    "unscii-8-mcr"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12732,9 +12790,9 @@
     "px437-itt-xtra",
     "px437-phoenix-bios",
     "public-pixel",
-    "fixed-8x13b",
-    "x8y12pxdenkichip",
-    "unscii-8-mcr"
+    "not-jam-mono-crooked-8",
+    "not-jam-mono-clean-8",
+    "fixed-8x13b"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12792,10 +12850,10 @@
    "similar": [
     "px437-everexme-5x8",
     "px437-portfolio-6x8",
+    "not-jam-mono-clean-13",
     "k12x8",
-    "spleen-5x8",
-    "shinonome-12",
-    "fixed-8x13b"
+    "not-jam-sci-mono-10",
+    "not-jam-mono-prophet-8"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12972,8 +13030,8 @@
     "k8x12",
     "px437-itt-xtra",
     "px437-phoenix-bios",
-    "fixed-4x6",
-    "k12x8"
+    "not-jam-mono-clean-13",
+    "not-jam-mono-prophet-8"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -13093,7 +13151,7 @@
     "k12x8",
     "spleen-5x8",
     "gohufont-11",
-    "fixed-6x10"
+    "not-jam-mono-clean-13"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -13328,8 +13386,8 @@
     "k8x12",
     "coin-slot",
     "clean-4x6",
-    "fixed-4x6",
-    "px437-nix8810-m15"
+    "not-jam-ui-12",
+    "fixed-4x6"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -13454,8 +13512,8 @@
     "k8x12",
     "coin-slot",
     "clean-4x6",
-    "fixed-4x6",
-    "px437-nix8810-m15"
+    "not-jam-ui-12",
+    "fixed-4x6"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -14077,7 +14135,7 @@
     "fixed-7x13b",
     "px437-cl-stingray-8x19-bold",
     "curie-bold",
-    "galmuri-11-bold"
+    "not-jam-ui-condensed-16"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -14245,9 +14303,9 @@
     "pellet-sans-bold",
     "kiosk-9x9-bold",
     "wayfarer",
+    "not-jam-ui-condensed-16",
     "fixed-7x13b",
-    "fairfax-bold",
-    "pixel-operator-mono-16-bold"
+    "fairfax-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -14470,10 +14528,10 @@
    "similar": [
     "pellet-sans-bold",
     "fixed-7x13b",
+    "not-jam-ui-condensed-16",
     "pixel-operator-mono-16-bold",
     "wayfarer",
-    "kiosk-9x9-bold",
-    "pixel-operator-16-bold"
+    "kiosk-9x9-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -14530,9 +14588,9 @@
     "negatape",
     "pxplus-toshibasat-8x8",
     "pxplus-amstrad-pc",
+    "not-jam-mono-clean-13",
     "unscii-8-mcr",
-    "x8y12pxdenkichip",
-    "matrix-chunky-8x6"
+    "not-jam-mono-prophet-8"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -14588,10 +14646,10 @@
    "similar": [
     "negaclip",
     "vyaz-pixel",
+    "bore-blasters-16",
     "y224",
     "darkbyte",
-    "unscii-8-mcr",
-    "pxplus-toshibasat-8x8"
+    "unscii-8-mcr"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -14775,6 +14833,1385 @@
    "italic": false,
    "weight-class": "regular",
    "width-class": "normal"
+  },
+  {
+   "slug": "not-jam-atomic-20",
+   "name": "Not Jam Atomic 20",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Atomic 20 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-atomic-20",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "game",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 4,
+   "weight": 0.267,
+   "width": 0.824,
+   "slant": -0.078,
+   "x-ratio": 0.6,
+   "preview": "previews/not-jam-atomic-20.txt",
+   "height": 20,
+   "ascent": 15,
+   "descent": 5,
+   "cap-height": 15,
+   "x-height": 9,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 125,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-atomic-20/not-jam-atomic-20.txt",
+   "license_file": "fonts/not-jam-atomic-20/LICENSE.txt",
+   "bytes": 31427,
+   "family": "Not Jam Atomic 20",
+   "variant": "Regular",
+   "similar": [
+    "not-jam-giant-ui-22",
+    "not-jam-laika-11",
+    "not-jam-play-19",
+    "px437-nix8810-m15",
+    "not-jam-glasgow-13",
+    "not-jam-third-dimension-15"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "not-jam-blackletter-13",
+   "name": "Not Jam Blackletter 13",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Blackletter 13 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-blackletter-13",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "blackletter",
+    "game"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.2,
+   "width": 1.081,
+   "slant": -0.075,
+   "x-ratio": 0.8,
+   "preview": "previews/not-jam-blackletter-13.txt",
+   "height": 13,
+   "ascent": 10,
+   "descent": 3,
+   "cap-height": 10,
+   "x-height": 8,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 120,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 60,
+    "German": 87,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-blackletter-13/not-jam-blackletter-13.txt",
+   "license_file": "fonts/not-jam-blackletter-13/LICENSE.txt",
+   "bytes": 15746,
+   "family": "Not Jam Blackletter 13",
+   "variant": "Regular",
+   "similar": [
+    "not-jam-serif-12",
+    "px437-tridentearly-8x8",
+    "unscii-8-alt",
+    "pixel-operator-hb-8",
+    "px437-nec-multispeed-bold",
+    "pixel-operator-mono-8-bold"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
+  },
+  {
+   "slug": "not-jam-chunky-sans-6",
+   "name": "Not Jam Chunky Sans 6",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Chunky Sans 6 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-chunky-sans-6",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "small",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.4,
+   "width": 1.169,
+   "slant": -0.05,
+   "x-ratio": 0.8,
+   "preview": "previews/not-jam-chunky-sans-6.txt",
+   "height": 6,
+   "ascent": 5,
+   "descent": 1,
+   "cap-height": 5,
+   "x-height": 4,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 127,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-chunky-sans-6/not-jam-chunky-sans-6.txt",
+   "license_file": "fonts/not-jam-chunky-sans-6/LICENSE.txt",
+   "bytes": 5777,
+   "family": "Not Jam Chunky Sans",
+   "variant": "6",
+   "similar": [
+    "px437-dg-one-bold",
+    "unscii-8-fantasy",
+    "px437-cl-stingray-8x16-bold",
+    "x8y12pxdenkichip",
+    "not-jam-glasgow-13",
+    "pixel-operator-mono-8-bold"
+   ],
+   "italic": false,
+   "weight-class": "heavy",
+   "width-class": "wide"
+  },
+  {
+   "slug": "not-jam-chunky-sans-8",
+   "name": "Not Jam Chunky Sans 8",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Chunky Sans 8 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-chunky-sans-8",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "small",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 3,
+   "weight": 0.5,
+   "width": 1.24,
+   "slant": -0.046,
+   "x-ratio": 0.833,
+   "preview": "previews/not-jam-chunky-sans-8.txt",
+   "height": 8,
+   "ascent": 6,
+   "descent": 2,
+   "cap-height": 6,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 102,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 60,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-chunky-sans-8/not-jam-chunky-sans-8.txt",
+   "license_file": "fonts/not-jam-chunky-sans-8/LICENSE.txt",
+   "bytes": 7073,
+   "family": "Not Jam Chunky Sans",
+   "variant": "8",
+   "similar": [
+    "bore-blasters-16",
+    "not-jam-ui-12",
+    "not-jam-laika-11",
+    "not-jam-giant-ui-22",
+    "not-jam-glasgow-13",
+    "not-jam-atomic-20"
+   ],
+   "italic": false,
+   "weight-class": "heavy",
+   "width-class": "wide"
+  },
+  {
+   "slug": "not-jam-faithless-9",
+   "name": "Not Jam Faithless 9",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Faithless 9 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-faithless-9",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "small"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 0.975,
+   "slant": -0.008,
+   "x-ratio": 0.714,
+   "preview": "previews/not-jam-faithless-9.txt",
+   "height": 9,
+   "ascent": 7,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 103,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 60,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-faithless-9/not-jam-faithless-9.txt",
+   "license_file": "fonts/not-jam-faithless-9/LICENSE.txt",
+   "bytes": 7534,
+   "family": "Not Jam Faithless 9",
+   "variant": "Regular",
+   "similar": [
+    "px437-nix8810-m35",
+    "px437-tridentearly-8x8",
+    "unscii-8",
+    "pixel-operator-hb-8",
+    "pixel-operator-mono-8-bold",
+    "not-jam-scrawl-9"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "not-jam-giant-ui-22",
+   "name": "Not Jam Giant UI 22",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Giant UI 22 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-giant-ui-22",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "ui",
+    "display",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 4,
+   "weight": 0.25,
+   "width": 0.938,
+   "slant": -0.044,
+   "x-ratio": 0.75,
+   "preview": "previews/not-jam-giant-ui-22.txt",
+   "height": 22,
+   "ascent": 16,
+   "descent": 6,
+   "cap-height": 16,
+   "x-height": 12,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 125,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-giant-ui-22/not-jam-giant-ui-22.txt",
+   "license_file": "fonts/not-jam-giant-ui-22/LICENSE.txt",
+   "bytes": 44874,
+   "family": "Not Jam Giant UI 22",
+   "variant": "Regular",
+   "similar": [
+    "not-jam-atomic-20",
+    "bore-blasters-16",
+    "px437-nix8810-m15",
+    "not-jam-laika-11",
+    "not-jam-third-dimension-15",
+    "not-jam-glasgow-13"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "not-jam-glasgow-13",
+   "name": "Not Jam Glasgow 13",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Glasgow 13 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-glasgow-13",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "game",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 3,
+   "weight": 0.3,
+   "width": 0.823,
+   "slant": -0.047,
+   "x-ratio": 0.7,
+   "preview": "previews/not-jam-glasgow-13.txt",
+   "height": 13,
+   "ascent": 10,
+   "descent": 3,
+   "cap-height": 10,
+   "x-height": 7,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 125,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-glasgow-13/not-jam-glasgow-13.txt",
+   "license_file": "fonts/not-jam-glasgow-13/LICENSE.txt",
+   "bytes": 14702,
+   "family": "Not Jam Glasgow 13",
+   "variant": "Regular",
+   "similar": [
+    "px437-cl-stingray-8x16-bold",
+    "not-jam-laika-11",
+    "uw-ttyp0-12-bold",
+    "not-jam-ui-12",
+    "not-jam-atomic-20",
+    "px437-dg-one-bold"
+   ],
+   "italic": false,
+   "weight-class": "heavy",
+   "width-class": "normal"
+  },
+  {
+   "slug": "not-jam-laika-11",
+   "name": "Not Jam Laika 11",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Laika 11 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-laika-11",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "game",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 3,
+   "weight": 0.375,
+   "width": 0.947,
+   "slant": -0.018,
+   "x-ratio": 0.625,
+   "preview": "previews/not-jam-laika-11.txt",
+   "height": 11,
+   "ascent": 8,
+   "descent": 3,
+   "cap-height": 8,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 125,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-laika-11/not-jam-laika-11.txt",
+   "license_file": "fonts/not-jam-laika-11/LICENSE.txt",
+   "bytes": 12005,
+   "family": "Not Jam Laika 11",
+   "variant": "Regular",
+   "similar": [
+    "not-jam-ui-12",
+    "px437-cl-stingray-8x16-bold",
+    "not-jam-atomic-20",
+    "not-jam-glasgow-13",
+    "uw-ttyp0-12-bold",
+    "px437-nix8810-m15"
+   ],
+   "italic": false,
+   "weight-class": "heavy",
+   "width-class": "normal"
+  },
+  {
+   "slug": "not-jam-mono-casual-10",
+   "name": "Not Jam Mono Casual 10",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Mono Casual 10 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-mono-casual-10",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "monospace"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 1.143,
+   "slant": -0.094,
+   "x-ratio": 0.714,
+   "preview": "previews/not-jam-mono-casual-10.txt",
+   "height": 10,
+   "ascent": 8,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 125,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-mono-casual-10/not-jam-mono-casual-10.txt",
+   "license_file": "fonts/not-jam-mono-casual-10/LICENSE.txt",
+   "bytes": 12130,
+   "family": "Not Jam Mono Casual 10",
+   "variant": "Regular",
+   "similar": [
+    "fixed-9x15",
+    "px437-compaqthin-8x14",
+    "px437-olivettithin-8x14",
+    "pixel-operator-mono-8",
+    "clean-8x10",
+    "shinonome-16"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "wide"
+  },
+  {
+   "slug": "not-jam-mono-clean-13",
+   "name": "Not Jam Mono Clean 13",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Mono Clean 13 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-mono-clean-13",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "monospace",
+    "ui"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.2,
+   "width": 0.8,
+   "slant": -0.02,
+   "x-ratio": 0.7,
+   "preview": "previews/not-jam-mono-clean-13.txt",
+   "height": 13,
+   "ascent": 10,
+   "descent": 3,
+   "cap-height": 10,
+   "x-height": 7,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 125,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-mono-clean-13/not-jam-mono-clean-13.txt",
+   "license_file": "fonts/not-jam-mono-clean-13/LICENSE.txt",
+   "bytes": 15504,
+   "family": "Not Jam Mono Clean",
+   "variant": "13",
+   "similar": [
+    "pxplus-toshibasat-8x16",
+    "pxplus-amstrad-pc",
+    "spleen-8x16",
+    "moeum",
+    "moja",
+    "limes-16-bold"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "not-jam-mono-clean-8",
+   "name": "Not Jam Mono Clean 8",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Mono Clean 8 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-mono-clean-8",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "monospace",
+    "small"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 1.143,
+   "slant": -0.112,
+   "x-ratio": 0.714,
+   "preview": "previews/not-jam-mono-clean-8.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 214,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/not-jam-mono-clean-8/not-jam-mono-clean-8.txt",
+   "license_file": "fonts/not-jam-mono-clean-8/LICENSE.txt",
+   "bytes": 16743,
+   "family": "Not Jam Mono Clean",
+   "variant": "8",
+   "similar": [
+    "px437-sharp-pc3k",
+    "pxplus-amstrad-pc",
+    "not-jam-mono-prophet-8",
+    "matrix-light-8x6",
+    "k12x8",
+    "unscii-8-mcr"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
+  },
+  {
+   "slug": "not-jam-mono-crooked-8",
+   "name": "Not Jam Mono Crooked 8",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Mono Crooked 8 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-mono-crooked-8",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "monospace",
+    "small",
+    "game"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Cyrillic"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 1.143,
+   "slant": -0.046,
+   "x-ratio": 0.714,
+   "preview": "previews/not-jam-mono-crooked-8.txt",
+   "height": 8,
+   "ascent": 8,
+   "descent": 0,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 736,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 99,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/not-jam-mono-crooked-8/not-jam-mono-crooked-8.txt",
+   "license_file": "fonts/not-jam-mono-crooked-8/LICENSE.txt",
+   "bytes": 57092,
+   "family": "Not Jam Mono Crooked 8",
+   "variant": "Regular",
+   "similar": [
+    "public-pixel",
+    "fixed-7x13b",
+    "px437-wang-pro-color",
+    "limes-14-bold",
+    "pxplus-toshibasat-8x14",
+    "galmuri-11-bold"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
+  },
+  {
+   "slug": "not-jam-mono-manuscript-8",
+   "name": "Not Jam Mono Manuscript 8",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Mono Manuscript 8 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-font-pack",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "monospace",
+    "small",
+    "game"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.125,
+   "width": 1,
+   "slant": -0.144,
+   "x-ratio": 0.75,
+   "preview": "previews/not-jam-mono-manuscript-8.txt",
+   "height": 8,
+   "ascent": 8,
+   "descent": 0,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 214,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/not-jam-mono-manuscript-8/not-jam-mono-manuscript-8.txt",
+   "license_file": "fonts/not-jam-mono-manuscript-8/LICENSE.txt",
+   "bytes": 16750,
+   "family": "Not Jam Mono Manuscript 8",
+   "variant": "Regular",
+   "similar": [
+    "px437-toshibatxl2-8x8",
+    "px437-sanyombc16",
+    "not-jam-mono-old-peculiar-8",
+    "unscii-8-thin",
+    "not-jam-mono-casual-10",
+    "not-jam-novel-13"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "not-jam-mono-old-peculiar-8",
+   "name": "Not Jam Mono Old Peculiar 8",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Mono Old Peculiar 8 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-old-peculiar-8",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "monospace",
+    "small",
+    "game"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.25,
+   "width": 1,
+   "slant": -0.134,
+   "x-ratio": 0.75,
+   "preview": "previews/not-jam-mono-old-peculiar-8.txt",
+   "height": 8,
+   "ascent": 8,
+   "descent": 0,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 214,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/not-jam-mono-old-peculiar-8/not-jam-mono-old-peculiar-8.txt",
+   "license_file": "fonts/not-jam-mono-old-peculiar-8/LICENSE.txt",
+   "bytes": 16759,
+   "family": "Not Jam Mono Old Peculiar 8",
+   "variant": "Regular",
+   "similar": [
+    "unscii-8-alt",
+    "pxplus-tandy1k-ii-200l",
+    "px437-sigma-rm-8x8",
+    "not-jam-mono-clean-8",
+    "pixel-operator-mono-8-bold",
+    "not-jam-mono-prophet-8"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "not-jam-mono-prophet-8",
+   "name": "Not Jam Mono Prophet 8",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Mono Prophet 8 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-mono-prophet-8",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "monospace",
+    "small",
+    "game"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.25,
+   "width": 1,
+   "slant": -0.095,
+   "x-ratio": 0.75,
+   "preview": "previews/not-jam-mono-prophet-8.txt",
+   "height": 8,
+   "ascent": 8,
+   "descent": 0,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 214,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/not-jam-mono-prophet-8/not-jam-mono-prophet-8.txt",
+   "license_file": "fonts/not-jam-mono-prophet-8/LICENSE.txt",
+   "bytes": 16749,
+   "family": "Not Jam Mono Prophet 8",
+   "variant": "Regular",
+   "similar": [
+    "not-jam-mono-clean-8",
+    "pxplus-toshibasat-8x8",
+    "px437-sharp-pc3k",
+    "not-jam-scrawl-9",
+    "unscii-8-mcr",
+    "matrix-light-8x6"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "not-jam-novel-13",
+   "name": "Not Jam Novel 13",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Novel 13 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-novel-13",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "serif"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.1,
+   "width": 0.637,
+   "slant": -0.005,
+   "x-ratio": 0.7,
+   "preview": "previews/not-jam-novel-13.txt",
+   "height": 13,
+   "ascent": 10,
+   "descent": 3,
+   "cap-height": 10,
+   "x-height": 7,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 125,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-novel-13/not-jam-novel-13.txt",
+   "license_file": "fonts/not-jam-novel-13/LICENSE.txt",
+   "bytes": 11901,
+   "family": "Not Jam Novel 13",
+   "variant": "Regular",
+   "similar": [
+    "px437-ati-smallw-6x8",
+    "px437-telepc",
+    "gohufont-14",
+    "sony-fixed-8x16",
+    "limes-16",
+    "fixed-9x15"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "not-jam-play-19",
+   "name": "Not Jam Play 19",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Play 19 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-play-19",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "game",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 3,
+   "weight": 0.188,
+   "width": 0.774,
+   "slant": -0.099,
+   "x-ratio": 0.625,
+   "preview": "previews/not-jam-play-19.txt",
+   "height": 19,
+   "ascent": 16,
+   "descent": 3,
+   "cap-height": 16,
+   "x-height": 10,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 124,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 61,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-play-19/not-jam-play-19.txt",
+   "license_file": "fonts/not-jam-play-19/LICENSE.txt",
+   "bytes": 29831,
+   "family": "Not Jam Play 19",
+   "variant": "Regular",
+   "similar": [
+    "not-jam-atomic-20",
+    "pxplus-rainbow100-re-132",
+    "unscii-8-tall",
+    "not-jam-glasgow-13",
+    "px437-cl-eagleii-8x16",
+    "fixed-8x13b"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "not-jam-sci-mono-10",
+   "name": "Not Jam Sci Mono 10",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Sci Mono 10 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-sci-mono-10",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "monospace",
+    "game"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.125,
+   "width": 0.875,
+   "slant": -0.143,
+   "x-ratio": 0.75,
+   "preview": "previews/not-jam-sci-mono-10.txt",
+   "height": 10,
+   "ascent": 8,
+   "descent": 2,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 110,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 60,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-sci-mono-10/not-jam-sci-mono-10.txt",
+   "license_file": "fonts/not-jam-sci-mono-10/LICENSE.txt",
+   "bytes": 9591,
+   "family": "Not Jam Sci Mono 10",
+   "variant": "Regular",
+   "similar": [
+    "matrix-chunky-8x6",
+    "not-jam-mono-clean-13",
+    "px437-everexme-5x8",
+    "px437-phoenix-bios",
+    "undead-pixel-light-8",
+    "not-jam-play-19"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "not-jam-scrawl-9",
+   "name": "Not Jam Scrawl 9",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Scrawl 9 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-scrawl-9",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "small"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 1.003,
+   "slant": 0.038,
+   "x-ratio": 0.714,
+   "preview": "previews/not-jam-scrawl-9.txt",
+   "height": 9,
+   "ascent": 7,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 113,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 65,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-scrawl-9/not-jam-scrawl-9.txt",
+   "license_file": "fonts/not-jam-scrawl-9/LICENSE.txt",
+   "bytes": 8601,
+   "family": "Not Jam Scrawl 9",
+   "variant": "Regular",
+   "similar": [
+    "px437-phoenixega-8x8",
+    "pxplus-amstrad-pc",
+    "not-jam-mono-clean-13",
+    "not-jam-mono-prophet-8",
+    "not-jam-ui-12",
+    "coin-slot"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
+  },
+  {
+   "slug": "not-jam-serif-11",
+   "name": "Not Jam Serif 11",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Serif 11 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-serif-11",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "serif",
+    "small"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 1.113,
+   "slant": -0.013,
+   "x-ratio": 0.571,
+   "preview": "previews/not-jam-serif-11.txt",
+   "height": 11,
+   "ascent": 7,
+   "descent": 4,
+   "cap-height": 7,
+   "x-height": 4,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 100,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 60,
+    "German": 85,
+    "Spanish": 78,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-serif-11/not-jam-serif-11.txt",
+   "license_file": "fonts/not-jam-serif-11/LICENSE.txt",
+   "bytes": 9588,
+   "family": "Not Jam Serif",
+   "variant": "11",
+   "similar": [
+    "px437-epsonmga-mono",
+    "px437-tridentearly-9x8",
+    "coin-slot",
+    "unscii-16",
+    "not-jam-blackletter-13",
+    "pixel-operator-mono-8-bold"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
+  },
+  {
+   "slug": "not-jam-serif-12",
+   "name": "Not Jam Serif 12",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Serif 12 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-serif-12",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "serif"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.222,
+   "width": 0.972,
+   "slant": -0.006,
+   "x-ratio": 0.667,
+   "preview": "previews/not-jam-serif-12.txt",
+   "height": 12,
+   "ascent": 9,
+   "descent": 3,
+   "cap-height": 9,
+   "x-height": 6,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 125,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-serif-12/not-jam-serif-12.txt",
+   "license_file": "fonts/not-jam-serif-12/LICENSE.txt",
+   "bytes": 13438,
+   "family": "Not Jam Serif",
+   "variant": "12",
+   "similar": [
+    "px437-igs-vga-8x16",
+    "px437-epsonmga-mono",
+    "spleen-8x16",
+    "not-jam-blackletter-13",
+    "moeum",
+    "moja"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "not-jam-third-dimension-15",
+   "name": "Not Jam Third Dimension 15",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam Third Dimension 15 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-third-dimension-15",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "game",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.091,
+   "width": 1.019,
+   "slant": -0.048,
+   "x-ratio": 0.818,
+   "preview": "previews/not-jam-third-dimension-15.txt",
+   "height": 15,
+   "ascent": 11,
+   "descent": 4,
+   "cap-height": 11,
+   "x-height": 9,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 125,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-third-dimension-15/not-jam-third-dimension-15.txt",
+   "license_file": "fonts/not-jam-third-dimension-15/LICENSE.txt",
+   "bytes": 21939,
+   "family": "Not Jam Third Dimension 15",
+   "variant": "Regular",
+   "similar": [
+    "px437-master-512-m7-bold",
+    "not-jam-atomic-20",
+    "not-jam-giant-ui-22",
+    "bore-blasters-16",
+    "not-jam-blackletter-13",
+    "not-jam-serif-12"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "wide"
+  },
+  {
+   "slug": "not-jam-ui-12",
+   "name": "Not Jam UI 12",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam UI 12 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-ui-12",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "ui",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 3,
+   "weight": 0.333,
+   "width": 1.075,
+   "slant": -0.037,
+   "x-ratio": 0.667,
+   "preview": "previews/not-jam-ui-12.txt",
+   "height": 12,
+   "ascent": 9,
+   "descent": 3,
+   "cap-height": 9,
+   "x-height": 6,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 125,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-ui-12/not-jam-ui-12.txt",
+   "license_file": "fonts/not-jam-ui-12/LICENSE.txt",
+   "bytes": 15613,
+   "family": "Not Jam UI 12",
+   "variant": "Regular",
+   "similar": [
+    "not-jam-laika-11",
+    "uw-ttyp0-12-bold",
+    "px437-nix8810-m15",
+    "px437-cl-stingray-8x16-bold",
+    "not-jam-glasgow-13",
+    "not-jam-scrawl-9"
+   ],
+   "italic": false,
+   "weight-class": "heavy",
+   "width-class": "wide"
+  },
+  {
+   "slug": "not-jam-ui-condensed-16",
+   "name": "Not Jam UI Condensed 16",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Not Jam UI Condensed 16 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/not-jam-ui-condensed-16",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "ui",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.2,
+   "width": 0.673,
+   "slant": 0,
+   "x-ratio": 0.7,
+   "preview": "previews/not-jam-ui-condensed-16.txt",
+   "height": 16,
+   "ascent": 13,
+   "descent": 3,
+   "cap-height": 10,
+   "x-height": 7,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 125,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/not-jam-ui-condensed-16/not-jam-ui-condensed-16.txt",
+   "license_file": "fonts/not-jam-ui-condensed-16/LICENSE.txt",
+   "bytes": 15909,
+   "family": "Not Jam UI Condensed 16",
+   "variant": "Regular",
+   "similar": [
+    "mplus-bitmap-system-10-bold",
+    "curie-bold",
+    "px437-cl-stingray-8x19-bold",
+    "fixed-7x14b",
+    "retro-pixel-thick",
+    "pellet-sans-bold"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "condensed"
   },
   {
    "slug": "pellet-mono",
@@ -14963,11 +16400,11 @@
    "bytes": 102180,
    "similar": [
     "mplus-bitmap-system-10-bold",
+    "not-jam-ui-condensed-16",
     "fixed-7x13b",
     "pixel-operator-mono-16-bold",
     "kiosk-9x9-bold",
-    "pixel-operator-16-bold",
-    "wayfarer"
+    "pixel-operator-16-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -15433,8 +16870,8 @@
     "pixel-operator-mono-hb-8",
     "px437-nec-multispeed-bold",
     "unscii-8",
-    "clean-8x8-bold",
-    "x8y12pxdenkichip"
+    "not-jam-mono-old-peculiar-8",
+    "not-jam-blackletter-13"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -15546,8 +16983,8 @@
     "px437-master-512",
     "px437-nec-multispeed-bold",
     "unscii-8",
-    "clean-8x8-bold",
-    "x8y12pxdenkichip"
+    "not-jam-faithless-9",
+    "not-jam-mono-old-peculiar-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -15775,9 +17212,9 @@
     "px437-vtech-bios",
     "px437-compaqthin-8x8",
     "unscii-8-thin",
+    "not-jam-mono-casual-10",
     "fixed-12x13ja",
-    "efont-unicode-12",
-    "pixel-operator-hb-8"
+    "efont-unicode-12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -15835,8 +17272,8 @@
     "unscii-8",
     "px437-tridentearly-8x8",
     "px437-master-512",
-    "x8y12pxdenkichip",
-    "fixed-7x14b"
+    "not-jam-mono-old-peculiar-8",
+    "not-jam-faithless-9"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -15950,8 +17387,8 @@
     "px437-master-512",
     "unscii-8",
     "px437-tridentearly-8x8",
-    "clean-8x8-bold",
-    "x8y12pxdenkichip"
+    "not-jam-mono-old-peculiar-8",
+    "not-jam-faithless-9"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -16123,8 +17560,8 @@
     "px437-compaqthin-8x8",
     "pixtile",
     "pixel-operator-mono-8",
-    "fixed-6x10",
-    "sony-fixed-8x16"
+    "not-jam-mono-casual-10",
+    "fixed-6x10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -16244,8 +17681,8 @@
     "px437-toshibatxl2-8x8",
     "pixelated-elegance",
     "fixed-12x13ja",
-    "nile-pixel",
-    "efont-unicode-14"
+    "not-jam-mono-casual-10",
+    "nile-pixel"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -16431,7 +17868,7 @@
     "ayu-18-mincho",
     "fixed-9x15",
     "clean-8x10",
-    "mplus-bitmap-10"
+    "not-jam-mono-casual-10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -16604,12 +18041,12 @@
    "license_file": "fonts/public-pixel/LICENSE.txt",
    "bytes": 99528,
    "similar": [
+    "not-jam-mono-crooked-8",
     "limes-14-bold",
     "pxplus-toshibasat-8x14",
     "fixed-7x13b",
     "galmuri-11-bold",
-    "matrixtype-display-bold",
-    "px437-wang-pro-color"
+    "matrixtype-display-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -18082,9 +19519,9 @@
     "pxplus-ibm-cgathin",
     "px437-sanyombc16",
     "px437-telepc",
+    "not-jam-novel-13",
     "px437-apricotportable",
-    "px437-everexme-7x8",
-    "px437-sharp-pc3k-alt"
+    "px437-everexme-7x8"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -18494,11 +19931,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "curie-bold",
+    "not-jam-glasgow-13",
     "uw-ttyp0-12-bold",
+    "not-jam-laika-11",
     "mplus-bitmap-10-bold",
-    "x8y12pxdenkichip",
-    "px437-nix8810-m15",
-    "gohufont-11b"
+    "not-jam-ui-12"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -18614,10 +20051,10 @@
    "similar": [
     "pixel-ae-bold",
     "curie-bold",
+    "not-jam-ui-condensed-16",
     "wayfarer",
     "mplus-bitmap-10-bold",
-    "fairfax-bold",
-    "gohufont-11b"
+    "fairfax-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -19975,7 +21412,7 @@
     "pxplus-amstrad-pc",
     "px437-sharp-pc3k",
     "px437-ati-8x8",
-    "px437-itt-xtra"
+    "not-jam-mono-clean-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -20446,8 +21883,8 @@
     "px437-portfolio-6x8",
     "k12x8",
     "px437-tsengeva-132-6x8",
-    "px437-sharp-pc3k-alt",
-    "gohufont-11"
+    "not-jam-mono-clean-13",
+    "px437-sharp-pc3k-alt"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -21980,9 +23417,9 @@
     "px437-ibm-xga-ai-12x23",
     "px437-acm-vga-9x16",
     "pxplus-ibm-xga-ai-12x20",
+    "not-jam-serif-11",
     "tiny-rpg-badge",
-    "pxplus-cordata-ppc-400",
-    "px437-apricot-mono"
+    "pxplus-cordata-ppc-400"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -22037,12 +23474,12 @@
    "bytes": 47350,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "not-jam-third-dimension-15",
     "px437-acm-vga-8x16",
     "px437-master-512-bold",
     "px437-att-pc6300",
     "px437-tandy1k-i-225l",
-    "px437-nix8810-m16",
-    "px437-le-model-d-cga"
+    "not-jam-atomic-20"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -23341,7 +24778,7 @@
     "pxplus-amstrad-pc",
     "px437-sharp-pc3k",
     "px437-ati-8x8",
-    "px437-itt-xtra"
+    "not-jam-mono-clean-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -24402,8 +25839,8 @@
     "pxplus-amstrad-pc",
     "px437-phoenix-bios",
     "px437-eaglespcga-alt1",
-    "px437-ati-8x8",
-    "px437-phoenixega-8x8"
+    "not-jam-mono-clean-8",
+    "px437-ati-8x8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -27176,7 +28613,7 @@
     "px437-epsonmga-alt",
     "px437-everexme-7x8",
     "px437-sperrypc-cga",
-    "px437-toshibatxl2-8x8"
+    "not-jam-mono-casual-10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -27592,8 +29029,8 @@
     "px437-sharp-pc3k",
     "px437-phoenix-bios",
     "px437-eaglespcga-alt1",
-    "px437-ati-8x8",
-    "px437-phoenixega-8x8"
+    "not-jam-mono-clean-8",
+    "px437-ati-8x8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -29483,7 +30920,7 @@
     "px437-phoenix-bios",
     "px437-eaglespcga-alt1",
     "px437-ati-8x8",
-    "px437-phoenixega-8x8"
+    "not-jam-mono-clean-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -29672,7 +31109,7 @@
     "px437-sharp-pc3k",
     "px437-eaglespcga-alt1",
     "px437-ati-9x8",
-    "px437-itt-xtra"
+    "not-jam-mono-clean-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -30202,7 +31639,7 @@
     "px437-ibm-pgc",
     "px437-phoenixvga-8x16",
     "kiosk-9x9-bold",
-    "pixel-ae-bold"
+    "not-jam-ui-condensed-16"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -30643,7 +32080,7 @@
     "gohufont-14b",
     "px437-dos-v-twn16",
     "matrix-light-8x6",
-    "fixed-6x13b"
+    "not-jam-play-19"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -31723,10 +33160,10 @@
    "similar": [
     "clean-6x12",
     "px437-ibm-xga-ai-7x15",
+    "undead-pixel-light-8",
     "moeum",
     "moja",
-    "mplus-bitmap-10",
-    "limes-16-bold"
+    "mplus-bitmap-10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -32212,6 +33649,63 @@
    "width-class": "normal"
   },
   {
+   "slug": "undead-pixel-light-8",
+   "name": "Undead Pixel Light 8",
+   "author": "Not Jam",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Undead Pixel Light 8 by Not Jam, CC0 1.0",
+   "source": "https://not-jam.itch.io/undead-pixel-light-8",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "small"
+   ],
+   "added": "2026-12-14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.167,
+   "width": 0.824,
+   "slant": -0.054,
+   "x-ratio": 0.667,
+   "preview": "previews/undead-pixel-light-8.txt",
+   "height": 8,
+   "ascent": 6,
+   "descent": 2,
+   "cap-height": 6,
+   "x-height": 4,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 125,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 63,
+    "German": 85,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/undead-pixel-light-8/undead-pixel-light-8.txt",
+   "license_file": "fonts/undead-pixel-light-8/LICENSE.txt",
+   "bytes": 6476,
+   "family": "Undead Pixel Light 8",
+   "variant": "Regular",
+   "similar": [
+    "spleen-6x12",
+    "coin-slot",
+    "clean-6x12",
+    "moeum",
+    "moja",
+    "mplus-bitmap-10"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
    "slug": "unifont",
    "name": "Unifont",
    "author": "Roman Czyborra, Paul Hardy and contributors",
@@ -32538,8 +34032,8 @@
     "px437-tridentearly-8x8",
     "pixel-operator-hb-8",
     "px437-master-512",
-    "x8y12pxdenkichip",
-    "fixed-8x13b"
+    "not-jam-mono-old-peculiar-8",
+    "not-jam-faithless-9"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -32604,8 +34098,8 @@
     "px437-tridentearly-8x8",
     "pixel-operator-mono-8-bold",
     "pixel-operator-hb-8",
-    "x8y12pxdenkichip",
-    "fixed-8x13b"
+    "not-jam-mono-old-peculiar-8",
+    "not-jam-faithless-9"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -32670,8 +34164,8 @@
     "px437-nix8810-m35",
     "pixel-operator-mono-8-bold",
     "pixel-operator-hb-8",
-    "x8y12pxdenkichip",
-    "curie-bold"
+    "not-jam-chunky-sans-6",
+    "not-jam-mono-old-peculiar-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -32734,10 +34228,10 @@
    "similar": [
     "pxplus-toshibasat-8x8",
     "pxplus-amstrad-pc",
+    "not-jam-mono-clean-8",
+    "not-jam-mono-prophet-8",
     "x8y12pxdenkichip",
-    "matrix-chunky-8x6",
-    "curie-bold",
-    "fixed-8x13b"
+    "not-jam-mono-old-peculiar-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -32867,9 +34361,9 @@
     "px437-sperrypc-cga",
     "px437-fmtowns-re-8x8",
     "pixel-operator-mono-8",
+    "not-jam-mono-casual-10",
     "gohufont-14",
-    "fixed-9x15",
-    "sony-fixed-8x16"
+    "fixed-9x15"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -33002,9 +34496,9 @@
     "mplus-bitmap-10-bold",
     "px437-cl-stingray-8x16-bold",
     "px437-nix8810-m15",
-    "curie-bold",
-    "retro-pixel-arcade",
-    "vaticanus"
+    "not-jam-ui-12",
+    "not-jam-glasgow-13",
+    "not-jam-laika-11"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -33853,7 +35347,7 @@
     "pxplus-toshibasat-9x16",
     "pxplus-rainbow100-re-80",
     "pixelzone",
-    "vaticanus"
+    "not-jam-mono-clean-13"
    ],
    "italic": false,
    "weight-class": "light",
@@ -33918,7 +35412,7 @@
     "curie-bold",
     "fixed-7x14b",
     "galmuri-11-bold",
-    "pellet-sans-bold"
+    "not-jam-ui-condensed-16"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -33977,7 +35471,7 @@
     "fixed-7x14b",
     "unscii-8-tall",
     "pixel-operator-mono-8-bold",
-    "curie-bold"
+    "not-jam-mono-clean-8"
    ],
    "italic": false,
    "weight-class": "bold",

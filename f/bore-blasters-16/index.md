@@ -1,0 +1,29 @@
+# Bore Blasters 16
+
+Bore Blasters 16 is a free monospace pixel font by Not Jam, 16 pixels tall. It draws 125 glyphs. Measured on its pixels, it has stems 4 pixels thick, a heavy weight and a wide width. It is released under the CC0-1.0 license and may be used in anything, including products you sell; keep the author's name and the license with the font.
+
+- Author: Not Jam
+- License: CC0-1.0 (credit line: Bore Blasters 16 by Not Jam, CC0 1.0), free for commercial use
+- Height: 16 px; sharp at whole multiples (16, 32, 48, 64 px for Bore Blasters 16)
+- Writes: Latin
+- Web page: https://tristanulrich.github.io/hashfont-library/f/bore-blasters-16/
+- Open and change it in the editor: https://tristanulrich.github.io/hashfont/app/#font/bore-blasters-16
+
+## Styles and downloads
+
+| Style | Height | Glyphs | TrueType | WOFF2 | hashfont source |
+|---|---|---|---|---|---|
+| Regular | 16 px | 125 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/bore-blasters-16.ttf | https://tristanulrich.github.io/hashfont-library/files/bore-blasters-16/bore-blasters-16.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/bore-blasters-16/bore-blasters-16.txt |
+
+## Use it
+
+On a website:
+
+```css
+@font-face { font-family: "Bore Blasters 16"; src: url("bore-blasters-16.woff2") format("woff2"); }
+.pixel { font-family: "Bore Blasters 16"; font-size: 32px; -webkit-font-smoothing: none; }
+```
+
+In Godot 4: import the TTF, turn off Antialiasing and Subpixel Positioning in its Import tab, set Project Settings > Rendering > Textures > Canvas Textures > Default Texture Filter to Nearest, and use a size of 16, 32 or 48.
+
+On an Arduino or ESP32 screen: the archive has an Adafruit GFX header in arduino/, with every character up to U+00FF; print accented text with hashfontPrint(display, "Café"). U8g2 and ESPHome read the BDF.
