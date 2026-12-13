@@ -1,9 +1,68 @@
 {
- "updated": "2026-12-07",
- "count": 508,
- "families": 172,
- "glyphs": 1332242,
+ "updated": "2026-12-13",
+ "count": 533,
+ "families": 192,
+ "glyphs": 1342430,
  "fonts": [
+  {
+   "slug": "3x3-mono",
+   "name": "3x3 Mono",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "3x3 Mono by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/3x3%20Mono",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "small",
+    "monospace",
+    "game"
+   ],
+   "added": "2026-12-14",
+   "family": "3x3 Mono",
+   "variant": "Regular",
+   "scripts": [
+    "Latin",
+    "Greek"
+   ],
+   "stroke": 1,
+   "weight": 0.333,
+   "width": 1.333,
+   "slant": 0,
+   "x-ratio": 1,
+   "preview": "previews/3x3-mono.txt",
+   "height": 4,
+   "ascent": 4,
+   "descent": 0,
+   "cap-height": 3,
+   "x-height": 3,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 276,
+   "coverage": {
+    "Basic Latin": 95,
+    "French": 63,
+    "German": 89,
+    "Spanish": 82,
+    "Portuguese": 68
+   },
+   "file": "fonts/3x3-mono/3x3-mono.txt",
+   "license_file": "fonts/3x3-mono/LICENSE.txt",
+   "bytes": 7183,
+   "similar": [
+    "k8x12s",
+    "raster-forge",
+    "galmuri-mono-7",
+    "public-pixel",
+    "fusion-pixel-8",
+    "tiny5"
+   ],
+   "italic": false,
+   "weight-class": "heavy",
+   "width-class": "wide"
+  },
   {
    "slug": "abacus-11",
    "name": "Abacus 11",
@@ -1023,6 +1082,126 @@
    "italic": false,
    "weight-class": "light",
    "width-class": "condensed"
+  },
+  {
+   "slug": "bitrimus",
+   "name": "Bitrimus",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Bitrimus by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/Bitrimus",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "game",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "family": "Bitrimus",
+   "variant": "Regular",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 0.843,
+   "slant": 0,
+   "x-ratio": 0.714,
+   "preview": "previews/bitrimus.txt",
+   "height": 13,
+   "ascent": 11,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 328,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/bitrimus/bitrimus.txt",
+   "license_file": "fonts/bitrimus/LICENSE.txt",
+   "bytes": 30275,
+   "similar": [
+    "mplus-bitmap-12-bold",
+    "fixed-7x13b",
+    "px437-cl-stingray-8x19-bold",
+    "fairfax-bold",
+    "pixel-operator-hb-16",
+    "galmuri-11-bold"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "blaec",
+   "name": "Blaec",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Blaec by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/Blaec",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "caps",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "family": "Blaec",
+   "variant": "Regular",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Greek",
+    "Cyrillic"
+   ],
+   "stroke": 6,
+   "weight": 0.6,
+   "width": 1.092,
+   "slant": -0.073,
+   "x-ratio": 1,
+   "preview": "previews/blaec.txt",
+   "height": 16,
+   "ascent": 13,
+   "descent": 3,
+   "cap-height": 10,
+   "x-height": 10,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 828,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/blaec/blaec.txt",
+   "license_file": "fonts/blaec/LICENSE.txt",
+   "bytes": 164427,
+   "similar": [
+    "mplus-bitmap-10-bold",
+    "raster-forge",
+    "delta-block",
+    "px437-cl-stingray-8x19-bold",
+    "curie-bold",
+    "px437-olivetti-m15"
+   ],
+   "italic": false,
+   "weight-class": "heavy",
+   "width-class": "wide"
   },
   {
    "slug": "bytesized",
@@ -3660,9 +3839,9 @@
     "scientifica",
     "nf-pixels",
     "pixel-code",
+    "kenney-mini",
     "mplus-bitmap-system-10",
-    "fixed-6x12",
-    "monocraft"
+    "fixed-6x12"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -3842,6 +4021,122 @@
    "italic": true,
    "weight-class": "regular",
    "width-class": "normal"
+  },
+  {
+   "slug": "darkbyte",
+   "name": "DarkByte",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "DarkByte by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/DarkByte",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "family": "DarkByte",
+   "variant": "Regular",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 6,
+   "weight": 0.5,
+   "width": 1.25,
+   "slant": -0.024,
+   "x-ratio": 0.833,
+   "preview": "previews/darkbyte.txt",
+   "height": 14,
+   "ascent": 12,
+   "descent": 2,
+   "cap-height": 12,
+   "x-height": 10,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 250,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 86,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 92
+   },
+   "file": "fonts/darkbyte/darkbyte.txt",
+   "license_file": "fonts/darkbyte/LICENSE.txt",
+   "bytes": 52475,
+   "similar": [
+    "px437-dg-one-bold",
+    "x8y12pxdenkichip",
+    "unscii-8-mcr",
+    "px437-master-512-bold",
+    "blaec",
+    "pixel-operator-mono-8-bold"
+   ],
+   "italic": false,
+   "weight-class": "heavy",
+   "width-class": "wide"
+  },
+  {
+   "slug": "delta-block",
+   "name": "Delta Block",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Delta Block by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/Delta%20Block",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "family": "Delta Block",
+   "variant": "Regular",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Cyrillic"
+   ],
+   "stroke": 4,
+   "weight": 0.2,
+   "width": 0.684,
+   "slant": 0,
+   "x-ratio": 0.8,
+   "preview": "previews/delta-block.txt",
+   "height": 28,
+   "ascent": 24,
+   "descent": 4,
+   "cap-height": 20,
+   "x-height": 16,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 526,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/delta-block/delta-block.txt",
+   "license_file": "fonts/delta-block/LICENSE.txt",
+   "bytes": 214789,
+   "similar": [
+    "jersey-20",
+    "uw-ttyp0-22-bold",
+    "unscii-16",
+    "pixel-operator-16-bold",
+    "pixel-operator-mono-16-bold",
+    "leggie-24b"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "condensed"
   },
   {
    "slug": "departure-mono",
@@ -5217,7 +5512,7 @@
     "limes-12",
     "galmuri-mono-9",
     "gohufont-11",
-    "proggy-tiny"
+    "matrixtype-display-bold"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -5345,11 +5640,11 @@
    "bytes": 385798,
    "similar": [
     "mplus-bitmap-12",
+    "matrixtype-display-bold",
     "maruminya-12",
     "galmuri-9",
     "nf-pixels",
-    "carreau-light",
-    "ark-pixel-10"
+    "carreau-light"
    ],
    "italic": false,
    "weight-class": "light",
@@ -5599,12 +5894,12 @@
    "license_file": "fonts/fixed-7x13/LICENSE.txt",
    "bytes": 352300,
    "similar": [
+    "matrixtype-display-bold",
     "mplus-bitmap-12",
     "shinonome-14",
     "galmuri-mono-9",
     "maruminya-12",
-    "efont-unicode-14",
-    "nf-pixels"
+    "efont-unicode-14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -7233,8 +7528,8 @@
     "k8x12",
     "pxplus-toshibasat-9x14",
     "mplus-bitmap-12-bold",
-    "misaki-gothic-2nd",
-    "px437-apricot-256l"
+    "pixelzone",
+    "misaki-gothic-2nd"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -7724,6 +8019,67 @@
    "width-class": "normal"
   },
   {
+   "slug": "home-video",
+   "name": "Home Video",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Home Video by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/Home%20Video",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "caps",
+    "retro"
+   ],
+   "added": "2026-12-14",
+   "family": "Home Video",
+   "variant": "Regular",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Greek",
+    "Cyrillic"
+   ],
+   "stroke": 2,
+   "weight": 0.143,
+   "width": 0.857,
+   "slant": -0.053,
+   "x-ratio": 1,
+   "preview": "previews/home-video.txt",
+   "height": 18,
+   "ascent": 16,
+   "descent": 2,
+   "cap-height": 14,
+   "x-height": 14,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 1135,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/home-video/home-video.txt",
+   "license_file": "fonts/home-video/LICENSE.txt",
+   "bytes": 267476,
+   "similar": [
+    "limes-18-bold",
+    "px437-ibm-model3x-alt3",
+    "pxplus-toshibasat-8x14",
+    "sony-fixed-8x16",
+    "fixed-9x15b",
+    "gohufont-14"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
    "slug": "jacquard-12",
    "name": "Jacquard 12",
    "author": "Sarah Cadigan-Fried",
@@ -8063,9 +8419,9 @@
     "limes-32-bold",
     "retro-pixel-thick",
     "uw-ttyp0-22-bold",
+    "delta-block",
     "px437-wang-pro-mono",
-    "pixel-operator-mono-hb-16",
-    "pixel-operator-16-bold"
+    "pixel-operator-mono-hb-16"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -8119,11 +8475,11 @@
    "variant": "25",
    "similar": [
     "jacquard-24",
+    "delta-block",
     "limes-32-bold",
     "uw-ttyp0-22-bold",
     "pxplus-cordata-ppc-400",
-    "px437-dos-v-re-ank30",
-    "spleen-16x32"
+    "px437-dos-v-re-ank30"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -8495,13 +8851,588 @@
     "galmuri-mono-7",
     "pxplus-toshibasat-9x14",
     "fusion-pixel-8",
+    "pixelzone",
     "fixed-7x13b",
-    "monogram",
-    "mplus-bitmap-12-bold"
+    "monogram"
    ],
    "italic": false,
    "weight-class": "regular",
    "width-class": "condensed"
+  },
+  {
+   "slug": "kenney-blocks",
+   "name": "Kenney Blocks",
+   "author": "Kenney",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Kenney Blocks by Kenney, CC0 1.0",
+   "source": "https://kenney.nl/assets/kenney-fonts",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "game",
+    "caps"
+   ],
+   "added": "2026-12-14",
+   "family": "Kenney Blocks",
+   "variant": "Regular",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 0.879,
+   "slant": -0.056,
+   "x-ratio": 1,
+   "preview": "previews/kenney-blocks.txt",
+   "height": 12,
+   "ascent": 10,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 7,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 208,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/kenney-blocks/kenney-blocks.txt",
+   "license_file": "fonts/kenney-blocks/LICENSE.txt",
+   "bytes": 18708,
+   "similar": [
+    "kenney-pixel-square",
+    "kenney-high-square",
+    "kenney-mini-square",
+    "mplus-bitmap-cube-6",
+    "retro-pixel-petty-5h",
+    "scientifica-bold"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "kenney-high",
+   "name": "Kenney High",
+   "author": "Kenney",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Kenney High by Kenney, CC0 1.0",
+   "source": "https://kenney.nl/assets/kenney-fonts",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "caps"
+   ],
+   "added": "2026-12-14",
+   "family": "Kenney High",
+   "variant": "Regular",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.111,
+   "width": 0.662,
+   "slant": -0.042,
+   "x-ratio": 1,
+   "preview": "previews/kenney-high.txt",
+   "height": 14,
+   "ascent": 12,
+   "descent": 2,
+   "cap-height": 9,
+   "x-height": 9,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 208,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/kenney-high/kenney-high.txt",
+   "license_file": "fonts/kenney-high/LICENSE.txt",
+   "bytes": 19984,
+   "similar": [
+    "kenney-pixel-square",
+    "kenney-blocks",
+    "kenney-mini-square",
+    "monocraft",
+    "pixel-code",
+    "retro-pixel-petty-5h"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "kenney-high-square",
+   "name": "Kenney High Square",
+   "author": "Kenney",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Kenney High Square by Kenney, CC0 1.0",
+   "source": "https://kenney.nl/assets/kenney-fonts",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "caps"
+   ],
+   "added": "2026-12-14",
+   "family": "Kenney High",
+   "variant": "Square",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.111,
+   "width": 0.662,
+   "slant": -0.033,
+   "x-ratio": 1,
+   "preview": "previews/kenney-high-square.txt",
+   "height": 14,
+   "ascent": 12,
+   "descent": 2,
+   "cap-height": 9,
+   "x-height": 9,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 208,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/kenney-high-square/kenney-high-square.txt",
+   "license_file": "fonts/kenney-high-square/LICENSE.txt",
+   "bytes": 19970,
+   "similar": [
+    "kenney-pixel-square",
+    "kenney-blocks",
+    "kenney-mini-square",
+    "retro-pixel-petty-5h",
+    "mplus-bitmap-cube-6",
+    "px437-tsengeva-132-6x14"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "kenney-mini",
+   "name": "Kenney Mini",
+   "author": "Kenney",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Kenney Mini by Kenney, CC0 1.0",
+   "source": "https://kenney.nl/assets/kenney-fonts",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "small"
+   ],
+   "added": "2026-12-14",
+   "family": "Kenney Mini",
+   "variant": "Regular",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.2,
+   "width": 0.969,
+   "slant": -0.037,
+   "x-ratio": 0.8,
+   "preview": "previews/kenney-mini.txt",
+   "height": 10,
+   "ascent": 8,
+   "descent": 2,
+   "cap-height": 5,
+   "x-height": 4,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 208,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/kenney-mini/kenney-mini.txt",
+   "license_file": "fonts/kenney-mini/LICENSE.txt",
+   "bytes": 13009,
+   "similar": [
+    "kenney-pixel",
+    "scientifica",
+    "nf-pixels",
+    "mplus-bitmap-system-10",
+    "ark-pixel-10-proportional",
+    "fusion-pixel-10-proportional"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "kenney-mini-square",
+   "name": "Kenney Mini Square",
+   "author": "Kenney",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Kenney Mini Square by Kenney, CC0 1.0",
+   "source": "https://kenney.nl/assets/kenney-fonts",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "small",
+    "caps"
+   ],
+   "added": "2026-12-14",
+   "family": "Kenney Mini",
+   "variant": "Square",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.2,
+   "width": 0.977,
+   "slant": -0.05,
+   "x-ratio": 1,
+   "preview": "previews/kenney-mini-square.txt",
+   "height": 10,
+   "ascent": 8,
+   "descent": 2,
+   "cap-height": 5,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 208,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/kenney-mini-square/kenney-mini-square.txt",
+   "license_file": "fonts/kenney-mini-square/LICENSE.txt",
+   "bytes": 13033,
+   "similar": [
+    "mplus-bitmap-cube-6",
+    "kenney-pixel-square",
+    "retro-pixel-petty-5h",
+    "kenney-rocket-square",
+    "scientifica-bold",
+    "carreau-light"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "kenney-mini-square-mono",
+   "name": "Kenney Mini Square Mono",
+   "author": "Kenney",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Kenney Mini Square Mono by Kenney, CC0 1.0",
+   "source": "https://kenney.nl/assets/kenney-fonts",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "small",
+    "caps",
+    "monospace"
+   ],
+   "added": "2026-12-14",
+   "family": "Kenney Mini",
+   "variant": "Square Mono",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.2,
+   "width": 1.2,
+   "slant": -0.1,
+   "x-ratio": 1,
+   "preview": "previews/kenney-mini-square-mono.txt",
+   "height": 10,
+   "ascent": 8,
+   "descent": 2,
+   "cap-height": 5,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 208,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/kenney-mini-square-mono/kenney-mini-square-mono.txt",
+   "license_file": "fonts/kenney-mini-square-mono/LICENSE.txt",
+   "bytes": 15863,
+   "similar": [
+    "mplus-bitmap-cube-6",
+    "retro-pixel-petty-5x5",
+    "kenney-rocket-square",
+    "kenney-pixel-square",
+    "scientifica-bold",
+    "px437-olivettithin-9x14"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
+  },
+  {
+   "slug": "kenney-pixel",
+   "name": "Kenney Pixel",
+   "author": "Kenney",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Kenney Pixel by Kenney, CC0 1.0",
+   "source": "https://kenney.nl/assets/kenney-fonts",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game"
+   ],
+   "added": "2026-12-14",
+   "family": "Kenney Pixel",
+   "variant": "Regular",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 0.843,
+   "slant": -0.071,
+   "x-ratio": 0.857,
+   "preview": "previews/kenney-pixel.txt",
+   "height": 12,
+   "ascent": 10,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 6,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 208,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/kenney-pixel/kenney-pixel.txt",
+   "license_file": "fonts/kenney-pixel/LICENSE.txt",
+   "bytes": 17362,
+   "similar": [
+    "kenney-mini",
+    "nf-pixels",
+    "mplus-bitmap-sans-10",
+    "pixel-code",
+    "carreau-light",
+    "monocraft"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "kenney-pixel-square",
+   "name": "Kenney Pixel Square",
+   "author": "Kenney",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Kenney Pixel Square by Kenney, CC0 1.0",
+   "source": "https://kenney.nl/assets/kenney-fonts",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "caps"
+   ],
+   "added": "2026-12-14",
+   "family": "Kenney Pixel",
+   "variant": "Square",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 0.852,
+   "slant": -0.04,
+   "x-ratio": 1,
+   "preview": "previews/kenney-pixel-square.txt",
+   "height": 12,
+   "ascent": 10,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 7,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 208,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/kenney-pixel-square/kenney-pixel-square.txt",
+   "license_file": "fonts/kenney-pixel-square/LICENSE.txt",
+   "bytes": 17412,
+   "similar": [
+    "kenney-mini-square",
+    "kenney-high-square",
+    "mplus-bitmap-cube-6",
+    "retro-pixel-petty-5h",
+    "kenney-blocks",
+    "scientifica-bold"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "kenney-rocket",
+   "name": "Kenney Rocket",
+   "author": "Kenney",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Kenney Rocket by Kenney, CC0 1.0",
+   "source": "https://kenney.nl/assets/kenney-fonts",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "display",
+    "caps"
+   ],
+   "added": "2026-12-14",
+   "family": "Kenney Rocket",
+   "variant": "Regular",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.2,
+   "width": 1.569,
+   "slant": -0.175,
+   "x-ratio": 1,
+   "preview": "previews/kenney-rocket.txt",
+   "height": 10,
+   "ascent": 8,
+   "descent": 2,
+   "cap-height": 5,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 208,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/kenney-rocket/kenney-rocket.txt",
+   "license_file": "fonts/kenney-rocket/LICENSE.txt",
+   "bytes": 17493,
+   "similar": [
+    "kenney-mini-square-mono",
+    "mplus-bitmap-cube-6",
+    "px437-olivettithin-9x14",
+    "kenney-pixel",
+    "efont-unicode-14",
+    "retro-pixel-petty-5x5"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
+  },
+  {
+   "slug": "kenney-rocket-square",
+   "name": "Kenney Rocket Square",
+   "author": "Kenney",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Kenney Rocket Square by Kenney, CC0 1.0",
+   "source": "https://kenney.nl/assets/kenney-fonts",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "display",
+    "caps"
+   ],
+   "added": "2026-12-14",
+   "family": "Kenney Rocket",
+   "variant": "Square",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.2,
+   "width": 1.569,
+   "slant": -0.15,
+   "x-ratio": 1,
+   "preview": "previews/kenney-rocket-square.txt",
+   "height": 10,
+   "ascent": 8,
+   "descent": 2,
+   "cap-height": 5,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 208,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/kenney-rocket-square/kenney-rocket-square.txt",
+   "license_file": "fonts/kenney-rocket-square/LICENSE.txt",
+   "bytes": 17507,
+   "similar": [
+    "kenney-mini-square-mono",
+    "mplus-bitmap-cube-6",
+    "px437-olivettithin-9x14",
+    "kenney-pixel",
+    "retro-pixel-petty-5x5",
+    "scientifica-bold"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
   },
   {
    "slug": "kiosk-7x7",
@@ -9079,7 +10010,7 @@
     "uw-ttyp0-18-italic",
     "unifont",
     "efont-unicode-16",
-    "px437-olivettithin-9x14"
+    "kenney-mini"
    ],
    "italic": true,
    "weight-class": "regular",
@@ -11008,8 +11939,8 @@
     "pxplus-toshibasat-9x8",
     "x8y12pxdenkichip",
     "unscii-8-mcr",
-    "fixed-8x13b",
-    "misaki-gothic-2nd"
+    "public-pixel",
+    "fixed-8x13b"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -11068,9 +11999,9 @@
     "px437-itt-xtra",
     "px437-phoenix-bios",
     "unscii-8-mcr",
+    "vyaz-pixel",
     "fixed-8x13b",
-    "misaki-gothic-2nd",
-    "x8y12pxdenkichip"
+    "misaki-gothic-2nd"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -11128,10 +12059,10 @@
    "similar": [
     "px437-itt-xtra",
     "px437-phoenix-bios",
+    "public-pixel",
     "fixed-8x13b",
     "x8y12pxdenkichip",
-    "unscii-8-mcr",
-    "misaki-gothic-2nd"
+    "unscii-8-mcr"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -11429,8 +12360,8 @@
     "misaki-gothic-2nd",
     "fusion-pixel-8",
     "k8x12",
-    "pxplus-toshibasat-9x14",
-    "px437-itt-xtra"
+    "public-pixel",
+    "pxplus-toshibasat-9x14"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -11497,6 +12428,64 @@
    "width-class": "normal"
   },
   {
+   "slug": "matrixtype-display-bold",
+   "name": "MatrixType Display Bold",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "MatrixType Display Bold by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/MatrixType",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "family": "MatrixType Display",
+   "variant": "Bold",
+   "scripts": [
+    "Latin",
+    "Arabic"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 0.857,
+   "slant": -0.013,
+   "x-ratio": 0.714,
+   "preview": "previews/matrixtype-display-bold.txt",
+   "height": 9,
+   "ascent": 8,
+   "descent": 1,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 279,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 80,
+    "German": 100,
+    "Spanish": 82,
+    "Portuguese": 74
+   },
+   "file": "fonts/matrixtype-display-bold/matrixtype-display-bold.txt",
+   "license_file": "fonts/matrixtype-display-bold/LICENSE.txt",
+   "bytes": 19280,
+   "similar": [
+    "fixed-7x13",
+    "mplus-bitmap-12",
+    "galmuri-9",
+    "maruminya-12",
+    "ark-pixel-10",
+    "fusion-pixel-10"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
    "slug": "micro-5",
    "name": "Micro 5",
    "author": "Sarah Cadigan-Fried",
@@ -11548,7 +12537,7 @@
     "fusion-pixel-8-proportional",
     "px437-compis",
     "tiny5",
-    "fairfax-bold"
+    "pixelzone"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -11603,9 +12592,9 @@
     "pico-8",
     "px437-trident-9x8",
     "px437-apricot-256l",
+    "public-pixel",
     "matrix-chunky-6-x",
-    "x8y12pxdenkichip",
-    "galmuri-mono-7"
+    "x8y12pxdenkichip"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -11663,12 +12652,12 @@
    "license_file": "fonts/misaki-gothic/LICENSE.txt",
    "bytes": 553823,
    "similar": [
+    "vaticanus",
     "k8x12",
     "coin-slot",
     "clean-4x6",
     "fixed-4x6",
-    "px437-nix8810-m15",
-    "pxplus-rainbow100-re-80"
+    "px437-nix8810-m15"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -11789,12 +12778,12 @@
    "license_file": "fonts/misaki-mincho/LICENSE.txt",
    "bytes": 553823,
    "similar": [
+    "vaticanus",
     "k8x12",
     "coin-slot",
     "clean-4x6",
     "fixed-4x6",
-    "px437-nix8810-m15",
-    "pxplus-rainbow100-re-80"
+    "px437-nix8810-m15"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12119,10 +13108,10 @@
    "similar": [
     "pixel-code",
     "nf-pixels",
+    "kenney-pixel",
     "scientifica",
     "mplus-bitmap-sans-10",
-    "carreau-light",
-    "gohufont-11"
+    "carreau-light"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12175,12 +13164,12 @@
    "family": "Monogram",
    "variant": "Regular",
    "similar": [
+    "kenney-mini",
     "nf-pixels",
     "px437-olivettithin-9x14",
     "ark-pixel-10-proportional",
     "fusion-pixel-10-proportional",
-    "mplus-bitmap-system-10",
-    "retro-pixel-cute-mono"
+    "mplus-bitmap-system-10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12416,7 +13405,7 @@
     "px437-cl-stingray-8x19-bold",
     "curie-bold",
     "galmuri-11-bold",
-    "pxplus-toshibasat-8x14"
+    "bitrimus"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -12468,12 +13457,12 @@
    "license_file": "fonts/mplus-bitmap-cube-6/LICENSE.txt",
    "bytes": 14206,
    "similar": [
+    "kenney-mini-square-mono",
     "retro-pixel-petty-5x5",
+    "kenney-rocket-square",
+    "kenney-pixel-square",
     "scientifica-bold",
-    "creep2",
-    "px437-phoenixega-9x14",
-    "px437-olivettithin-9x14",
-    "ark-pixel-10-proportional"
+    "creep2"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -12926,11 +13915,11 @@
    "bytes": 24998,
    "similar": [
     "negaclip",
+    "vyaz-pixel",
+    "y224",
+    "darkbyte",
     "unscii-8-mcr",
-    "pxplus-toshibasat-8x8",
-    "pxplus-amstrad-pc",
-    "matrix-chunky-8x6",
-    "x8y12pxdenkichip"
+    "pxplus-toshibasat-8x8"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -13101,9 +14090,9 @@
     "micro-misc",
     "galmuri-mono-7",
     "px437-apricot-256l",
+    "public-pixel",
     "pxplus-ibm-ega-9x8",
-    "tom-thumb",
-    "misaki-gothic-2nd"
+    "tom-thumb"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -13163,10 +14152,10 @@
    "similar": [
     "monocraft",
     "nf-pixels",
+    "kenney-pixel",
     "creep2",
     "scientifica",
-    "galmuri-mono-9",
-    "mplus-bitmap-system-10"
+    "galmuri-mono-9"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -14033,6 +15022,185 @@
    "width-class": "normal"
   },
   {
+   "slug": "pixelated-elegance",
+   "name": "Pixelated Elegance",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixelated Elegance by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/Pixelated%20Elegance",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "serif",
+    "ui"
+   ],
+   "added": "2026-12-14",
+   "family": "Pixelated Elegance",
+   "variant": "Regular",
+   "scripts": [
+    "Latin",
+    "Hebrew"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 1.03,
+   "slant": -0.013,
+   "x-ratio": 0.857,
+   "preview": "previews/pixelated-elegance.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 7,
+   "x-height": 6,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 267,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 68,
+    "German": 90,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/pixelated-elegance/pixelated-elegance.txt",
+   "license_file": "fonts/pixelated-elegance/LICENSE.txt",
+   "bytes": 16924,
+   "similar": [
+    "px437-toshibatxl2-8x8",
+    "px437-compaqthin-8x8",
+    "pixtile",
+    "pixel-operator-mono-8",
+    "fixed-6x10",
+    "sony-fixed-8x16"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "wide"
+  },
+  {
+   "slug": "pixelzone",
+   "name": "Pixelzone",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixelzone by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/Pixelzone",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "ui",
+    "multiscript"
+   ],
+   "added": "2026-12-14",
+   "family": "Pixelzone",
+   "variant": "Regular",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Greek",
+    "Cyrillic",
+    "Hebrew",
+    "Armenian",
+    "Georgian"
+   ],
+   "stroke": 1,
+   "weight": 0.111,
+   "width": 0.455,
+   "slant": 0,
+   "x-ratio": 0.778,
+   "preview": "previews/pixelzone.txt",
+   "height": 15,
+   "ascent": 12,
+   "descent": 3,
+   "cap-height": 9,
+   "x-height": 7,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 1354,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixelzone/pixelzone.txt",
+   "license_file": "fonts/pixelzone/LICENSE.txt",
+   "bytes": 115966,
+   "similar": [
+    "micro-5",
+    "pxplus-toshibasat-9x14",
+    "retro-pixel-thick",
+    "px437-tridentearly-9x14",
+    "tiny5",
+    "jersey-10"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "pixtile",
+   "name": "Pixtile",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Pixtile by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/Pixtile",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "caps"
+   ],
+   "added": "2026-12-14",
+   "family": "Pixtile",
+   "variant": "Regular",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 1.066,
+   "slant": -0.057,
+   "x-ratio": 1,
+   "preview": "previews/pixtile.txt",
+   "height": 8,
+   "ascent": 8,
+   "descent": 0,
+   "cap-height": 7,
+   "x-height": 7,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 370,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixtile/pixtile.txt",
+   "license_file": "fonts/pixtile/LICENSE.txt",
+   "bytes": 25264,
+   "similar": [
+    "px437-philips-yes-g",
+    "px437-toshibatxl2-8x8",
+    "pixelated-elegance",
+    "fixed-12x13ja",
+    "efont-unicode-14",
+    "galmuri-11"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "wide"
+  },
+  {
    "slug": "proggy-clean",
    "name": "Proggy Clean",
    "author": "Tristan Grimmer",
@@ -14263,6 +15431,68 @@
    "italic": false,
    "weight-class": "regular",
    "width-class": "normal"
+  },
+  {
+   "slug": "public-pixel",
+   "name": "Public Pixel",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Public Pixel by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/Public%20Pixel",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "retro",
+    "multiscript"
+   ],
+   "added": "2026-12-14",
+   "family": "Public Pixel",
+   "variant": "Regular",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Greek",
+    "Cyrillic",
+    "Hebrew"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 1.143,
+   "slant": -0.134,
+   "x-ratio": 0.714,
+   "preview": "previews/public-pixel.txt",
+   "height": 8,
+   "ascent": 8,
+   "descent": 0,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 1284,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/public-pixel/public-pixel.txt",
+   "license_file": "fonts/public-pixel/LICENSE.txt",
+   "bytes": 99528,
+   "similar": [
+    "limes-14-bold",
+    "pxplus-toshibasat-8x14",
+    "fixed-7x13b",
+    "galmuri-11-bold",
+    "matrixtype-display-bold",
+    "px437-wang-pro-color"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
   },
   {
    "slug": "px437-acer-vga-8x8",
@@ -27454,6 +28684,64 @@
    "width-class": "normal"
   },
   {
+   "slug": "raster-forge",
+   "name": "Raster Forge",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Raster Forge by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/Raster%20Forge",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "game",
+    "caps",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "family": "Raster Forge",
+   "variant": "Regular",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.4,
+   "width": 1.223,
+   "slant": -0.112,
+   "x-ratio": 1,
+   "preview": "previews/raster-forge.txt",
+   "height": 7,
+   "ascent": 6,
+   "descent": 1,
+   "cap-height": 5,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 255,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 75,
+    "German": 100,
+    "Spanish": 85,
+    "Portuguese": 74
+   },
+   "file": "fonts/raster-forge/raster-forge.txt",
+   "license_file": "fonts/raster-forge/LICENSE.txt",
+   "bytes": 13112,
+   "similar": [
+    "curie-bold",
+    "mplus-bitmap-sans-10-bold",
+    "px437-cl-stingray-8x19-bold",
+    "galmuri-11-bold",
+    "px437-olivetti-m15",
+    "retro-pixel-petty-5x5"
+   ],
+   "italic": false,
+   "weight-class": "heavy",
+   "width-class": "wide"
+  },
+  {
    "slug": "retro-pixel-arcade",
    "name": "Retro Pixel Arcade",
    "author": "TakWolf",
@@ -27673,12 +28961,12 @@
    "license_file": "fonts/retro-pixel-petty-5h/LICENSE.txt",
    "bytes": 5567,
    "similar": [
+    "kenney-mini-square-mono",
     "mplus-bitmap-cube-6",
+    "kenney-pixel-square",
     "scientifica-bold",
     "nf-pixels",
-    "creep2",
-    "px437-tsengeva-132-6x14",
-    "ark-pixel-12"
+    "kenney-rocket-square"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -27730,12 +29018,12 @@
    "license_file": "fonts/retro-pixel-petty-5x5/LICENSE.txt",
    "bytes": 6703,
    "similar": [
+    "kenney-mini-square-mono",
     "mplus-bitmap-cube-6",
+    "kenney-pixel-square",
     "scientifica-bold",
-    "nf-pixels",
-    "creep2",
-    "px437-phoenixega-9x14",
-    "fixed-6x12"
+    "kenney-rocket-square",
+    "nf-pixels"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -27851,9 +29139,9 @@
     "creep2",
     "nf-pixels",
     "mplus-bitmap-system-10",
+    "kenney-mini",
     "pixel-code",
-    "fixed-6x12",
-    "monocraft"
+    "fixed-6x12"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -27910,11 +29198,11 @@
    "bytes": 98382,
    "similar": [
     "creep2",
+    "kenney-mini-square",
     "carreau-light",
+    "kenney-pixel",
     "nf-pixels",
-    "pixel-code",
-    "mplus-bitmap-cube-6",
-    "monocraft"
+    "pixel-code"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -27973,8 +29261,8 @@
     "nf-pixels",
     "fixed-6x12",
     "mplus-bitmap-system-10",
-    "pixel-code",
-    "carreau-light"
+    "kenney-mini",
+    "pixel-code"
    ],
    "italic": true,
    "weight-class": "bold",
@@ -29370,8 +30658,8 @@
     "micro-5",
     "mplus-bitmap-sans-10-bold",
     "kiosk-7x7",
-    "nf-pixels",
-    "retro-pixel-petty-5h"
+    "kenney-mini",
+    "nf-pixels"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -30025,8 +31313,8 @@
     "px437-tridentearly-8x8",
     "pixel-operator-hb-8",
     "px437-master-512",
-    "x8y12pxdenkichip",
-    "fixed-7x14b"
+    "delta-block",
+    "x8y12pxdenkichip"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -30227,7 +31515,7 @@
     "px437-nix8810-m15",
     "curie-bold",
     "retro-pixel-arcade",
-    "limes-16-bold"
+    "vaticanus"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -30908,6 +32196,63 @@
    "width-class": "normal"
   },
   {
+   "slug": "vaticanus",
+   "name": "Vaticanus",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Vaticanus by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/Vaticanus",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "small",
+    "serif"
+   ],
+   "added": "2026-12-14",
+   "family": "Vaticanus",
+   "variant": "Regular",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.2,
+   "width": 0.819,
+   "slant": 0,
+   "x-ratio": 0.8,
+   "preview": "previews/vaticanus.txt",
+   "height": 8,
+   "ascent": 6,
+   "descent": 2,
+   "cap-height": 5,
+   "x-height": 4,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 133,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 60,
+    "German": 89,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/vaticanus/vaticanus.txt",
+   "license_file": "fonts/vaticanus/LICENSE.txt",
+   "bytes": 6118,
+   "similar": [
+    "misaki-gothic",
+    "px437-epsonmga-mono",
+    "retro-pixel-arcade",
+    "px437-ati-9x16",
+    "uw-ttyp0-16-bold",
+    "limes-16-bold"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
    "slug": "vt323",
    "name": "VT323",
    "author": "Peter Hull",
@@ -30964,6 +32309,65 @@
    ],
    "italic": false,
    "weight-class": "regular",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "vyaz-pixel",
+   "name": "Vyaz Pixel",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Vyaz Pixel by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/Vyaz%20Pixel",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "multiscript"
+   ],
+   "added": "2026-12-14",
+   "family": "Vyaz Pixel",
+   "variant": "Regular",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Cyrillic"
+   ],
+   "stroke": 1,
+   "weight": 0.111,
+   "width": 0.462,
+   "slant": -0.037,
+   "x-ratio": 1,
+   "preview": "previews/vyaz-pixel.txt",
+   "height": 12,
+   "ascent": 10,
+   "descent": 2,
+   "cap-height": 9,
+   "x-height": 9,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 472,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 89,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 92
+   },
+   "file": "fonts/vyaz-pixel/vyaz-pixel.txt",
+   "license_file": "fonts/vyaz-pixel/LICENSE.txt",
+   "bytes": 32466,
+   "similar": [
+    "matrix-chunky-8",
+    "k8x12",
+    "pxplus-toshibasat-9x16",
+    "pxplus-rainbow100-re-80",
+    "pixelzone",
+    "vaticanus"
+   ],
+   "italic": false,
+   "weight-class": "light",
    "width-class": "condensed"
   },
   {
@@ -31024,6 +32428,64 @@
    "italic": false,
    "weight-class": "bold",
    "width-class": "condensed"
+  },
+  {
+   "slug": "y224",
+   "name": "Y224",
+   "author": "GGBotNet",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "Y224 by GGBotNet, CC0 1.0",
+   "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/Y224",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "display",
+    "caps"
+   ],
+   "added": "2026-12-14",
+   "family": "Y224",
+   "variant": "Regular",
+   "scripts": [
+    "Latin",
+    "Cyrillic"
+   ],
+   "stroke": 1,
+   "weight": 0.111,
+   "width": 1.222,
+   "slant": -0.067,
+   "x-ratio": 1,
+   "preview": "previews/y224.txt",
+   "height": 10,
+   "ascent": 9,
+   "descent": 1,
+   "cap-height": 9,
+   "x-height": 9,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 351,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 89,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 92
+   },
+   "file": "fonts/y224/y224.txt",
+   "license_file": "fonts/y224/LICENSE.txt",
+   "bytes": 44156,
+   "similar": [
+    "px437-ti-pro",
+    "px437-fmtowns-re-8x16",
+    "gohufont-14",
+    "home-video",
+    "fixed-9x15",
+    "sony-fixed-8x16"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "wide"
   }
  ]
 }

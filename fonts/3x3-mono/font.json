@@ -1,0 +1,19 @@
+{
+  "name": "3x3 Mono",
+  "author": "GGBotNet",
+  "license": "CC0-1.0",
+  "commercial": true,
+  "attribution": "3x3 Mono by GGBotNet, CC0 1.0",
+  "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/3x3%20Mono",
+  "original_format": "TTF",
+  "reserved_font_name": false,
+  "converted": "2026-12-14",
+  "tags": [
+    "small",
+    "monospace",
+    "game"
+  ],
+  "added": "2026-12-14",
+  "family": "3x3 Mono",
+  "variant": "Regular"
+}

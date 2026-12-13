@@ -1,0 +1,18 @@
+{
+  "name": "Pixelzone",
+  "author": "GGBotNet",
+  "license": "CC0-1.0",
+  "commercial": true,
+  "attribution": "Pixelzone by GGBotNet, CC0 1.0",
+  "source": "https://github.com/ggbotnet/fonts-cc0/tree/main/Pixelzone",
+  "original_format": "TTF",
+  "reserved_font_name": false,
+  "converted": "2026-12-14",
+  "tags": [
+    "ui",
+    "multiscript"
+  ],
+  "added": "2026-12-14",
+  "family": "Pixelzone",
+  "variant": "Regular"
+}
