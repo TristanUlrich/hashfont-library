@@ -1,0 +1,19 @@
+{
+  "name": "Kappa 20",
+  "author": "KANOU Hiroki",
+  "license": "Public domain",
+  "commercial": true,
+  "attribution": "Kappa 20 by KANOU Hiroki, public domain",
+  "source": "https://tracker.debian.org/pkg/xfonts-kappa20",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-14",
+  "tags": [
+    "cjk",
+    "serif",
+    "monospace"
+  ],
+  "added": "2026-12-14",
+  "family": "Kappa 20",
+  "variant": "Mincho"
+}

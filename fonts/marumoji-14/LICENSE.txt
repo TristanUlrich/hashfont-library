@@ -1,0 +1,25 @@
+Marumoji 14. Kanji (maru14.bdf, version 1.3): "Marumoji" font hacked by K. Odajima (Marumoji club), donated by
+H. Kagotani: public domain font from Japan. Half-width letters and kana (7x14maru, 7x14rkmr), designed by K. Shirakami
+(PFU), under the licence below. Read from https://deb.debian.org/debian/pool/main/x/xfonts-marumoji/xfonts-marumoji_0.2.orig.tar.gz and its
+Debian copyright file https://metadata.ftp-master.debian.org/changelogs/main/x/xfonts-marumoji/stable_copyright
+
+Permission to  use,  copy,  modify,  distribute,  and  sell  this
+software  and its documentation for any purpose is hereby granted
+without fee, provided that the above copyright notice  appear  in
+all  copies  and that both that copyright notice and this permis-
+sion notice appear in supporting documentation, and that the name
+of PFU not be used in advertising or publicity pertaining to dis-
+tribution of the software without specific, written prior permis-
+sion.  PFU makes no representations about the suitability of this
+software for any purpose.  It is provided "as is" without express
+or implied warranty.
+
+PFU DISCLAIMS ALL WARRANTIES WITH REGARD TO  THIS  SOFTWARE,  IN-
+CLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS, IN
+NO EVENT SHALL PFU BE LIABLE FOR ANY SPECIAL, INDIRECT OR  CONSE-
+QUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF
+USE, DATA OR PROFITS, WHETHER IN AN ACTION  OF  CONTRACT,  NEGLI-
+GENCE  OR  OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION
+WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+Original designed by K.Shirakami <shira@pfu.fujitsu.co.jp>

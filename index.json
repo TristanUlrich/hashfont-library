@@ -1,8 +1,8 @@
 {
  "updated": "2026-12-13",
- "count": 533,
- "families": 192,
- "glyphs": 1342430,
+ "count": 539,
+ "families": 195,
+ "glyphs": 1384898,
  "fonts": [
   {
    "slug": "3x3-mono",
@@ -389,6 +389,190 @@
    "italic": false,
    "weight-class": "light",
    "width-class": "normal"
+  },
+  {
+   "slug": "ayu-18-gothic",
+   "name": "Ayu 18 Gothic",
+   "author": "Chisato Yamauchi",
+   "license": "Public domain",
+   "commercial": true,
+   "attribution": "Ayu 18 Gothic by Chisato Yamauchi, public domain",
+   "source": "https://tracker.debian.org/pkg/xfonts-ayu",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "cjk",
+    "monospace"
+   ],
+   "added": "2026-12-14",
+   "family": "Ayu",
+   "variant": "18 Gothic",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters"
+   ],
+   "stroke": 1,
+   "weight": 0.077,
+   "width": 0.692,
+   "slant": -0.004,
+   "x-ratio": 0.692,
+   "preview": "previews/ayu-18-gothic.txt",
+   "height": 18,
+   "ascent": 15,
+   "descent": 3,
+   "cap-height": 13,
+   "x-height": 9,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 7120,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 95,
+    "German": 98,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/ayu-18-gothic/ayu-18-gothic.txt",
+   "license_file": "fonts/ayu-18-gothic/LICENSE.txt",
+   "bytes": 2436719,
+   "similar": [
+    "uw-ttyp0-18",
+    "fixed-9x15",
+    "kappa-20",
+    "galmuri-14",
+    "px437-dos-v-re-jpn19",
+    "limes-20"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "ayu-18-mincho",
+   "name": "Ayu 18 Mincho",
+   "author": "Chisato Yamauchi",
+   "license": "Public domain",
+   "commercial": true,
+   "attribution": "Ayu 18 Mincho by Chisato Yamauchi, public domain",
+   "source": "https://tracker.debian.org/pkg/xfonts-ayu",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "cjk",
+    "serif",
+    "monospace"
+   ],
+   "added": "2026-12-14",
+   "family": "Ayu",
+   "variant": "18 Mincho",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters"
+   ],
+   "stroke": 1,
+   "weight": 0.077,
+   "width": 0.692,
+   "slant": -0.004,
+   "x-ratio": 0.692,
+   "preview": "previews/ayu-18-mincho.txt",
+   "height": 18,
+   "ascent": 15,
+   "descent": 3,
+   "cap-height": 13,
+   "x-height": 9,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 7120,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 95,
+    "German": 98,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/ayu-18-mincho/ayu-18-mincho.txt",
+   "license_file": "fonts/ayu-18-mincho/LICENSE.txt",
+   "bytes": 2436719,
+   "similar": [
+    "kappa-20",
+    "px437-dos-v-re-jpn19",
+    "uw-ttyp0-18",
+    "fixed-9x15",
+    "shinonome-16",
+    "px437-nec-apc3-8x16"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "ayu-20-gothic",
+   "name": "Ayu 20 Gothic",
+   "author": "Chisato Yamauchi",
+   "license": "Public domain",
+   "commercial": true,
+   "attribution": "Ayu 20 Gothic by Chisato Yamauchi, public domain",
+   "source": "https://tracker.debian.org/pkg/xfonts-ayu",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "cjk",
+    "monospace"
+   ],
+   "added": "2026-12-14",
+   "family": "Ayu",
+   "variant": "20 Gothic",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters"
+   ],
+   "stroke": 1,
+   "weight": 0.071,
+   "width": 0.714,
+   "slant": -0.004,
+   "x-ratio": 0.714,
+   "preview": "previews/ayu-20-gothic.txt",
+   "height": 20,
+   "ascent": 17,
+   "descent": 3,
+   "cap-height": 14,
+   "x-height": 10,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 7120,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 95,
+    "German": 98,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/ayu-20-gothic/ayu-20-gothic.txt",
+   "license_file": "fonts/ayu-20-gothic/LICENSE.txt",
+   "bytes": 2982466,
+   "similar": [
+    "uw-ttyp0-18",
+    "kappa-20",
+    "fixed-9x15",
+    "galmuri-14",
+    "limes-20",
+    "shinonome-16"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "condensed"
   },
   {
    "slug": "baekmuk-batang-12",
@@ -1424,7 +1608,7 @@
     "px437-nix8810-m16",
     "pxplus-hp-100lx-6x8",
     "cozette",
-    "leggie-12"
+    "marumoji-14"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -1479,9 +1663,9 @@
     "clean-6x10",
     "cozette",
     "px437-mbytepc230-ega",
+    "marumoji-14",
     "px437-dos-v-re-jpn12",
-    "departure-mono",
-    "leggie-12"
+    "departure-mono"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -1592,11 +1776,11 @@
    "variant": "13",
    "similar": [
     "clean-7x14",
+    "marumoji-14",
     "departure-mono",
     "leggie-12",
     "px437-mbytepc230-mono",
-    "px437-zenith-z-100",
-    "pixel-operator-16"
+    "px437-zenith-z-100"
    ],
    "italic": false,
    "weight-class": "light",
@@ -1712,7 +1896,7 @@
     "px437-dos-v-re-jpn12",
     "px437-mbytepc230-ega",
     "uw-ttyp0-14-bold",
-    "leggie-12"
+    "marumoji-14"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -1885,8 +2069,8 @@
     "cherry-11-r",
     "px437-mbytepc230-ega",
     "px437-dos-v-re-jpn12",
-    "leggie-12",
-    "departure-mono"
+    "marumoji-14",
+    "leggie-12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -1945,7 +2129,7 @@
     "px437-dos-v-re-jpn12",
     "cozette",
     "pxplus-hp-100lx-6x8",
-    "leggie-12"
+    "marumoji-14"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -2178,12 +2362,12 @@
    "license_file": "fonts/clean-6x13/LICENSE.txt",
    "bytes": 9352,
    "similar": [
+    "marumoji-14",
     "px437-dos-v-re-jpn12",
     "cherry-13-r",
     "leggie-12",
     "px437-mbytepc230-ega",
-    "cozette",
-    "departure-mono"
+    "cozette"
    ],
    "italic": false,
    "weight-class": "light",
@@ -2357,7 +2541,7 @@
     "cozette",
     "px437-dos-v-re-jpn12",
     "leggie-12",
-    "departure-mono"
+    "marumoji-14"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -2472,8 +2656,8 @@
     "cherry-11-r",
     "cozette",
     "departure-mono",
-    "leggie-12",
-    "px437-dos-v-re-jpn12"
+    "marumoji-14",
+    "leggie-12"
    ],
    "italic": false,
    "weight-class": "light",
@@ -2589,7 +2773,7 @@
     "px437-philips-yes-g",
     "fixed-9x15",
     "limes-14",
-    "uw-ttyp0-18"
+    "ayu-18-gothic"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -2648,7 +2832,7 @@
     "px437-dos-v-twn16",
     "uw-ttyp0-18-bold",
     "limes-18-bold",
-    "fixed-9x18b"
+    "kappa-20-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -2939,8 +3123,8 @@
     "fixed-9x15",
     "px437-apricotxenc",
     "px437-ibm-model3x-alt3",
-    "uw-ttyp0-18",
-    "limes-14"
+    "ayu-18-gothic",
+    "uw-ttyp0-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -3057,7 +3241,7 @@
     "uw-ttyp0-16",
     "limes-16",
     "fixed-9x15",
-    "gohufont-14"
+    "ayu-18-gothic"
    ],
    "italic": false,
    "weight-class": "light",
@@ -3780,8 +3964,8 @@
     "clean-6x10",
     "cherry-11-r",
     "leggie-12",
-    "px437-dos-v-re-jpn12",
-    "departure-mono"
+    "marumoji-14",
+    "px437-dos-v-re-jpn12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -4194,7 +4378,7 @@
     "leggie-12",
     "clean-7x14",
     "cherry-13-r",
-    "jacquarda-bastarda-9"
+    "marumoji-14"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -5056,10 +5240,10 @@
    "similar": [
     "uw-ttyp0-18-bold",
     "limes-22-bold",
+    "kappa-20-bold",
     "px437-acm-vga-9x14",
     "px437-olivettithin-8x14",
-    "leggie-18b",
-    "efont-unicode-16"
+    "leggie-18b"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -6413,10 +6597,10 @@
    "similar": [
     "px437-olivettithin-8x14",
     "uw-ttyp0-18",
+    "ayu-18-gothic",
     "px437-apricotxenc",
     "limes-18",
-    "gohufont-14",
-    "leggie-18"
+    "gohufont-14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -6547,8 +6731,8 @@
     "leggie-18",
     "efont-unicode-16",
     "unifont",
-    "clean-9x15",
-    "limes-20"
+    "ayu-20-gothic",
+    "clean-9x15"
    ],
    "italic": false,
    "weight-class": "light",
@@ -7071,8 +7255,8 @@
     "efont-unicode-16",
     "px437-sperrypc-8x16",
     "fixed-8x13",
-    "leggie-18",
-    "limes-18"
+    "ayu-18-gothic",
+    "leggie-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -7259,11 +7443,11 @@
    "bytes": 6451671,
    "similar": [
     "leggie-18",
+    "ayu-20-gothic",
     "uw-ttyp0-18",
     "fixed-9x18",
     "clean-9x15",
-    "limes-18",
-    "unifont"
+    "limes-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -8860,6 +9044,131 @@
    "width-class": "condensed"
   },
   {
+   "slug": "kappa-20",
+   "name": "Kappa 20",
+   "author": "KANOU Hiroki",
+   "license": "Public domain",
+   "commercial": true,
+   "attribution": "Kappa 20 by KANOU Hiroki, public domain",
+   "source": "https://tracker.debian.org/pkg/xfonts-kappa20",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "cjk",
+    "serif",
+    "monospace"
+   ],
+   "added": "2026-12-14",
+   "family": "Kappa 20",
+   "variant": "Mincho",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters"
+   ],
+   "stroke": 1,
+   "weight": 0.071,
+   "width": 0.714,
+   "slant": -0.007,
+   "x-ratio": 0.714,
+   "preview": "previews/kappa-20.txt",
+   "height": 20,
+   "ascent": 17,
+   "descent": 3,
+   "cap-height": 14,
+   "x-height": 10,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 7036,
+   "coverage": {
+    "Basic Latin": 98,
+    "French": 60,
+    "German": 87,
+    "Spanish": 76,
+    "Portuguese": 68
+   },
+   "file": "fonts/kappa-20/kappa-20.txt",
+   "license_file": "fonts/kappa-20/LICENSE.txt",
+   "bytes": 2965758,
+   "similar": [
+    "ayu-18-mincho",
+    "px437-dos-v-re-jpn19",
+    "uw-ttyp0-18",
+    "shinonome-16",
+    "galmuri-14",
+    "sony-fixed-8x16"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "kappa-20-bold",
+   "name": "Kappa 20 Bold",
+   "author": "KANOU Hiroki",
+   "license": "Public domain",
+   "commercial": true,
+   "attribution": "Kappa 20 Bold by KANOU Hiroki, public domain",
+   "source": "https://tracker.debian.org/pkg/xfonts-kappa20",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "cjk",
+    "serif",
+    "monospace",
+    "bold"
+   ],
+   "added": "2026-12-14",
+   "family": "Kappa 20",
+   "variant": "Mincho Bold",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters"
+   ],
+   "stroke": 2,
+   "weight": 0.143,
+   "width": 0.714,
+   "slant": -0.007,
+   "x-ratio": 0.714,
+   "preview": "previews/kappa-20-bold.txt",
+   "height": 20,
+   "ascent": 17,
+   "descent": 3,
+   "cap-height": 14,
+   "x-height": 10,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 7036,
+   "coverage": {
+    "Basic Latin": 98,
+    "French": 60,
+    "German": 87,
+    "Spanish": 76,
+    "Portuguese": 68
+   },
+   "file": "fonts/kappa-20-bold/kappa-20-bold.txt",
+   "license_file": "fonts/kappa-20-bold/LICENSE.txt",
+   "bytes": 2965768,
+   "similar": [
+    "uw-ttyp0-18-bold",
+    "px437-dos-v-re-ank24",
+    "fixed-10x20",
+    "sony-fixed-8x16",
+    "shinonome-16",
+    "px437-ibm-ps-55-re"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "condensed"
+  },
+  {
    "slug": "kenney-blocks",
    "name": "Kenney Blocks",
    "author": "Kenney",
@@ -9822,10 +10131,10 @@
    "similar": [
     "departure-mono",
     "px437-mbytepc230-ega",
+    "marumoji-14",
     "pixel-operator-16",
     "cherry-13-r",
-    "cozette",
-    "clean-7x14"
+    "cozette"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -11272,7 +11581,7 @@
     "fixed-9x15",
     "leggie-18",
     "px437-olivettithin-8x16",
-    "gohufont-14"
+    "ayu-20-gothic"
    ],
    "italic": false,
    "weight-class": "light",
@@ -11411,7 +11720,7 @@
     "leggie-18",
     "px437-dos-v-re-prc19",
     "galmuri-14",
-    "spleen-16x32"
+    "ayu-20-gothic"
    ],
    "italic": false,
    "weight-class": "light",
@@ -11550,7 +11859,7 @@
     "pxplus-cordata-ppc-21",
     "gohufont-14",
     "leggie-24",
-    "uw-ttyp0-18"
+    "ayu-20-gothic"
    ],
    "italic": false,
    "weight-class": "light",
@@ -11689,7 +11998,7 @@
     "pxplus-cordata-ppc-21",
     "px437-ibm-ps-55-re",
     "galmuri-14",
-    "fixed-9x18"
+    "ayu-20-gothic"
    ],
    "italic": false,
    "weight-class": "light",
@@ -11821,6 +12130,67 @@
     "galmuri-9",
     "ark-pixel-10",
     "fusion-pixel-10"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "marumoji-14",
+   "name": "Marumoji 14",
+   "author": "K. Odajima and K. Shirakami",
+   "license": "HPND",
+   "commercial": true,
+   "attribution": "Marumoji 14 by K. Odajima and K. Shirakami, HPND",
+   "source": "https://tracker.debian.org/pkg/xfonts-marumoji",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-14",
+   "tags": [
+    "cjk",
+    "monospace"
+   ],
+   "added": "2026-12-14",
+   "family": "Marumoji",
+   "variant": "14",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters"
+   ],
+   "stroke": 1,
+   "weight": 0.1,
+   "width": 0.7,
+   "slant": -0.02,
+   "x-ratio": 0.7,
+   "preview": "previews/marumoji-14.txt",
+   "height": 14,
+   "ascent": 12,
+   "descent": 2,
+   "cap-height": 10,
+   "x-height": 7,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 7036,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 60,
+    "German": 87,
+    "Spanish": 76,
+    "Portuguese": 68
+   },
+   "file": "fonts/marumoji-14/marumoji-14.txt",
+   "license_file": "fonts/marumoji-14/LICENSE.txt",
+   "bytes": 1504117,
+   "similar": [
+    "px437-mbytepc230-ega",
+    "clean-6x13",
+    "cherry-11-r",
+    "leggie-12",
+    "departure-mono",
+    "cozette"
    ],
    "italic": false,
    "weight-class": "light",
@@ -15307,10 +15677,10 @@
    "similar": [
     "px437-olivettithin-8x14",
     "px437-nec-apc3-8x16",
+    "ayu-18-mincho",
     "fixed-9x15",
     "clean-8x10",
-    "mplus-bitmap-10",
-    "shinonome-16"
+    "mplus-bitmap-10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -18027,8 +18397,8 @@
     "pxplus-toshibatxl2-8x16",
     "limes-18",
     "fixed-9x15",
-    "sony-fixed-8x16",
-    "px437-toshibat300-8x16"
+    "ayu-18-gothic",
+    "sony-fixed-8x16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -18086,8 +18456,8 @@
     "px437-dos-v-re-prc19",
     "limes-20",
     "fixed-9x15",
-    "pxplus-toshibatxl2-8x16",
-    "px437-olivettithin-8x14"
+    "ayu-18-gothic",
+    "pxplus-toshibatxl2-8x16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -18142,11 +18512,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "px437-ibm-ps-55-re",
+    "kappa-20-bold",
     "fixed-10x20",
     "uw-ttyp0-18-bold",
-    "px437-dos-v-re-jpn19",
-    "pxplus-cordata-ppc-21",
-    "limes-20-bold"
+    "ayu-18-mincho",
+    "px437-dos-v-re-jpn19"
    ],
    "italic": false,
    "weight-class": "light",
@@ -18264,7 +18634,7 @@
     "cherry-11-r",
     "pxplus-hp-100lx-6x8",
     "cozette",
-    "px437-zenith-z-100"
+    "marumoji-14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -18318,12 +18688,12 @@
    "bytes": 38203,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "ayu-18-mincho",
     "px437-nec-apc3-8x16",
+    "kappa-20",
     "px437-sperrypc-8x16",
     "limes-14",
-    "sony-fixed-8x16",
-    "px437-olivettithin-8x14",
-    "shinonome-16"
+    "sony-fixed-8x16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -18377,12 +18747,12 @@
    "bytes": 45061,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "ayu-18-mincho",
     "px437-nec-apc3-8x16",
+    "kappa-20",
     "galmuri-14",
     "px437-olivettithin-8x14",
-    "uw-ttyp0-18",
-    "px437-sperrypc-8x16",
-    "fixed-9x15"
+    "uw-ttyp0-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -18438,10 +18808,10 @@
    "similar": [
     "sony-fixed-12x24",
     "shinonome-16",
+    "kappa-20",
+    "ayu-20-gothic",
     "pxplus-toshibatxl2-8x16",
-    "px437-dos-v-re-prc16",
-    "px437-sperrypc-8x16",
-    "galmuri-11"
+    "px437-dos-v-re-prc16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -18498,9 +18868,9 @@
     "sony-fixed-12x24",
     "limes-32-bold",
     "px437-ibm-ps-55-re",
-    "spleen-16x32",
-    "galmuri-14",
-    "px437-dos-v-re-prc19"
+    "ayu-20-gothic",
+    "kappa-20",
+    "spleen-16x32"
    ],
    "italic": false,
    "weight-class": "light",
@@ -20207,11 +20577,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "px437-dos-v-re-ank30",
+    "kappa-20",
     "px437-dos-v-re-jpn30",
     "fixed-10x20",
-    "limes-32",
-    "galmuri-14",
-    "pxplus-cordata-ppc-21"
+    "ayu-20-gothic",
+    "limes-32"
    ],
    "italic": false,
    "weight-class": "light",
@@ -21097,8 +21467,8 @@
     "clean-6x10",
     "cherry-11-r",
     "departure-mono",
-    "leggie-12",
-    "px437-dos-v-re-jpn12"
+    "marumoji-14",
+    "leggie-12"
    ],
    "italic": false,
    "weight-class": "light",
@@ -21156,8 +21526,8 @@
     "cherry-11-r",
     "cozette",
     "clean-7x14",
-    "leggie-12",
-    "pixel-operator-16"
+    "marumoji-14",
+    "leggie-12"
    ],
    "italic": false,
    "weight-class": "light",
@@ -26346,11 +26716,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "cherry-13-r",
+    "marumoji-14",
     "px437-dos-v-re-jpn12",
     "clean-6x13",
     "px437-mbytepc230-mono",
-    "px437-paradise132-7x9",
-    "departure-mono"
+    "px437-paradise132-7x9"
    ],
    "italic": false,
    "weight-class": "light",
@@ -28677,7 +29047,7 @@
     "sony-fixed-8x16",
     "uw-ttyp0-18",
     "shinonome-16",
-    "px437-apricotxenc"
+    "ayu-18-gothic"
    ],
    "italic": false,
    "weight-class": "light",
@@ -29508,7 +29878,7 @@
     "leggie-12b",
     "clean-8x13-bold",
     "mplus-bitmap-sans-12-bold",
-    "pxplus-rainbow100-re-66"
+    "kappa-20-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -29566,10 +29936,10 @@
    "similar": [
     "sony-fixed-8x16",
     "px437-sperrypc-8x16",
+    "ayu-20-gothic",
+    "kappa-20",
     "px437-apricotxenc",
-    "fixed-9x15",
-    "uw-ttyp0-18",
-    "galmuri-11"
+    "fixed-9x15"
    ],
    "italic": false,
    "weight-class": "light",
@@ -29628,10 +29998,10 @@
    "similar": [
     "fixed-9x15b",
     "pxplus-rainbow100-re-132",
+    "kappa-20-bold",
     "sony-fixed-8x16",
     "mplus-bitmap-sans-12-bold",
-    "px437-dos-v-re-jpn24",
-    "galmuri-mono-11"
+    "px437-dos-v-re-jpn24"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -29985,11 +30355,11 @@
    "bytes": 60148,
    "similar": [
     "px437-dos-v-re-jpn24",
+    "kappa-20",
     "shinonome-16",
     "pxplus-toshibatxl2-8x16",
-    "uw-ttyp0-18",
-    "galmuri-14",
-    "limes-20"
+    "ayu-20-gothic",
+    "uw-ttyp0-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -30044,11 +30414,11 @@
    "bytes": 50009,
    "similar": [
     "px437-dos-v-re-jpn24",
+    "kappa-20",
     "shinonome-16",
     "pxplus-toshibatxl2-8x16",
-    "uw-ttyp0-18",
-    "galmuri-14",
-    "limes-20"
+    "ayu-20-gothic",
+    "uw-ttyp0-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -30104,9 +30474,9 @@
     "shinonome-16",
     "pxplus-toshibatxl2-8x16",
     "px437-sperrypc-8x16",
-    "fixed-9x15",
-    "limes-14",
-    "uw-ttyp0-18"
+    "kappa-20",
+    "ayu-18-mincho",
+    "fixed-9x15"
    ],
    "italic": false,
    "weight-class": "light",
@@ -30163,9 +30533,9 @@
     "shinonome-16",
     "pxplus-toshibatxl2-8x16",
     "px437-sperrypc-8x16",
-    "fixed-9x15",
-    "limes-14",
-    "uw-ttyp0-18"
+    "kappa-20",
+    "ayu-18-mincho",
+    "fixed-9x15"
    ],
    "italic": false,
    "weight-class": "light",
@@ -30289,7 +30659,7 @@
     "leggie-24",
     "galmuri-14",
     "px437-dos-v-re-jpn30",
-    "uw-ttyp0-18"
+    "ayu-20-gothic"
    ],
    "italic": false,
    "weight-class": "light",
@@ -31717,7 +32087,7 @@
     "limes-16",
     "clean-8x16",
     "fixed-9x15",
-    "gohufont-14"
+    "ayu-18-gothic"
    ],
    "italic": false,
    "weight-class": "light",
@@ -31915,11 +32285,11 @@
    "bytes": 608654,
    "similar": [
     "fixed-9x15",
+    "ayu-18-gothic",
     "limes-20",
     "px437-dos-v-re-prc19",
     "px437-olivettithin-8x14",
-    "galmuri-14",
-    "unifont"
+    "galmuri-14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -31984,10 +32354,10 @@
    "similar": [
     "fixed-9x18b",
     "clean-9x15-bold",
+    "kappa-20-bold",
     "px437-le-model-d-mono",
     "px437-acm-vga-9x14",
-    "limes-20-bold",
-    "pixel-operator-16-bold"
+    "limes-20-bold"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -32054,7 +32424,7 @@
     "fixed-9x18",
     "fairfax-italic",
     "limes-20",
-    "px437-olivettithin-8x14"
+    "ayu-18-gothic"
    ],
    "italic": true,
    "weight-class": "light",

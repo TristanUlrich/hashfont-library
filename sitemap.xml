@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://tristanulrich.github.io/hashfont-library/</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://tristanulrich.github.io/hashfont-library/c/japanese/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://tristanulrich.github.io/hashfont-library/c/chinese/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/c/japanese/</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/c/chinese/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/korean/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/arabic/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/hebrew/</loc><lastmod>2026-12-14</lastmod></url>
@@ -23,8 +23,8 @@
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/title-screens/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/code-and-terminals/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/all-of-europe/</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://tristanulrich.github.io/hashfont-library/c/japanese-for-games/</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://tristanulrich.github.io/hashfont-library/c/chinese-for-games/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/c/japanese-for-games/</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/c/chinese-for-games/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/korean-for-games/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/old-pc-text-mode/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/c/tiny-6-pixels/</loc><lastmod>2026-12-02</lastmod></url>
@@ -32,6 +32,7 @@
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/3x3-mono/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/abacus-11/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/ark-pixel/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/f/ayu/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/baekmuk-batang/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/baekmuk-dotum/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/baekmuk-gulim/</loc><lastmod>2026-12-02</lastmod></url>
@@ -66,6 +67,7 @@
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/k12x8/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/k6x8/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/k8x12/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/f/kappa-20/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/kenney-blocks/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/kenney-high/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/kenney-mini/</loc><lastmod>2026-12-14</lastmod></url>
@@ -77,6 +79,7 @@
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/limes/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/m-bitmap/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/maruminya/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://tristanulrich.github.io/hashfont-library/f/marumoji/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/matrix/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/matrixtype-display/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://tristanulrich.github.io/hashfont-library/f/micro-5/</loc><lastmod>2026-12-01</lastmod></url>

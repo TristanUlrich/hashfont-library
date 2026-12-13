@@ -13,15 +13,15 @@ Chinese, Korean and dozens of other scripts.
 <img src="docs/library.png" alt="The library in hashfont, in grid view: each family's name drawn in its own font, filters by style, height, writing system, weight and width" width="100%">
 
 <!-- stats -->
-**533 fonts in 192 families, 1,342,430 glyphs**, from 4 to 64 pixels tall.
+**539 fonts in 195 families, 1,384,898 glyphs**, from 4 to 64 pixels tall.
 
 | License | Fonts |
 |---|---|
 | CC-BY-SA-4.0 | 221 |
 | OFL-1.1 | 96 |
 | CC0-1.0 | 49 |
-| HPND | 35 |
-| Public domain | 35 |
+| Public domain | 40 |
+| HPND | 36 |
 | MIT | 22 |
 | CC-BY-4.0 | 12 |
 | TTYP0 | 12 |
@@ -35,7 +35,7 @@ Chinese, Korean and dozens of other scripts.
 | ISAS license | 3 |
 | LicenseRef-Misaki | 3 |
 
-Writing systems (families): Latin 192, Greek 63, Cyrillic 63, Latin Extended 56, Box drawing 33, Hebrew 32, Japanese kana 27, Chinese characters 23, Braille 20, Korean 12, Armenian 10, Georgian 8, Arabic 7, Thai 6, Devanagari 3.
+Writing systems (families): Latin 195, Greek 66, Cyrillic 66, Latin Extended 56, Box drawing 33, Hebrew 32, Japanese kana 30, Chinese characters 26, Braille 20, Korean 12, Armenian 10, Georgian 8, Arabic 7, Thai 6, Devanagari 3.
 <!-- /stats -->
 
 ## Use a font
@@ -95,13 +95,13 @@ commercial use"), read it, change a few glyphs in the text and check the result 
 <!-- catalogue -->
 Click a specimen to open the font's page in hashfont.
 
-[Terminal and code](#terminal-and-code-22-families) · [Game, display and interface](#game-display-and-interface-31-families) · [Blackletter](#blackletter-2-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-31-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
+[Terminal and code](#terminal-and-code-22-families) · [Game, display and interface](#game-display-and-interface-31-families) · [Blackletter](#blackletter-2-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-34-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
 
 ### Terminal and code (22 families)
 
 #### 3x3 Mono
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/3x3-mono"><img src="specimens/3x3-mono.png" alt="3x3 Mono, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/3x3-mono"><img src="specimens/3x3-mono.png" alt="3x3 Mono, specimen" width="742"></a>
 
 GGBotNet · CC0-1.0 · 4 px · 276 glyphs · Greek<br>
 [3x3 Mono](fonts/3x3-mono/)
@@ -164,7 +164,7 @@ Hugo Chargois · WTFPL · 4 styles, 11 to 14 px · 189 glyphs<br>
 
 #### Kenney Mini
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/kenney-mini"><img src="specimens/kenney-mini.png" alt="Kenney Mini, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/kenney-mini"><img src="specimens/kenney-mini.png" alt="Kenney Mini, specimen" width="754"></a>
 
 Kenney · CC0-1.0 · 3 styles, 10 px · 208 glyphs<br>
 [Regular](fonts/kenney-mini/) · [Square](fonts/kenney-mini-square/) · [Square Mono](fonts/kenney-mini-square-mono/)
@@ -257,14 +257,14 @@ Peter Hull · OFL-1.1 · 32 px · 564 glyphs<br>
 
 #### Bitrimus
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/bitrimus"><img src="specimens/bitrimus.png" alt="Bitrimus, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/bitrimus"><img src="specimens/bitrimus.png" alt="Bitrimus, specimen" width="724"></a>
 
 GGBotNet · CC0-1.0 · 13 px · 328 glyphs<br>
 [Bitrimus](fonts/bitrimus/)
 
 #### Blaec
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/blaec"><img src="specimens/blaec.png" alt="Blaec, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/blaec"><img src="specimens/blaec.png" alt="Blaec, specimen" width="882"></a>
 
 GGBotNet · CC0-1.0 · 16 px · 828 glyphs · Greek, Cyrillic<br>
 [Blaec](fonts/blaec/)
@@ -285,21 +285,21 @@ Tristan Ulrich · OFL-1.1 · 2 styles, 13 px · 170 glyphs<br>
 
 #### DarkByte
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/darkbyte"><img src="specimens/darkbyte.png" alt="DarkByte, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/darkbyte"><img src="specimens/darkbyte.png" alt="DarkByte, specimen" width="908"></a>
 
 GGBotNet · CC0-1.0 · 14 px · 250 glyphs<br>
 [DarkByte](fonts/darkbyte/)
 
 #### Delta Block
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/delta-block"><img src="specimens/delta-block.png" alt="Delta Block, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/delta-block"><img src="specimens/delta-block.png" alt="Delta Block, specimen" width="509"></a>
 
 GGBotNet · CC0-1.0 · 28 px · 526 glyphs · Cyrillic<br>
 [Delta Block](fonts/delta-block/)
 
 #### Home Video
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/home-video"><img src="specimens/home-video.png" alt="Home Video, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/home-video"><img src="specimens/home-video.png" alt="Home Video, specimen" width="718"></a>
 
 GGBotNet · CC0-1.0 · 18 px · 1,135 glyphs · Greek, Cyrillic<br>
 [Home Video](fonts/home-video/)
@@ -313,28 +313,28 @@ Sarah Cadigan-Fried · OFL-1.1 · 4 styles, 20 to 43 px · 330 glyphs<br>
 
 #### Kenney Blocks
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/kenney-blocks"><img src="specimens/kenney-blocks.png" alt="Kenney Blocks, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/kenney-blocks"><img src="specimens/kenney-blocks.png" alt="Kenney Blocks, specimen" width="745"></a>
 
 Kenney · CC0-1.0 · 12 px · 208 glyphs<br>
 [Kenney Blocks](fonts/kenney-blocks/)
 
 #### Kenney High
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/kenney-high"><img src="specimens/kenney-high.png" alt="Kenney High, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/kenney-high"><img src="specimens/kenney-high.png" alt="Kenney High, specimen" width="525"></a>
 
 Kenney · CC0-1.0 · 2 styles, 14 px · 208 glyphs<br>
 [Regular](fonts/kenney-high/) · [Square](fonts/kenney-high-square/)
 
 #### Kenney Pixel
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/kenney-pixel"><img src="specimens/kenney-pixel.png" alt="Kenney Pixel, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/kenney-pixel"><img src="specimens/kenney-pixel.png" alt="Kenney Pixel, specimen" width="703"></a>
 
 Kenney · CC0-1.0 · 2 styles, 12 px · 208 glyphs<br>
 [Regular](fonts/kenney-pixel/) · [Square](fonts/kenney-pixel-square/)
 
 #### Kenney Rocket
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/kenney-rocket"><img src="specimens/kenney-rocket.png" alt="Kenney Rocket, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/kenney-rocket"><img src="specimens/kenney-rocket.png" alt="Kenney Rocket, specimen" width="768"></a>
 
 Kenney · CC0-1.0 · 2 styles, 10 px · 208 glyphs<br>
 [Regular](fonts/kenney-rocket/) · [Square](fonts/kenney-rocket-square/)
@@ -348,7 +348,7 @@ Trip5 · MIT · 10 styles, 6 to 8 px · 726 glyphs · Cyrillic, Greek<br>
 
 #### MatrixType Display
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/matrixtype-display-bold"><img src="specimens/matrixtype-display.png" alt="MatrixType Display, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/matrixtype-display-bold"><img src="specimens/matrixtype-display.png" alt="MatrixType Display, specimen" width="829"></a>
 
 GGBotNet · CC0-1.0 · 9 px · 279 glyphs · Arabic<br>
 [MatrixType Display Bold](fonts/matrixtype-display-bold/)
@@ -397,35 +397,35 @@ Jayvee Enaguas · CC0-1.0 · 9 styles, 8 to 17 px · 237 glyphs<br>
 
 #### Pixelated Elegance
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/pixelated-elegance"><img src="specimens/pixelated-elegance.png" alt="Pixelated Elegance, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/pixelated-elegance"><img src="specimens/pixelated-elegance.png" alt="Pixelated Elegance, specimen" width="868"></a>
 
 GGBotNet · CC0-1.0 · 8 px · 267 glyphs · Hebrew<br>
 [Pixelated Elegance](fonts/pixelated-elegance/)
 
 #### Pixelzone
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/pixelzone"><img src="specimens/pixelzone.png" alt="Pixelzone, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/pixelzone"><img src="specimens/pixelzone.png" alt="Pixelzone, specimen" width="385"></a>
 
 GGBotNet · CC0-1.0 · 15 px · 1,354 glyphs · Greek, Cyrillic, Hebrew, Armenian, Georgian<br>
 [Pixelzone](fonts/pixelzone/)
 
 #### Pixtile
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/pixtile"><img src="specimens/pixtile.png" alt="Pixtile, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/pixtile"><img src="specimens/pixtile.png" alt="Pixtile, specimen" width="801"></a>
 
 GGBotNet · CC0-1.0 · 8 px · 370 glyphs<br>
 [Pixtile](fonts/pixtile/)
 
 #### Public Pixel
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/public-pixel"><img src="specimens/public-pixel.png" alt="Public Pixel, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/public-pixel"><img src="specimens/public-pixel.png" alt="Public Pixel, specimen" width="892"></a>
 
 GGBotNet · CC0-1.0 · 8 px · 1,284 glyphs · Greek, Cyrillic, Hebrew<br>
 [Public Pixel](fonts/public-pixel/)
 
 #### Raster Forge
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/raster-forge"><img src="specimens/raster-forge.png" alt="Raster Forge, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/raster-forge"><img src="specimens/raster-forge.png" alt="Raster Forge, specimen" width="835"></a>
 
 GGBotNet · CC0-1.0 · 7 px · 255 glyphs<br>
 [Raster Forge](fonts/raster-forge/)
@@ -453,21 +453,21 @@ Mohammad Darvishi · OFL-1.1 · 20 px · 385 glyphs · Arabic<br>
 
 #### Vaticanus
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/vaticanus"><img src="specimens/vaticanus.png" alt="Vaticanus, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/vaticanus"><img src="specimens/vaticanus.png" alt="Vaticanus, specimen" width="700"></a>
 
 GGBotNet · CC0-1.0 · 8 px · 133 glyphs<br>
 [Vaticanus](fonts/vaticanus/)
 
 #### Vyaz Pixel
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/vyaz-pixel"><img src="specimens/vyaz-pixel.png" alt="Vyaz Pixel, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/vyaz-pixel"><img src="specimens/vyaz-pixel.png" alt="Vyaz Pixel, specimen" width="395"></a>
 
 GGBotNet · CC0-1.0 · 12 px · 472 glyphs · Cyrillic<br>
 [Vyaz Pixel](fonts/vyaz-pixel/)
 
 #### Y224
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/y224"><img src="specimens/y224.png" alt="Y224, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/y224"><img src="specimens/y224.png" alt="Y224, specimen" width="877"></a>
 
 GGBotNet · CC0-1.0 · 10 px · 351 glyphs · Cyrillic<br>
 [Y224](fonts/y224/)
@@ -488,7 +488,7 @@ Sarah Cadigan-Fried · OFL-1.1 · 2 styles, 21 to 43 px · 329 glyphs<br>
 Sarah Cadigan-Fried · OFL-1.1 · 17 px · 329 glyphs<br>
 [Jacquarda Bastarda 9](fonts/jacquarda-bastarda-9/)
 
-### Japanese, Chinese and Korean (31 families)
+### Japanese, Chinese and Korean (34 families)
 
 #### Abacus 11
 
@@ -503,6 +503,13 @@ ACh-K · OFL-1.1 · 15 px · 10,194 glyphs · Greek, Cyrillic, Japanese kana, Ch
 
 TakWolf · OFL-1.1 · 4 styles, 10 to 16 px · 24,167 glyphs · Japanese kana, Chinese characters, Box drawing, Braille, Greek, Cyrillic<br>
 [10 px](fonts/ark-pixel-10/) · [12 px](fonts/ark-pixel-12/) · [10 px Proportional](fonts/ark-pixel-10-proportional/) · [12 px Proportional](fonts/ark-pixel-12-proportional/)
+
+#### Ayu
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/ayu-18-gothic"><img src="specimens/ayu.png" alt="Ayu, specimen" width="800"></a>
+
+Chisato Yamauchi · Public domain · 3 styles, 18 to 20 px · 7,120 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters<br>
+[18 Gothic](fonts/ayu-18-gothic/) · [18 Mincho](fonts/ayu-18-mincho/) · [20 Gothic](fonts/ayu-20-gothic/)
 
 #### Baekmuk Batang
 
@@ -616,6 +623,13 @@ Num Kadoma · Kadoma license · 2 styles, 8 px · 7,094 glyphs · Greek, Cyrilli
 Num Kadoma · Kadoma license · 3 styles, 12 px · 7,168 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
 [Regular](fonts/k8x12/) · [L](fonts/k8x12l/) · [S](fonts/k8x12s/)
 
+#### Kappa 20
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/kappa-20"><img src="specimens/kappa-20.png" alt="Kappa 20, specimen" width="800"></a>
+
+KANOU Hiroki · Public domain · 2 styles, 20 px · 7,036 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters<br>
+[Mincho](fonts/kappa-20/) · [Mincho Bold](fonts/kappa-20-bold/)
+
 #### Kiosk
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/kiosk-7x7"><img src="specimens/kiosk.png" alt="Kiosk, specimen" width="608"></a>
@@ -636,6 +650,13 @@ Coji Morishita (M+ FONTS PROJECT) · M+ License · 11 styles, 10 to 14 px · 7,0
 
 hicc · OFL-1.1 · 12 px · 7,437 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters<br>
 [MaruMinya 12](fonts/maruminya-12/)
+
+#### Marumoji
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/marumoji-14"><img src="specimens/marumoji.png" alt="Marumoji, specimen" width="800"></a>
+
+K. Odajima and K. Shirakami · HPND · 14 px · 7,036 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters<br>
+[Marumoji 14](fonts/marumoji-14/)
 
 #### Misaki
 
@@ -1533,6 +1554,7 @@ To every author whose work is here:
 - **balt-dev**: Bytesized
 - **Benjamin Pang**: Eldur
 - **Brian Swetland and Robey Pointer**: Tom Thumb
+- **Chisato Yamauchi**: Ayu
 - **Cody "CodeMan38" Boisclair**: Coin Slot
 - **Coji Morishita (M+ FONTS PROJECT)**: M+ Bitmap
 - **Computing Research Labs, New Mexico State University**: Newspaper Arabic
@@ -1551,6 +1573,8 @@ To every author whose work is here:
 - **Jason Kottke**: Silkscreen
 - **Jayvee Enaguas**: Pixel Operator, Pixel Operator Mono
 - **Joseph White (zep), Lexaloffle Games**: PICO-8
+- **K. Odajima and K. Shirakami**: Marumoji
+- **KANOU Hiroki**: Kappa 20
 - **Kenney**: Kenney Blocks, Kenney High, Kenney Mini, Kenney Pixel, Kenney Rocket
 - **Kim Jeong-Hwan**: Baekmuk Batang, Baekmuk Dotum, Baekmuk Gulim, Baekmuk Headline
 - **Lee Minseo**: Galmuri

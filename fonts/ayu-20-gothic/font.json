@@ -1,0 +1,18 @@
+{
+  "name": "Ayu 20 Gothic",
+  "author": "Chisato Yamauchi",
+  "license": "Public domain",
+  "commercial": true,
+  "attribution": "Ayu 20 Gothic by Chisato Yamauchi, public domain",
+  "source": "https://tracker.debian.org/pkg/xfonts-ayu",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-14",
+  "tags": [
+    "cjk",
+    "monospace"
+  ],
+  "added": "2026-12-14",
+  "family": "Ayu",
+  "variant": "20 Gothic"
+}

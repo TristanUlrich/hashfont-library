@@ -1,0 +1,18 @@
+{
+  "name": "Marumoji 14",
+  "author": "K. Odajima and K. Shirakami",
+  "license": "HPND",
+  "commercial": true,
+  "attribution": "Marumoji 14 by K. Odajima and K. Shirakami, HPND",
+  "source": "https://tracker.debian.org/pkg/xfonts-marumoji",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-14",
+  "tags": [
+    "cjk",
+    "monospace"
+  ],
+  "added": "2026-12-14",
+  "family": "Marumoji",
+  "variant": "14"
+}
