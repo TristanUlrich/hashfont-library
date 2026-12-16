@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Draw a font in hashfont
+    url: https://tristanulrich.github.io/hashfont/app/
+    about: The editor, in the browser. Export the .txt, then come back to submit it.

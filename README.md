@@ -7,7 +7,7 @@ fonts, game and display fonts, blackletter, the fonts of old PCs, and fonts for 
 Chinese, Korean and dozens of other scripts.
 
 **[Browse the library](https://tristanulrich.github.io/hashfont/app/#library)** · [Website](https://tristanulrich.github.io/hashfont-library/) · [Downloads](https://github.com/TristanUlrich/hashfont-library/releases/tag/fonts) ·
-[Catalogue](#catalogue) · [Add your font](#add-your-font) ·
+[Catalogue](#catalogue) · [Made by the community](#made-by-the-community) · [Add your font](#add-your-font) ·
 [For scripts and AI agents](#for-scripts-and-ai-agents) · [Licenses](#licenses)
 
 <img src="docs/library.png" alt="The library in hashfont, in grid view: each family's name drawn in its own font, filters by style, height, writing system, weight and width" width="100%">
@@ -89,6 +89,11 @@ wide), `slant` and `italic`, and `similar` (the six closest fonts of other famil
 An agent can pick a font that fits a brief ("a 7 px monospace with Cyrillic, free for
 commercial use"), read it, change a few glyphs in the text and check the result with
 `hashfont check --json`.
+
+## Made by the community
+
+<!-- community -->
+<!-- /community -->
 
 ## Catalogue
 
@@ -1778,12 +1783,20 @@ its light copy in `previews/`, keeps the license in the font's own folder.
 
 ## Add your font
 
+Drew a pixel font? Export the `.txt` from hashfont and
+[submit it in an issue](https://github.com/TristanUlrich/hashfont-library/issues/new?template=submit-your-font.yml),
+no git needed. It is checked, added with your name, and listed under
+[Made by the community](#made-by-the-community).
+
+By pull request:
+
 1. Draw it in [hashfont](https://tristanulrich.github.io/hashfont/app/), or convert it:
    `hashfont import myfont.bdf -o myfont.txt` (BDF and YAFF), or
    `python3 tools/ttf2hashfont.py myfont.ttf myfont.txt` for a TTF drawn on a pixel grid.
 2. Add a folder `fonts/<slug>/` with the `.txt`, a `font.json` like the others and the
    `LICENSE.txt`. The license must allow redistribution and modification.
-3. Open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for the details.
+3. Run `node tools/check-submission.mjs path/to/hashfont fonts/<slug>`, then open a pull
+   request. See [CONTRIBUTING.md](CONTRIBUTING.md) for the details.
 
 If you are not the author, link the official source in `font.json` and keep the original
 license file. Found a problem with a font or its license?

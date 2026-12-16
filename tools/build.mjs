@@ -159,6 +159,12 @@ const auteurs = new Map();
 for (const [nom, vs] of parFam) { const a = vs[0].author.replace(/ \(int10h\.org\)$/, ''); if (!auteurs.has(a)) auteurs.set(a, []); auteurs.get(a).push(nom); }
 const merci = [...auteurs].sort((x, y) => x[0].localeCompare(y[0])).map(([a, fs]) => `- **${a}**: ${fs.length > 6 ? `${fs.length} families` : fs.join(', ')}`).join('\n');
 r2 = remplacer(r2, 'thanks', merci);
+// made by the community: the fonts whose author sent them here ("community": true in font.json),
+// newest first, each with its specimen and its author's GitHub page
+const communaute = [...parFam].filter(([, vs]) => vs.some((f) => f.community)).sort((a, b) => (b[1][0].added || '').localeCompare(a[1][0].added || ''));
+r2 = remplacer(r2, 'community', communaute.length
+  ? `Fonts drawn by the people who sent them, newest first.\n\n${communaute.map(([nom, vs]) => blocFam([nom, vs]).replace(/^(.*?) · /m, (m0, a) => (vs[0].github ? `[${a}](https://github.com/${vs[0].github}) · ` : m0))).join('\n')}`
+  : 'None yet. Draw one in hashfont and [submit it](#add-your-font): it will be listed here, with your name.');
 if (r2 !== readme) await writeFile(join(racine, 'README.md'), r2);
 console.log(`${polices.length} fonts in ${familles} families, ${glyphes} glyphs, ${erreurs} errors`);
 process.exit(erreurs ? 1 : 0);

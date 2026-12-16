@@ -1,0 +1,66 @@
+name: Submit a font you made
+description: Add a pixel font you drew to the library, without git. Attach the .txt and we add it for you.
+title: "Font: "
+labels: ["new font", "community"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Draw your font in [hashfont](https://tristanulrich.github.io/hashfont/app/), then File, Export, Download .txt.
+        We run the same check as for a pull request, add the font, and credit you on its page.
+        Already at ease with git? A pull request is faster: see [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md).
+  - type: input
+    id: name
+    attributes:
+      label: Font name
+      description: It must not be the name of a font already in the library.
+      placeholder: Marmalade 9
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Your name, as it should appear on the font's page
+      placeholder: Jane Doe
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: License
+      description: Everyone will be able to use, change and share the font, commercial use included. OFL-1.1 is the usual choice for fonts; CC0-1.0 lets people use it without naming you.
+      options:
+        - OFL-1.1
+        - CC0-1.0
+        - CC-BY-4.0
+        - MIT
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: The font
+      description: Drag the .txt file here. Under about 60 KB you can also paste its text.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Your page (optional)
+      description: A website, itch.io page or GitHub profile. It is linked from the font's page.
+      placeholder: https://
+  - type: input
+    id: tags
+    attributes:
+      label: What is it for? (optional)
+      description: "A few words among: game, display, terminal, monospace, small, retro, ui, caps, handwriting, serif."
+      placeholder: game, small
+  - type: checkboxes
+    id: promises
+    attributes:
+      label: Before you send
+      options:
+        - label: I drew this font myself, or it is based on a font whose license allows it and I say which one above.
+          required: true
+        - label: I agree to publish it under the license chosen above, for good.
+          required: true

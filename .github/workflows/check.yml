@@ -41,6 +41,16 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 20
+      # each new font folder (its font.json is added): three files, font.json complete, a free license
+      # with its full text, hashfont check without errors, no copy of a font already here. A fix to
+      # a font already in the library goes through the build below, like every font.
+      - name: Check the submitted fonts
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          dirs=$(git diff --name-only --diff-filter=A "$BASE" HEAD | perl -ne 'print "fonts/$1\n" if m{^fonts/([a-z0-9-]+)/font\.json$}')
+          if [ -n "$dirs" ]; then node tools/check-submission.mjs .hashfont $dirs; fi
       - name: Check every font and rebuild the index
         run: node tools/build.mjs .hashfont
       # on the main branch, the index that is served must be the one the tools rebuild
