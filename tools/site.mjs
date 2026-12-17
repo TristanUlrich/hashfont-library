@@ -340,7 +340,7 @@ const accueil = `<h1>Free pixel fonts</h1>
 <div class="fams">${familles.map((F) => carte(F, '')).join('\n')}</div>`;
 await writeFile(join(racine, 'index.html'), page({ titre: 'Free pixel fonts: 488 bitmap fonts for games, terminals and every script · hashfont library'.replace('488', index.count),
   description: `${index.count} free pixel fonts in ${familles.length} families: terminal, game, old PC (DOS, VGA), blackletter, Japanese, Chinese, Korean and Arabic bitmap fonts. Download TTF, WOFF2, BDF, each with its license.`,
-  chemin: '', image: `${SITE}docs/library.png`, corps: accueil,
+  chemin: '', image: `${SITE}docs/social.png`, corps: accueil,
   jsonld: [{ '@type': 'Dataset', '@id': `${SITE}#library`, name: 'hashfont library: free pixel fonts', description: `${index.count} free pixel fonts in ${familles.length} families with their licenses, measured metrics and look-alikes.`,
     url: SITE, sameAs: REPO, creator: { '@type': 'Person', name: 'Tristan Ulrich', url: 'https://github.com/TristanUlrich' }, license: 'https://opensource.org/license/mit',
     keywords: ['pixel font', 'bitmap font', 'free font', 'BDF', 'TTF', 'WOFF2', 'monospace', 'CJK'], dateModified: index.updated, isAccessibleForFree: true,
