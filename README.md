@@ -93,6 +93,7 @@ commercial use"), read it, change a few glyphs in the text and check the result 
 ## Made by the community
 
 <!-- community -->
+None yet. Draw one in hashfont and [submit it](#add-your-font): it will be listed here, with your name.
 <!-- /community -->
 
 ## Catalogue
@@ -204,49 +205,49 @@ Vinícius Menézio · CC0-1.0 · 13 px · 105 glyphs<br>
 
 #### Not Jam Mono Casual 10
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-casual-10"><img src="specimens/not-jam-mono-casual-10.png" alt="Not Jam Mono Casual 10, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-casual-10"><img src="specimens/not-jam-mono-casual-10.png" alt="Not Jam Mono Casual 10, specimen" width="864"></a>
 
 Not Jam · CC0-1.0 · 10 px · 125 glyphs<br>
 [Not Jam Mono Casual 10](fonts/not-jam-mono-casual-10/)
 
 #### Not Jam Mono Clean
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-clean-8"><img src="specimens/not-jam-mono-clean.png" alt="Not Jam Mono Clean, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-clean-8"><img src="specimens/not-jam-mono-clean.png" alt="Not Jam Mono Clean, specimen" width="792"></a>
 
 Not Jam · CC0-1.0 · 2 styles, 8 to 13 px · 214 glyphs<br>
 [8](fonts/not-jam-mono-clean-8/) · [13](fonts/not-jam-mono-clean-13/)
 
 #### Not Jam Mono Crooked 8
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-crooked-8"><img src="specimens/not-jam-mono-crooked-8.png" alt="Not Jam Mono Crooked 8, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-crooked-8"><img src="specimens/not-jam-mono-crooked-8.png" alt="Not Jam Mono Crooked 8, specimen" width="892"></a>
 
 Not Jam · CC0-1.0 · 8 px · 736 glyphs · Cyrillic<br>
 [Not Jam Mono Crooked 8](fonts/not-jam-mono-crooked-8/)
 
 #### Not Jam Mono Manuscript 8
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-manuscript-8"><img src="specimens/not-jam-mono-manuscript-8.png" alt="Not Jam Mono Manuscript 8, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-manuscript-8"><img src="specimens/not-jam-mono-manuscript-8.png" alt="Not Jam Mono Manuscript 8, specimen" width="864"></a>
 
 Not Jam · CC0-1.0 · 8 px · 214 glyphs<br>
 [Not Jam Mono Manuscript 8](fonts/not-jam-mono-manuscript-8/)
 
 #### Not Jam Mono Old Peculiar 8
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-old-peculiar-8"><img src="specimens/not-jam-mono-old-peculiar-8.png" alt="Not Jam Mono Old Peculiar 8, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-old-peculiar-8"><img src="specimens/not-jam-mono-old-peculiar-8.png" alt="Not Jam Mono Old Peculiar 8, specimen" width="864"></a>
 
 Not Jam · CC0-1.0 · 8 px · 214 glyphs<br>
 [Not Jam Mono Old Peculiar 8](fonts/not-jam-mono-old-peculiar-8/)
 
 #### Not Jam Mono Prophet 8
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-prophet-8"><img src="specimens/not-jam-mono-prophet-8.png" alt="Not Jam Mono Prophet 8, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-mono-prophet-8"><img src="specimens/not-jam-mono-prophet-8.png" alt="Not Jam Mono Prophet 8, specimen" width="864"></a>
 
 Not Jam · CC0-1.0 · 8 px · 214 glyphs<br>
 [Not Jam Mono Prophet 8](fonts/not-jam-mono-prophet-8/)
 
 #### Not Jam Sci Mono 10
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-sci-mono-10"><img src="specimens/not-jam-sci-mono-10.png" alt="Not Jam Sci Mono 10, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-sci-mono-10"><img src="specimens/not-jam-sci-mono-10.png" alt="Not Jam Sci Mono 10, specimen" width="917"></a>
 
 Not Jam · CC0-1.0 · 10 px · 110 glyphs<br>
 [Not Jam Sci Mono 10](fonts/not-jam-sci-mono-10/)
@@ -339,7 +340,7 @@ GGBotNet · CC0-1.0 · 16 px · 828 glyphs · Greek, Cyrillic<br>
 
 #### Bore Blasters 16
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/bore-blasters-16"><img src="specimens/bore-blasters-16.png" alt="Bore Blasters 16, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/bore-blasters-16"><img src="specimens/bore-blasters-16.png" alt="Bore Blasters 16, specimen" width="884"></a>
 
 Not Jam · CC0-1.0 · 16 px · 125 glyphs<br>
 [Bore Blasters 16](fonts/bore-blasters-16/)
@@ -479,91 +480,91 @@ GGBotNet · OFL-1.1 · 15 px · 883 glyphs · Greek, Cyrillic · based on Cairop
 
 #### Not Jam Atomic 20
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-atomic-20"><img src="specimens/not-jam-atomic-20.png" alt="Not Jam Atomic 20, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-atomic-20"><img src="specimens/not-jam-atomic-20.png" alt="Not Jam Atomic 20, specimen" width="742"></a>
 
 Not Jam · CC0-1.0 · 20 px · 125 glyphs<br>
 [Not Jam Atomic 20](fonts/not-jam-atomic-20/)
 
 #### Not Jam Chunky Sans
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-chunky-sans-6"><img src="specimens/not-jam-chunky-sans.png" alt="Not Jam Chunky Sans, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-chunky-sans-6"><img src="specimens/not-jam-chunky-sans.png" alt="Not Jam Chunky Sans, specimen" width="902"></a>
 
 Not Jam · CC0-1.0 · 2 styles, 6 to 8 px · 127 glyphs<br>
 [6](fonts/not-jam-chunky-sans-6/) · [8](fonts/not-jam-chunky-sans-8/)
 
 #### Not Jam Faithless 9
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-faithless-9"><img src="specimens/not-jam-faithless-9.png" alt="Not Jam Faithless 9, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-faithless-9"><img src="specimens/not-jam-faithless-9.png" alt="Not Jam Faithless 9, specimen" width="857"></a>
 
 Not Jam · CC0-1.0 · 9 px · 103 glyphs<br>
 [Not Jam Faithless 9](fonts/not-jam-faithless-9/)
 
 #### Not Jam Giant UI 22
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-giant-ui-22"><img src="specimens/not-jam-giant-ui-22.png" alt="Not Jam Giant UI 22, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-giant-ui-22"><img src="specimens/not-jam-giant-ui-22.png" alt="Not Jam Giant UI 22, specimen" width="907"></a>
 
 Not Jam · CC0-1.0 · 22 px · 125 glyphs<br>
 [Not Jam Giant UI 22](fonts/not-jam-giant-ui-22/)
 
 #### Not Jam Glasgow 13
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-glasgow-13"><img src="specimens/not-jam-glasgow-13.png" alt="Not Jam Glasgow 13, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-glasgow-13"><img src="specimens/not-jam-glasgow-13.png" alt="Not Jam Glasgow 13, specimen" width="742"></a>
 
 Not Jam · CC0-1.0 · 13 px · 125 glyphs<br>
 [Not Jam Glasgow 13](fonts/not-jam-glasgow-13/)
 
 #### Not Jam Laika 11
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-laika-11"><img src="specimens/not-jam-laika-11.png" alt="Not Jam Laika 11, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-laika-11"><img src="specimens/not-jam-laika-11.png" alt="Not Jam Laika 11, specimen" width="832"></a>
 
 Not Jam · CC0-1.0 · 11 px · 125 glyphs<br>
 [Not Jam Laika 11](fonts/not-jam-laika-11/)
 
 #### Not Jam Novel 13
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-novel-13"><img src="specimens/not-jam-novel-13.png" alt="Not Jam Novel 13, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-novel-13"><img src="specimens/not-jam-novel-13.png" alt="Not Jam Novel 13, specimen" width="582"></a>
 
 Not Jam · CC0-1.0 · 13 px · 125 glyphs<br>
 [Not Jam Novel 13](fonts/not-jam-novel-13/)
 
 #### Not Jam Play 19
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-play-19"><img src="specimens/not-jam-play-19.png" alt="Not Jam Play 19, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-play-19"><img src="specimens/not-jam-play-19.png" alt="Not Jam Play 19, specimen" width="670"></a>
 
 Not Jam · CC0-1.0 · 19 px · 124 glyphs<br>
 [Not Jam Play 19](fonts/not-jam-play-19/)
 
 #### Not Jam Scrawl 9
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-scrawl-9"><img src="specimens/not-jam-scrawl-9.png" alt="Not Jam Scrawl 9, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-scrawl-9"><img src="specimens/not-jam-scrawl-9.png" alt="Not Jam Scrawl 9, specimen" width="857"></a>
 
 Not Jam · CC0-1.0 · 9 px · 113 glyphs<br>
 [Not Jam Scrawl 9](fonts/not-jam-scrawl-9/)
 
 #### Not Jam Serif
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-serif-11"><img src="specimens/not-jam-serif.png" alt="Not Jam Serif, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-serif-11"><img src="specimens/not-jam-serif.png" alt="Not Jam Serif, specimen" width="752"></a>
 
 Not Jam · CC0-1.0 · 2 styles, 11 to 12 px · 125 glyphs<br>
 [11](fonts/not-jam-serif-11/) · [12](fonts/not-jam-serif-12/)
 
 #### Not Jam Third Dimension 15
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-third-dimension-15"><img src="specimens/not-jam-third-dimension-15.png" alt="Not Jam Third Dimension 15, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-third-dimension-15"><img src="specimens/not-jam-third-dimension-15.png" alt="Not Jam Third Dimension 15, specimen" width="786"></a>
 
 Not Jam · CC0-1.0 · 15 px · 125 glyphs<br>
 [Not Jam Third Dimension 15](fonts/not-jam-third-dimension-15/)
 
 #### Not Jam UI 12
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-ui-12"><img src="specimens/not-jam-ui-12.png" alt="Not Jam UI 12, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-ui-12"><img src="specimens/not-jam-ui-12.png" alt="Not Jam UI 12, specimen" width="882"></a>
 
 Not Jam · CC0-1.0 · 12 px · 125 glyphs<br>
 [Not Jam UI 12](fonts/not-jam-ui-12/)
 
 #### Not Jam UI Condensed 16
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-ui-condensed-16"><img src="specimens/not-jam-ui-condensed-16.png" alt="Not Jam UI Condensed 16, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-ui-condensed-16"><img src="specimens/not-jam-ui-condensed-16.png" alt="Not Jam UI Condensed 16, specimen" width="767"></a>
 
 Not Jam · CC0-1.0 · 16 px · 125 glyphs<br>
 [Not Jam UI Condensed 16](fonts/not-jam-ui-condensed-16/)
@@ -661,7 +662,7 @@ Stefan Schmidt · OFL-1.1 · 9 px · 3,635 glyphs · Greek, Cyrillic, Armenian, 
 
 #### Undead Pixel Light 8
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/undead-pixel-light-8"><img src="specimens/undead-pixel-light-8.png" alt="Undead Pixel Light 8, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/undead-pixel-light-8"><img src="specimens/undead-pixel-light-8.png" alt="Undead Pixel Light 8, specimen" width="860"></a>
 
 Not Jam · CC0-1.0 · 8 px · 125 glyphs<br>
 [Undead Pixel Light 8](fonts/undead-pixel-light-8/)
@@ -719,7 +720,7 @@ Sarah Cadigan-Fried · OFL-1.1 · 17 px · 329 glyphs<br>
 
 #### Not Jam Blackletter 13
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-blackletter-13"><img src="specimens/not-jam-blackletter-13.png" alt="Not Jam Blackletter 13, specimen" width="800"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/not-jam-blackletter-13"><img src="specimens/not-jam-blackletter-13.png" alt="Not Jam Blackletter 13, specimen" width="816"></a>
 
 Not Jam · CC0-1.0 · 13 px · 120 glyphs<br>
 [Not Jam Blackletter 13](fonts/not-jam-blackletter-13/)

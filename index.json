@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-17",
  "count": 584,
  "families": 230,
  "glyphs": 1443628,
@@ -1723,7 +1723,7 @@
    },
    "file": "fonts/carreau/carreau.txt",
    "license_file": "fonts/carreau/LICENSE.txt",
-   "bytes": 12280,
+   "bytes": 12423,
    "similar": [
     "leggie-12b",
     "shinonome-14-bold",
@@ -1778,7 +1778,7 @@
    },
    "file": "fonts/carreau-light/carreau-light.txt",
    "license_file": "fonts/carreau-light/LICENSE.txt",
-   "bytes": 11123,
+   "bytes": 11240,
    "similar": [
     "nf-pixels",
     "ark-pixel-10",
