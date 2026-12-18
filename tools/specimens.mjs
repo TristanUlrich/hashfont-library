@@ -35,7 +35,10 @@ function capDe(p) { for (const c of 'HIE0') if (a(p, c)) { const r = grille(p, c
 function bloc(p, texte, cap, couleur, maxLignes) {
   const t = Math.max(1, Math.round(cap / capDe(p)));
   const rtl = /[֐-ࣿ]/.test(texte);
-  const lignes = couper(p, texte, Math.floor((MAX - 2 * MARGE) / t)).slice(0, maxLignes).map((l) => (rtl ? [...l].reverse().join('') : l));
+  const lmax = Math.floor((MAX - 2 * MARGE) / t);
+  // a word longer than the width (the digits, in a wide font) is not wrapped: cut it to fit rather than run off the image
+  const tenir = (l) => { let c = [...l]; while (c.length > 1 && poser(p, c.join('')).largeur > lmax) c.pop(); return c.join('').trimEnd(); };
+  const lignes = couper(p, texte, lmax).slice(0, maxLignes).map(tenir).map((l) => (rtl ? [...l].reverse().join('') : l));
   const larg = Math.max(...lignes.map((l) => poser(p, l).largeur)) * t;
   return { p, t, H: hauteur(p), lignes, larg, couleur };
 }
