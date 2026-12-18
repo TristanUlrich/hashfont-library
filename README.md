@@ -69,7 +69,9 @@ hashfont render fonts/jersey-10/jersey-10.txt "GAME OVER" -o title.png
 
 ## For scripts and AI agents
 
-Everything is text and JSON, served as static files:
+An agent connected to the [hashfont MCP server](https://github.com/TristanUlrich/hashfont/blob/main/docs/MCP.md) searches this library and starts from a font with two tools, `search_library` and `get_library_font`. Without it, everything is text and JSON.
+
+The files are static:
 
 | What | Where |
 |---|---|
