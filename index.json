@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18",
- "count": 584,
- "families": 230,
- "glyphs": 1443628,
+ "updated": "2026-12-21",
+ "count": 581,
+ "families": 229,
+ "glyphs": 1443139,
  "fonts": [
   {
    "slug": "3x3-mono",
@@ -1554,11 +1554,11 @@
    "bytes": 164427,
    "similar": [
     "mplus-bitmap-10-bold",
-    "tiny-rpg-badge",
     "raster-forge",
     "delta-block",
     "px437-cl-stingray-8x19-bold",
-    "curie-bold"
+    "curie-bold",
+    "px437-olivetti-m15"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -7487,11 +7487,11 @@
    "bytes": 3198201,
    "similar": [
     "kiosk-7x7",
-    "tiny-rpg-fine-fantasy",
     "tiny5",
     "retro-pixel-cute-mono",
     "pixel-ae",
-    "fairfax-hax"
+    "fairfax-hax",
+    "micro-5"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -10104,11 +10104,11 @@
    "bytes": 1940215,
    "similar": [
     "fusion-pixel-8-proportional",
-    "tiny-rpg-fine-fantasy",
     "retro-pixel-cute-mono",
     "fairfax-hax",
     "pixel-ae",
-    "micro-5"
+    "micro-5",
+    "px437-compis"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -23418,8 +23418,8 @@
     "px437-acm-vga-9x16",
     "pxplus-ibm-xga-ai-12x20",
     "not-jam-serif-11",
-    "tiny-rpg-badge",
-    "pxplus-cordata-ppc-400"
+    "pxplus-cordata-ppc-400",
+    "px437-apricot-mono"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -33348,186 +33348,13 @@
     "jersey-10",
     "retro-pixel-thick",
     "px437-ibm-pgc",
-    "tiny-rpg-badge",
     "kiosk-9x9-bold",
-    "fairfax-bold"
+    "fairfax-bold",
+    "limes-16-bold"
    ],
    "italic": false,
    "weight-class": "bold",
    "width-class": "wide"
-  },
-  {
-   "slug": "tiny-rpg-badge",
-   "name": "Tiny RPG Badge",
-   "author": "Gabriel 'tiopalada' Lima",
-   "license": "CC0-1.0",
-   "commercial": true,
-   "attribution": "Tiny RPG Badge by Gabriel 'tiopalada' Lima, CC0 1.0",
-   "source": "https://tiopalada.itch.io/tiny-rpg-font-kit-i",
-   "original_format": "TTF",
-   "reserved_font_name": false,
-   "converted": "2026-12-14",
-   "tags": [
-    "game",
-    "small",
-    "caps"
-   ],
-   "added": "2026-12-14",
-   "family": "Tiny RPG",
-   "variant": "Badge",
-   "scripts": [
-    "Latin"
-   ],
-   "stroke": 2,
-   "weight": 0.222,
-   "width": 0.85,
-   "slant": -0.01,
-   "x-ratio": 0.778,
-   "preview": "previews/tiny-rpg-badge.txt",
-   "height": 16,
-   "ascent": 12,
-   "descent": 4,
-   "cap-height": 9,
-   "x-height": 7,
-   "monospace": false,
-   "lowercase": true,
-   "glyphs": 163,
-   "coverage": {
-    "Basic Latin": 100,
-    "French": 95,
-    "German": 97,
-    "Spanish": 100,
-    "Portuguese": 100
-   },
-   "file": "fonts/tiny-rpg-badge/tiny-rpg-badge.txt",
-   "license_file": "fonts/tiny-rpg-badge/LICENSE.txt",
-   "bytes": 22631,
-   "similar": [
-    "thaleah-fat",
-    "px437-ibm-pgc",
-    "px437-cl-eagleiii-8x16",
-    "jersey-10",
-    "pixel-operator-16-bold",
-    "pixel-operator-mono-hb-16"
-   ],
-   "italic": false,
-   "weight-class": "bold",
-   "width-class": "normal"
-  },
-  {
-   "slug": "tiny-rpg-brilliant-strength",
-   "name": "Tiny RPG Brilliant Strength",
-   "author": "Gabriel 'tiopalada' Lima",
-   "license": "CC0-1.0",
-   "commercial": true,
-   "attribution": "Tiny RPG Brilliant Strength by Gabriel 'tiopalada' Lima, CC0 1.0",
-   "source": "https://tiopalada.itch.io/tiny-rpg-font-kit-i",
-   "original_format": "TTF",
-   "reserved_font_name": false,
-   "converted": "2026-12-14",
-   "tags": [
-    "game",
-    "display",
-    "bold"
-   ],
-   "added": "2026-12-14",
-   "family": "Tiny RPG",
-   "variant": "Brilliant Strength",
-   "scripts": [
-    "Latin"
-   ],
-   "stroke": 1,
-   "weight": 0.091,
-   "width": 0.68,
-   "slant": 0.214,
-   "x-ratio": 0.636,
-   "preview": "previews/tiny-rpg-brilliant-strength.txt",
-   "height": 16,
-   "ascent": 13,
-   "descent": 3,
-   "cap-height": 11,
-   "x-height": 7,
-   "monospace": false,
-   "lowercase": true,
-   "glyphs": 163,
-   "coverage": {
-    "Basic Latin": 100,
-    "French": 95,
-    "German": 97,
-    "Spanish": 100,
-    "Portuguese": 100
-   },
-   "file": "fonts/tiny-rpg-brilliant-strength/tiny-rpg-brilliant-strength.txt",
-   "license_file": "fonts/tiny-rpg-brilliant-strength/LICENSE.txt",
-   "bytes": 22429,
-   "similar": [
-    "uw-ttyp0-18-italic",
-    "leggie-18i",
-    "ayu-18-gothic",
-    "clean-6x12-italic",
-    "kappa-20",
-    "fixed-7x13o"
-   ],
-   "italic": true,
-   "weight-class": "light",
-   "width-class": "condensed"
-  },
-  {
-   "slug": "tiny-rpg-fine-fantasy",
-   "name": "Tiny RPG Fine Fantasy",
-   "author": "Gabriel 'tiopalada' Lima",
-   "license": "CC0-1.0",
-   "commercial": true,
-   "attribution": "Tiny RPG Fine Fantasy by Gabriel 'tiopalada' Lima, CC0 1.0",
-   "source": "https://tiopalada.itch.io/tiny-rpg-font-kit-i",
-   "original_format": "TTF",
-   "reserved_font_name": false,
-   "converted": "2026-12-14",
-   "tags": [
-    "game",
-    "small"
-   ],
-   "added": "2026-12-14",
-   "family": "Tiny RPG",
-   "variant": "Fine Fantasy",
-   "scripts": [
-    "Latin"
-   ],
-   "stroke": 1,
-   "weight": 0.125,
-   "width": 0.606,
-   "slant": 0,
-   "x-ratio": 0.75,
-   "preview": "previews/tiny-rpg-fine-fantasy.txt",
-   "height": 16,
-   "ascent": 12,
-   "descent": 4,
-   "cap-height": 8,
-   "x-height": 6,
-   "monospace": false,
-   "lowercase": true,
-   "glyphs": 163,
-   "coverage": {
-    "Basic Latin": 100,
-    "French": 95,
-    "German": 97,
-    "Spanish": 100,
-    "Portuguese": 100
-   },
-   "file": "fonts/tiny-rpg-fine-fantasy/tiny-rpg-fine-fantasy.txt",
-   "license_file": "fonts/tiny-rpg-fine-fantasy/LICENSE.txt",
-   "bytes": 16891,
-   "similar": [
-    "kiosk-7x7",
-    "fusion-pixel-8-proportional",
-    "px437-ibm-pgc",
-    "jersey-10",
-    "retro-pixel-thick",
-    "fairfax-hax"
-   ],
-   "italic": false,
-   "weight-class": "regular",
-   "width-class": "condensed"
   },
   {
    "slug": "tiny5",
@@ -35034,10 +34861,10 @@
    "similar": [
     "leggie-18i",
     "clean-6x12-italic",
-    "tiny-rpg-brilliant-strength",
     "fixed-9x18",
     "fairfax-italic",
-    "limes-20"
+    "limes-20",
+    "ayu-18-gothic"
    ],
    "italic": true,
    "weight-class": "light",

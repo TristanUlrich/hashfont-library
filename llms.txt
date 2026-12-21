@@ -1,6 +1,6 @@
 # hashfont library
 
-> 584 free pixel (bitmap) fonts in 230 families, each with its original license, author and source, measured metrics and downloads (TTF, WOFF2, BDF and the hashfont text source). Every font may be used in commercial products. Part of hashfont, an open source pixel font editor: https://tristanulrich.github.io/hashfont/
+> 581 free pixel (bitmap) fonts in 229 families, each with its original license, author and source, measured metrics and downloads (TTF, WOFF2, BDF and the hashfont text source). Every font may be used in commercial products. Part of hashfont, an open source pixel font editor: https://tristanulrich.github.io/hashfont/
 
 Each font is a plain text file where every glyph is a block of `#` (pixel on) and `.` (pixel off). The machine-readable index of every font (name, author, license, height, glyph count, scripts, coverage, weight, width, look-alikes, file paths) is https://tristanulrich.github.io/hashfont-library/index.json.
 
@@ -15,16 +15,16 @@ Each font is a plain text file where every glyph is a block of `#` (pixel on) an
 - [Free Cyrillic pixel fonts](https://tristanulrich.github.io/hashfont-library/c/cyrillic/): 73 families
 - [Free Greek pixel fonts](https://tristanulrich.github.io/hashfont-library/c/greek/): 72 families
 - [Free monospace pixel fonts](https://tristanulrich.github.io/hashfont-library/c/monospace/): 24 families
-- [Free pixel fonts for games](https://tristanulrich.github.io/hashfont-library/c/games/): 56 families
+- [Free pixel fonts for games](https://tristanulrich.github.io/hashfont-library/c/games/): 55 families
 - [Free old PC fonts: DOS, CGA, EGA and VGA bitmap fonts](https://tristanulrich.github.io/hashfont-library/c/old-pc/): 103 families
 - [Free small pixel fonts, 8 pixels tall or less](https://tristanulrich.github.io/hashfont-library/c/tiny/): 88 families
-- [Free bold pixel fonts](https://tristanulrich.github.io/hashfont-library/c/bold/): 114 families
-- [Free proportional pixel fonts](https://tristanulrich.github.io/hashfont-library/c/proportional/): 60 families
+- [Free bold pixel fonts](https://tristanulrich.github.io/hashfont-library/c/bold/): 113 families
+- [Free proportional pixel fonts](https://tristanulrich.github.io/hashfont-library/c/proportional/): 59 families
 - [Free blackletter pixel fonts](https://tristanulrich.github.io/hashfont-library/c/blackletter/): 3 families
 - [Free pixel fonts for small screens](https://tristanulrich.github.io/hashfont-library/c/small-screens/): 23 families
 - [Free pixel fonts for scores and clocks](https://tristanulrich.github.io/hashfont-library/c/scores-and-clocks/): 20 families
 - [Free pixel fonts for game dialogue](https://tristanulrich.github.io/hashfont-library/c/game-dialogue/): 17 families
-- [Free pixel fonts for title screens](https://tristanulrich.github.io/hashfont-library/c/title-screens/): 32 families
+- [Free pixel fonts for title screens](https://tristanulrich.github.io/hashfont-library/c/title-screens/): 31 families
 - [Free pixel fonts for code and terminals](https://tristanulrich.github.io/hashfont-library/c/code-and-terminals/): 26 families
 - [Free pixel fonts for all of Europe](https://tristanulrich.github.io/hashfont-library/c/all-of-europe/): 51 families
 - [Free pixel fonts for Japanese](https://tristanulrich.github.io/hashfont-library/c/japanese-for-games/): 32 families
@@ -32,7 +32,7 @@ Each font is a plain text file where every glyph is a block of `#` (pixel on) an
 - [Free pixel fonts for Korean](https://tristanulrich.github.io/hashfont-library/c/korean-for-games/): 14 families
 - [Free pixel fonts for old PCs](https://tristanulrich.github.io/hashfont-library/c/old-pc-text-mode/): 103 families
 - [Free pixel fonts for tiny text, 6 pixels or less](https://tristanulrich.github.io/hashfont-library/c/tiny-6-pixels/): 8 families
-- [Free pixel fonts for use without credit](https://tristanulrich.github.io/hashfont-library/c/no-credit-needed/): 58 families
+- [Free pixel fonts for use without credit](https://tristanulrich.github.io/hashfont-library/c/no-credit-needed/): 57 families
 
 ## Families
 Every family page also exists in Markdown, with direct download links and the lines to use it on the web, in Godot and on an Arduino: add `index.md` to its address.
@@ -253,7 +253,6 @@ Every family page also exists in Markdown, with direct download links and the li
 - [Spleen](https://tristanulrich.github.io/hashfont-library/f/spleen/index.md): Frederic Cambus, BSD-2-Clause, 8 to 64 px, Latin, Latin Extended, Greek and Cyrillic
 - [Tessera 11](https://tristanulrich.github.io/hashfont-library/f/tessera-11/index.md): ACh-K, OFL-1.1, 15 px, Latin, Greek, Cyrillic, Japanese kana and Chinese characters
 - [Thaleah Fat](https://tristanulrich.github.io/hashfont-library/f/thaleah-fat/index.md): Rick Hoppmann, CC-BY-4.0, 15 px, Latin
-- [Tiny RPG](https://tristanulrich.github.io/hashfont-library/f/tiny-rpg/index.md): Gabriel 'tiopalada' Lima, CC0-1.0, 16 px, Latin
 - [Tiny5](https://tristanulrich.github.io/hashfont-library/f/tiny5/index.md): Stefan Schmidt, OFL-1.1, 9 px, Latin, Latin Extended, Greek, Cyrillic and Armenian
 - [Tom Thumb](https://tristanulrich.github.io/hashfont-library/f/tom-thumb/index.md): Brian Swetland and Robey Pointer, MIT, 6 px, Latin
 - [Undead Pixel Light 8](https://tristanulrich.github.io/hashfont-library/f/undead-pixel-light-8/index.md): Not Jam, CC0-1.0, 8 px, Latin

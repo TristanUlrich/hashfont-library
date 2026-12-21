@@ -13,13 +13,13 @@ Chinese, Korean and dozens of other scripts.
 <img src="docs/library.png" alt="The library in hashfont, in grid view: each family's name drawn in its own font, filters by style, height, writing system, weight and width" width="100%">
 
 <!-- stats -->
-**584 fonts in 230 families, 1,443,628 glyphs**, from 4 to 64 pixels tall.
+**581 fonts in 229 families, 1,443,139 glyphs**, from 4 to 64 pixels tall.
 
 | License | Fonts |
 |---|---|
 | CC-BY-SA-4.0 | 221 |
 | OFL-1.1 | 103 |
-| CC0-1.0 | 81 |
+| CC0-1.0 | 78 |
 | Public domain | 40 |
 | HPND | 36 |
 | MIT | 22 |
@@ -35,7 +35,7 @@ Chinese, Korean and dozens of other scripts.
 | ISAS license | 3 |
 | LicenseRef-Misaki | 3 |
 
-Writing systems (families): Latin 230, Cyrillic 73, Greek 72, Latin Extended 65, Box drawing 34, Hebrew 34, Japanese kana 32, Chinese characters 28, Braille 21, Korean 14, Armenian 13, Arabic 11, Georgian 10, Thai 8, Devanagari 5.
+Writing systems (families): Latin 229, Cyrillic 73, Greek 72, Latin Extended 65, Box drawing 34, Hebrew 34, Japanese kana 32, Chinese characters 28, Braille 21, Korean 14, Armenian 13, Arabic 11, Georgian 10, Thai 8, Devanagari 5.
 <!-- /stats -->
 
 ## Use a font
@@ -103,7 +103,7 @@ None yet. Draw one in hashfont and [submit it](#add-your-font): it will be liste
 <!-- catalogue -->
 Click a specimen to open the font's page in hashfont.
 
-[Terminal and code](#terminal-and-code-30-families) · [Game, display and interface](#game-display-and-interface-55-families) · [Blackletter](#blackletter-3-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-36-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
+[Terminal and code](#terminal-and-code-30-families) · [Game, display and interface](#game-display-and-interface-54-families) · [Blackletter](#blackletter-3-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-36-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
 
 ### Terminal and code (30 families)
 
@@ -317,11 +317,11 @@ Brian Swetland and Robey Pointer · MIT · 6 px · 201 glyphs<br>
 Peter Hull · OFL-1.1 · 32 px · 564 glyphs<br>
 [VT323](fonts/vt323/)
 
-### Game, display and interface (55 families)
+### Game, display and interface (54 families)
 
 #### Arabixel
 
-<a href="https://tristanulrich.github.io/hashfont/app/#font/arabixel-basic"><img src="specimens/arabixel.png" alt="Arabixel, specimen" width="920"></a>
+<a href="https://tristanulrich.github.io/hashfont/app/#font/arabixel-basic"><img src="specimens/arabixel.png" alt="Arabixel, specimen" width="907"></a>
 
 ArabianDev · CC-BY-4.0 · 3 styles, 17 to 27 px · 240 glyphs · Arabic<br>
 [Basic](fonts/arabixel-basic/) · [Antique](fonts/arabixel-antique/) · [Adventure](fonts/arabixel-adventure/)
@@ -647,13 +647,6 @@ Jason Kottke · OFL-1.1 · 2 styles, 10 px · 223 glyphs<br>
 
 Rick Hoppmann · CC-BY-4.0 · 15 px · 104 glyphs<br>
 [Thaleah Fat](fonts/thaleah-fat/)
-
-#### Tiny RPG
-
-<a href="https://tristanulrich.github.io/hashfont/app/#font/tiny-rpg-badge"><img src="specimens/tiny-rpg.png" alt="Tiny RPG, specimen" width="690"></a>
-
-Gabriel 'tiopalada' Lima · CC0-1.0 · 3 styles, 16 px · 163 glyphs<br>
-[Badge](fonts/tiny-rpg-badge/) · [Brilliant Strength](fonts/tiny-rpg-brilliant-strength/) · [Fine Fantasy](fonts/tiny-rpg-fine-fantasy/)
 
 #### Tiny5
 
@@ -1828,7 +1821,6 @@ To every author whose work is here:
 - **Eunbin Jeong**: Moja
 - **Eunbin Jeong (Dalgona)**: Moeum
 - **Frederic Cambus**: Spleen
-- **Gabriel 'tiopalada' Lima**: Tiny RPG
 - **GGBotNet**: 20 families
 - **Helena Zhang**: Departure Mono
 - **hicc**: MaruMinya, NegaClip, NegaTape
