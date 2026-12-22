@@ -32,8 +32,8 @@ if (process.env.FICHIERS_PART) {
       // release downloads because together they would weigh 570 MB in the repository
       const d = join(racine, 'files', slug), d2 = join(racine, 'dist', slug);
       await mkdir(d, { recursive: true }); await mkdir(d2, { recursive: true });
-      const T = ttf(p);
-      await writeFile(join(d2, slug + '.ttf'), T.octets);
+      const T = ttf(p), N = ttf(p, { noms: true });
+      await writeFile(join(d2, slug + '.ttf'), N.octets);
       await writeFile(join(d, slug + '.woff2'), await woff2(T, brotli));
       await writeFile(join(d2, slug + '.bdf'), bdf(p));
       process.send({ slug, ok: true });
