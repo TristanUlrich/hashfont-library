@@ -330,7 +330,7 @@ const usages = CATS.filter((c) => !ecritures.includes(c));
 const licences = Object.entries(index.fonts.reduce((m, f) => ((m[f.license] = (m[f.license] || 0) + 1), m), {})).sort((a, b) => b[1] - a[1]);
 const accueil = `<h1>Free pixel fonts</h1>
 <p class="lead">${nb(index.count)} free pixel fonts in ${familles.length} families, ${nb(index.glyphs)} glyphs in all, from 5 to 64 pixels tall: terminal faces, game and display fonts, blackletter, the fonts of old PCs, and fonts that write Japanese, Chinese, Korean, Arabic, Thai and dozens of other scripts. Every one may be used in products you sell, and each keeps its author's name and its original license.</p>
-<div class="actions"><a class="plein" href="${APP}#library">Preview them all with your own text</a><a href="${REPO}">GitHub</a><a href="${SITE}index.json">index.json</a></div>
+<div class="actions"><a class="plein" href="${APP}#library?text=">Preview them all with your own text</a><a href="${REPO}">GitHub</a><a href="${SITE}index.json">index.json</a></div>
 <h2 id="by-writing-system">By writing system</h2><ul class="cats">${ecritures.map((c) => `<li><a href="c/${c.slug}/">${E(c.court)} (${c.fams.length})</a></li>`).join('')}</ul>
 <h2 id="by-use">By use</h2><ul class="cats">${usages.map((c) => `<li><a href="c/${c.slug}/">${E(c.court)} (${c.fams.length})</a></li>`).join('')}</ul>
 <h2>How the library is made</h2>
