@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Draw your font in [hashfont](https://tristanulrich.github.io/hashfont/app/), then File, Export, Download .txt.
+        Draw your font in [hashfont](https://tristanulrich.github.io/hashfont/app/), then File, Submit to the library: it checks the font, downloads the .txt and opens this form.
         We run the same check as for a pull request, add the font, and credit you on its page.
         Already at ease with git? A pull request is faster: see [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md).
   - type: input
