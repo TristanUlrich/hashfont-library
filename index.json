@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "count": 581,
  "families": 229,
  "glyphs": 1443139,
@@ -227,11 +227,11 @@
    "lowercase": false,
    "glyphs": 226,
    "coverage": {
-    "Basic Latin": 40,
-    "French": 1,
-    "German": 2,
-    "Spanish": 1,
-    "Portuguese": 1
+    "Basic Latin": 39,
+    "French": 0,
+    "German": 0,
+    "Spanish": 0,
+    "Portuguese": 0
    },
    "file": "fonts/arabixel-antique/arabixel-antique.txt",
    "license_file": "fonts/arabixel-antique/LICENSE.txt",
@@ -33088,10 +33088,10 @@
    "glyphs": 464,
    "coverage": {
     "Basic Latin": 100,
-    "French": 94,
-    "German": 97,
-    "Spanish": 100,
-    "Portuguese": 100
+    "French": 59,
+    "German": 85,
+    "Spanish": 76,
+    "Portuguese": 68
    },
    "file": "fonts/spleen-5x8/spleen-5x8.txt",
    "license_file": "fonts/spleen-5x8/LICENSE.txt",
