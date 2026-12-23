@@ -1,0 +1,19 @@
+{
+  "name": "Tamzen 5x9 Bold",
+  "author": "Scott Fial and Suraj N. Kurapati",
+  "license": "Tamsyn license",
+  "commercial": true,
+  "attribution": "Tamzen 5x9 Bold by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+  "source": "https://github.com/sunaku/tamzen-font",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-23",
+  "tags": [
+    "monospace",
+    "terminal",
+    "bold"
+  ],
+  "added": "2026-12-23",
+  "family": "Tamzen",
+  "variant": "5x9 Bold"
+}

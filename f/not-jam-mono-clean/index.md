@@ -16,6 +16,8 @@ Not Jam Mono Clean is a free monospace pixel font by Not Jam, in 2 styles, from 
 | 8 | 8 px | 214 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-mono-clean-8.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-mono-clean-8/not-jam-mono-clean-8.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-mono-clean-8/not-jam-mono-clean-8.txt |
 | 13 | 13 px | 125 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-mono-clean-13.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-mono-clean-13/not-jam-mono-clean-13.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-mono-clean-13/not-jam-mono-clean-13.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-mono-clean.zip
+
 ## Use it
 
 On a website:

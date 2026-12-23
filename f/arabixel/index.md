@@ -17,6 +17,8 @@ Arabixel is a free proportional pixel font by ArabianDev, in 3 styles, from 17 t
 | Antique | 20 px | 226 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/arabixel-antique.ttf | https://tristanulrich.github.io/hashfont-library/files/arabixel-antique/arabixel-antique.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/arabixel-antique/arabixel-antique.txt |
 | Adventure | 27 px | 225 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/arabixel-adventure.ttf | https://tristanulrich.github.io/hashfont-library/files/arabixel-adventure/arabixel-adventure.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/arabixel-adventure/arabixel-adventure.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/arabixel.zip
+
 ## Use it
 
 On a website:

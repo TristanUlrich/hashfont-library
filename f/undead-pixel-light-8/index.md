@@ -15,6 +15,8 @@ Undead Pixel Light 8 is a free proportional pixel font by Not Jam, 8 pixels tall
 |---|---|---|---|---|---|
 | Regular | 8 px | 125 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/undead-pixel-light-8.ttf | https://tristanulrich.github.io/hashfont-library/files/undead-pixel-light-8/undead-pixel-light-8.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/undead-pixel-light-8/undead-pixel-light-8.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/undead-pixel-light-8.zip
+
 ## Use it
 
 On a website:

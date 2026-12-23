@@ -15,6 +15,8 @@ Not Jam Mono Manuscript 8 is a free monospace pixel font by Not Jam, 8 pixels ta
 |---|---|---|---|---|---|
 | Regular | 8 px | 214 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-mono-manuscript-8.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-mono-manuscript-8/not-jam-mono-manuscript-8.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-mono-manuscript-8/not-jam-mono-manuscript-8.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-mono-manuscript-8.zip
+
 ## Use it
 
 On a website:

@@ -15,6 +15,8 @@ Seven Fifteen is a free monospace pixel font by Douglas Vautour, 29 pixels tall.
 |---|---|---|---|---|---|
 | Regular | 29 px | 25482 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/seven-fifteen.ttf | https://tristanulrich.github.io/hashfont-library/files/seven-fifteen/seven-fifteen.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/seven-fifteen/seven-fifteen.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/seven-fifteen.zip
+
 ## Use it
 
 On a website:

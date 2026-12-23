@@ -15,6 +15,8 @@ m5x7 is a free proportional pixel font by Daniel Linssen, 13 pixels tall. It dra
 |---|---|---|---|---|---|
 | Regular | 13 px | 317 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/m5x7.ttf | https://tristanulrich.github.io/hashfont-library/files/m5x7/m5x7.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/m5x7/m5x7.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/m5x7.zip
+
 ## Use it
 
 On a website:

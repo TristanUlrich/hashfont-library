@@ -15,6 +15,8 @@ Not Jam Giant UI 22 is a free monospace pixel font by Not Jam, 22 pixels tall. I
 |---|---|---|---|---|---|
 | Regular | 22 px | 125 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-giant-ui-22.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-giant-ui-22/not-jam-giant-ui-22.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-giant-ui-22/not-jam-giant-ui-22.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-giant-ui-22.zip
+
 ## Use it
 
 On a website:

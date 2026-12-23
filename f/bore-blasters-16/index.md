@@ -15,6 +15,8 @@ Bore Blasters 16 is a free monospace pixel font by Not Jam, 16 pixels tall. It d
 |---|---|---|---|---|---|
 | Regular | 16 px | 125 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/bore-blasters-16.ttf | https://tristanulrich.github.io/hashfont-library/files/bore-blasters-16/bore-blasters-16.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/bore-blasters-16/bore-blasters-16.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/bore-blasters-16.zip
+
 ## Use it
 
 On a website:

@@ -15,6 +15,8 @@ Nile Pixel is a free proportional pixel font by GGBotNet, 15 pixels tall, based 
 |---|---|---|---|---|---|
 | Regular | 15 px | 883 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/nile-pixel.ttf | https://tristanulrich.github.io/hashfont-library/files/nile-pixel/nile-pixel.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/nile-pixel/nile-pixel.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/nile-pixel.zip
+
 ## Use it
 
 On a website:

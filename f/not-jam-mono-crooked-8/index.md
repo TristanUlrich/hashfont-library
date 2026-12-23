@@ -15,6 +15,8 @@ Not Jam Mono Crooked 8 is a free monospace pixel font by Not Jam, 8 pixels tall.
 |---|---|---|---|---|---|
 | Regular | 8 px | 736 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-mono-crooked-8.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-mono-crooked-8/not-jam-mono-crooked-8.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-mono-crooked-8/not-jam-mono-crooked-8.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-mono-crooked-8.zip
+
 ## Use it
 
 On a website:

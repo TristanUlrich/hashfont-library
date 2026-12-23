@@ -15,6 +15,8 @@ Not Jam Atomic 20 is a free proportional pixel font by Not Jam, 20 pixels tall. 
 |---|---|---|---|---|---|
 | Regular | 20 px | 125 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-atomic-20.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-atomic-20/not-jam-atomic-20.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-atomic-20/not-jam-atomic-20.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-atomic-20.zip
+
 ## Use it
 
 On a website:

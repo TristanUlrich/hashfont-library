@@ -15,6 +15,8 @@ Raster Forge is a free proportional pixel font by GGBotNet, 7 pixels tall. It dr
 |---|---|---|---|---|---|
 | Regular | 7 px | 255 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/raster-forge.ttf | https://tristanulrich.github.io/hashfont-library/files/raster-forge/raster-forge.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/raster-forge/raster-forge.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/raster-forge.zip
+
 ## Use it
 
 On a website:

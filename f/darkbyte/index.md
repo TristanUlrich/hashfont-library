@@ -15,6 +15,8 @@ DarkByte is a free monospace pixel font by GGBotNet, 14 pixels tall. It draws 25
 |---|---|---|---|---|---|
 | Regular | 14 px | 250 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/darkbyte.ttf | https://tristanulrich.github.io/hashfont-library/files/darkbyte/darkbyte.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/darkbyte/darkbyte.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/darkbyte.zip
+
 ## Use it
 
 On a website:

@@ -15,6 +15,8 @@ Pixtile is a free proportional pixel font by GGBotNet, 8 pixels tall. It draws 3
 |---|---|---|---|---|---|
 | Regular | 8 px | 370 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pixtile.ttf | https://tristanulrich.github.io/hashfont-library/files/pixtile/pixtile.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/pixtile/pixtile.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pixtile.zip
+
 ## Use it
 
 On a website:

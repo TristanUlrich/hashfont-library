@@ -15,6 +15,8 @@ Not Jam Play 19 is a free proportional pixel font by Not Jam, 19 pixels tall. It
 |---|---|---|---|---|---|
 | Regular | 19 px | 124 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-play-19.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-play-19/not-jam-play-19.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-play-19/not-jam-play-19.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-play-19.zip
+
 ## Use it
 
 On a website:

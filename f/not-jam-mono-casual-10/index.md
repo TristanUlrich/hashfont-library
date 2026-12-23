@@ -15,6 +15,8 @@ Not Jam Mono Casual 10 is a free monospace pixel font by Not Jam, 10 pixels tall
 |---|---|---|---|---|---|
 | Regular | 10 px | 125 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-mono-casual-10.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-mono-casual-10/not-jam-mono-casual-10.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-mono-casual-10/not-jam-mono-casual-10.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-mono-casual-10.zip
+
 ## Use it
 
 On a website:

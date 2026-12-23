@@ -15,6 +15,8 @@ Not Jam UI 12 is a free proportional pixel font by Not Jam, 12 pixels tall. It d
 |---|---|---|---|---|---|
 | Regular | 12 px | 125 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-ui-12.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-ui-12/not-jam-ui-12.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-ui-12/not-jam-ui-12.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-ui-12.zip
+
 ## Use it
 
 On a website:

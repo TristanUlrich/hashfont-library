@@ -17,6 +17,8 @@ Kenney Mini is a free monospace and proportional pixel font by Kenney, in 3 styl
 | Square | 10 px | 208 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kenney-mini-square.ttf | https://tristanulrich.github.io/hashfont-library/files/kenney-mini-square/kenney-mini-square.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/kenney-mini-square/kenney-mini-square.txt |
 | Square Mono | 10 px | 208 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kenney-mini-square-mono.ttf | https://tristanulrich.github.io/hashfont-library/files/kenney-mini-square-mono/kenney-mini-square-mono.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/kenney-mini-square-mono/kenney-mini-square-mono.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kenney-mini.zip
+
 ## Use it
 
 On a website:

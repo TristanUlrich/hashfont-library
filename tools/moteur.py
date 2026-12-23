@@ -78,7 +78,7 @@ def une(p, DL, OUTIL):
             lic = lire(p['lic'], DL).decode('utf-8', 'replace')
         except Exception as e:
             return (p['slug'], 'lecture ratée: ' + str(e)[:120])
-        entete = re.split(r'This Font Software is licensed', lic, maxsplit=1, flags=re.I)[0]
+        entete = re.split(r'This Font Software is licensed|PREAMBLE', lic, maxsplit=1, flags=re.I)[0]
         # a declared name follows the phrase; template placeholders like <Reserved Font Name> do not count
         rfn = re.search(r'Reserved Font Names?\s*["\u201c\w]', re.sub(r'<[^>]*>', '', entete), re.I)
         if rfn and not p['based_on']:

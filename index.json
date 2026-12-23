@@ -1,8 +1,8 @@
 {
  "updated": "2026-12-23",
- "count": 581,
- "families": 229,
- "glyphs": 1443139,
+ "count": 622,
+ "families": 240,
+ "glyphs": 1494049,
  "fonts": [
   {
    "slug": "3x3-mono",
@@ -52,12 +52,12 @@
    "license_file": "fonts/3x3-mono/LICENSE.txt",
    "bytes": 7183,
    "similar": [
+    "quanta-strike-6",
     "fivefold",
     "k8x12s",
     "raster-forge",
     "galmuri-mono-7",
-    "public-pixel",
-    "not-jam-mono-crooked-8"
+    "public-pixel"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -129,6 +129,69 @@
    "italic": false,
    "weight-class": "regular",
    "width-class": "normal"
+  },
+  {
+   "slug": "anakron",
+   "name": "ANAKRON",
+   "author": "molarmanful",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "ANAKRON by molarmanful, SIL Open Font License 1.1",
+   "source": "https://github.com/molarmanful/ANAKRON",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal",
+    "bold"
+   ],
+   "added": "2026-12-23",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Greek",
+    "Cyrillic",
+    "Box drawing",
+    "Braille"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 1.143,
+   "slant": -0.067,
+   "x-ratio": 0.714,
+   "preview": "previews/anakron.txt",
+   "height": 12,
+   "ascent": 10,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 1724,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/anakron/anakron.txt",
+   "license_file": "fonts/anakron/LICENSE.txt",
+   "bytes": 196042,
+   "family": "ANAKRON",
+   "variant": "Regular",
+   "similar": [
+    "tamzen-8x15-bold",
+    "pixel-operator-16-bold",
+    "pixel-operator-mono-hb-16",
+    "pix-cyrillic",
+    "clean-9x15-bold",
+    "fixed-9x18b"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
   },
   {
    "slug": "arabixel-adventure",
@@ -362,10 +425,10 @@
    "similar": [
     "fusion-pixel-10",
     "galmuri-7",
+    "quanta-strike-10-mono",
     "carreau-light",
     "nf-pixels",
-    "pellet-mono",
-    "fixed-6x12"
+    "pellet-mono"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -492,11 +555,11 @@
    "bytes": 3792412,
    "similar": [
     "fusion-pixel-12",
+    "jelly-pixel-12",
     "proggy-tiny",
     "galmuri-mono-11",
     "mplus-bitmap-sans-12",
-    "limes-12",
-    "shinonome-14"
+    "limes-12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -622,7 +685,7 @@
     "kappa-20",
     "galmuri-14",
     "px437-dos-v-re-jpn19",
-    "limes-20"
+    "quanta-strike-16-mono"
    ],
    "italic": false,
    "weight-class": "light",
@@ -1445,6 +1508,69 @@
    "width-class": "condensed"
   },
   {
+   "slug": "bescii",
+   "name": "BESCII",
+   "author": "Damian Vila",
+   "license": "CC0-1.0",
+   "commercial": true,
+   "attribution": "BESCII by Damian Vila, CC0 1.0",
+   "source": "https://github.com/damianvila/font-bescii",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "retro",
+    "game"
+   ],
+   "added": "2026-12-23",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Hebrew",
+    "Japanese kana",
+    "Box drawing"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 1.143,
+   "slant": -0.027,
+   "x-ratio": 0.714,
+   "preview": "previews/bescii.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 751,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/bescii/bescii.txt",
+   "license_file": "fonts/bescii/LICENSE.txt",
+   "bytes": 57233,
+   "family": "BESCII",
+   "variant": "Regular",
+   "similar": [
+    "px437-tridentearly-8x8",
+    "pixel-operator-mono-8-bold",
+    "unscii-8",
+    "pixel-operator-hb-8",
+    "px437-nix8810-m35",
+    "not-jam-mono-old-peculiar-8"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
+  },
+  {
    "slug": "bitrimus",
    "name": "Bitrimus",
    "author": "GGBotNet",
@@ -1495,9 +1621,9 @@
     "wayfarer",
     "mplus-bitmap-12-bold",
     "fixed-7x13b",
+    "tamzen-7x13-bold",
     "pellet-sans-bold",
-    "px437-cl-stingray-8x19-bold",
-    "fairfax-bold"
+    "px437-cl-stingray-8x19-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -1669,12 +1795,12 @@
    "family": "Bytesized",
    "variant": "Regular",
    "similar": [
+    "quanta-strike-12-bold",
     "micro-5",
     "fairfax-bold",
     "kiosk-9x9-bold",
     "thaleah-fat",
-    "fusion-pixel-8-proportional",
-    "retro-pixel-arcade"
+    "fusion-pixel-8-proportional"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -1780,12 +1906,75 @@
    "license_file": "fonts/carreau-light/LICENSE.txt",
    "bytes": 11240,
    "similar": [
+    "quanta-strike-10",
     "nf-pixels",
     "ark-pixel-10",
     "fusion-pixel-10",
     "mplus-bitmap-sans-10",
-    "pellet-mono",
-    "galmuri-7"
+    "pellet-mono"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "changban-song-16",
+   "name": "ChangBanDianSong 16",
+   "author": "yzdnn and Keitarou Hiraki",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "ChangBanDianSong 16 by yzdnn and Keitarou Hiraki, SIL Open Font License 1.1",
+   "source": "https://github.com/yzdnn/ChangBanDianSong-16",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "cjk",
+    "serif"
+   ],
+   "added": "2026-12-23",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters",
+    "Box drawing"
+   ],
+   "stroke": 2,
+   "weight": 0.167,
+   "width": 0.667,
+   "slant": -0.004,
+   "x-ratio": 0.667,
+   "preview": "previews/changban-song-16.txt",
+   "height": 16,
+   "ascent": 14,
+   "descent": 2,
+   "cap-height": 12,
+   "x-height": 8,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 15046,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 95,
+    "German": 98,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/changban-song-16/changban-song-16.txt",
+   "license_file": "fonts/changban-song-16/LICENSE.txt",
+   "bytes": 4138055,
+   "family": "ChangBanDianSong 16",
+   "variant": "Regular",
+   "similar": [
+    "pxplus-toshibatxl1-8x16",
+    "kappa-20-bold",
+    "px437-tridentearly-8x11",
+    "unscii-16",
+    "sony-fixed-8x16",
+    "fixed-7x14b"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -1840,10 +2029,10 @@
    "similar": [
     "clean-6x10-bold",
     "uw-ttyp0-14-bold",
+    "quanta-strike-12-mono-bold",
     "px437-nix8810-m16",
     "pxplus-hp-100lx-6x8",
-    "cozette",
-    "marumoji-14"
+    "cozette"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -1900,7 +2089,7 @@
     "px437-mbytepc230-ega",
     "marumoji-14",
     "px437-dos-v-re-jpn12",
-    "departure-mono"
+    "tamzen-7x14"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -1955,10 +2144,10 @@
    "similar": [
     "uw-ttyp0-14-bold",
     "clean-6x10-bold",
+    "quanta-strike-12-mono-bold",
     "px437-dos-v-re-jpn12",
     "leggie-12",
-    "cozette",
-    "px437-nix8810-m16"
+    "cozette"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -2010,12 +2199,12 @@
    "family": "Cherry",
    "variant": "13",
    "similar": [
+    "tamzen-7x13",
     "clean-7x14",
     "marumoji-14",
     "departure-mono",
     "leggie-12",
-    "px437-mbytepc230-mono",
-    "px437-zenith-z-100"
+    "px437-mbytepc230-mono"
    ],
    "italic": false,
    "weight-class": "light",
@@ -2131,7 +2320,7 @@
     "px437-dos-v-re-jpn12",
     "px437-mbytepc230-ega",
     "uw-ttyp0-14-bold",
-    "marumoji-14"
+    "quanta-strike-12-mono-bold"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -2361,10 +2550,10 @@
    "similar": [
     "cherry-11-b",
     "uw-ttyp0-14-bold",
+    "quanta-strike-12-mono-bold",
     "px437-dos-v-re-jpn12",
     "cozette",
-    "pxplus-hp-100lx-6x8",
-    "marumoji-14"
+    "pxplus-hp-100lx-6x8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -2422,12 +2611,12 @@
    "license_file": "fonts/clean-6x12/LICENSE.txt",
    "bytes": 105716,
    "similar": [
+    "tamzen-6x12",
     "px437-ibm-xga-ai-7x15",
     "mplus-bitmap-10",
     "spleen-6x12",
     "retro-pixel-cute-mono",
-    "pixel-ae",
-    "px437-tsengeva-132-6x14"
+    "pixel-ae"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -2483,10 +2672,10 @@
    "similar": [
     "uw-ttyp0-14-bold",
     "cherry-11-b",
+    "quanta-strike-12-mono-bold",
     "px437-att-pc6300",
     "px437-nix8810-m16",
-    "cozette",
-    "kirsch"
+    "cozette"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -2833,8 +3022,8 @@
     "cozette",
     "departure-mono",
     "uw-ttyp0-12",
-    "kirsch",
-    "cherry-11-r"
+    "quanta-strike-12-mono",
+    "kirsch"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -2891,8 +3080,8 @@
     "cherry-11-r",
     "cozette",
     "departure-mono",
-    "marumoji-14",
-    "leggie-12"
+    "tamzen-7x14",
+    "marumoji-14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -3008,7 +3197,7 @@
     "px437-philips-yes-g",
     "fixed-9x15",
     "limes-14",
-    "not-jam-mono-casual-10"
+    "quanta-strike-16-mono"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -3067,7 +3256,7 @@
     "px437-dos-v-twn16",
     "uw-ttyp0-18-bold",
     "limes-18-bold",
-    "kappa-20-bold"
+    "quanta-strike-18-mono"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -3123,9 +3312,9 @@
     "px437-ibm-model3x-alt2",
     "px437-olivettithin-8x16",
     "uw-ttyp0-16",
+    "tamzen-8x16",
     "limes-16",
-    "fixed-9x15",
-    "gohufont-14"
+    "fixed-9x15"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -3182,9 +3371,9 @@
     "px437-acm-vga-8x16",
     "px437-dos-v-twn19",
     "uw-ttyp0-18-bold",
+    "tamzen-8x16-bold",
     "gohufont-14b",
-    "fixed-9x18b",
-    "pixel-operator-16-bold"
+    "fixed-9x18b"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -3299,9 +3488,9 @@
     "px437-dos-v-twn16",
     "gohufont-14b",
     "px437-acm-vga-8x14",
+    "quanta-strike-18-mono",
     "uw-ttyp0-18-bold",
-    "leggie-18b",
-    "limes-18-bold"
+    "leggie-18b"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -3475,8 +3664,8 @@
     "px437-olivettithin-8x16",
     "uw-ttyp0-16",
     "limes-16",
-    "fixed-9x15",
-    "ayu-18-gothic"
+    "tamzen-8x16",
+    "fixed-9x15"
    ],
    "italic": false,
    "weight-class": "light",
@@ -3535,7 +3724,7 @@
     "uw-ttyp0-18-bold",
     "gohufont-14b",
     "fixed-9x18b",
-    "limes-20-bold"
+    "tamzen-8x16-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -3706,11 +3895,11 @@
    "bytes": 7552,
    "similar": [
     "px437-tridentearly-8x8",
+    "bescii",
     "px437-master-512",
     "pixel-operator-hb-8",
-    "pixel-operator-mono-8-bold",
-    "unscii-8-alt",
-    "not-jam-mono-old-peculiar-8"
+    "changban-song-16",
+    "pixel-operator-mono-8-bold"
    ],
    "italic": true,
    "weight-class": "bold",
@@ -3763,12 +3952,12 @@
    "license_file": "fonts/clean-9x15/LICENSE.txt",
    "bytes": 14957,
    "similar": [
+    "tamzen-8x15",
     "fixed-9x18",
     "efont-unicode-16",
     "unifont",
     "leggie-18",
-    "galmuri-14",
-    "uw-ttyp0-18"
+    "galmuri-14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -3826,8 +4015,8 @@
     "uw-ttyp0-18-bold",
     "leggie-18b",
     "pixel-operator-16-bold",
-    "px437-acm-vga-9x14",
-    "px437-wang-pro-mono"
+    "tamzen-8x15-bold",
+    "px437-acm-vga-9x14"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -4199,8 +4388,8 @@
     "clean-6x10",
     "cherry-11-r",
     "leggie-12",
-    "marumoji-14",
-    "px437-dos-v-re-jpn12"
+    "quanta-strike-12-mono",
+    "marumoji-14"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -4257,10 +4446,10 @@
    "similar": [
     "scientifica",
     "pellet-mono",
+    "tamzen-5x9",
     "nf-pixels",
     "pixel-code",
-    "kenney-mini",
-    "mplus-bitmap-system-10"
+    "quanta-strike-10-mono"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -4318,7 +4507,7 @@
     "pixel-operator-16",
     "px437-mbytepc230-ega",
     "cherry-11-r",
-    "cozette"
+    "quanta-strike-12-mono"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -4547,11 +4736,11 @@
    "bytes": 214789,
    "similar": [
     "jersey-20",
+    "quanta-strike-18-mono",
     "uw-ttyp0-22-bold",
     "unscii-16",
     "pixel-operator-16-bold",
-    "not-jam-ui-condensed-16",
-    "pixel-operator-mono-16-bold"
+    "not-jam-ui-condensed-16"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -4608,12 +4797,12 @@
    "family": "Departure Mono",
    "variant": "Regular",
    "similar": [
+    "quanta-strike-12-mono",
+    "tamzen-7x14",
     "px437-mbytepc230-mono",
     "pixel-operator-16",
     "leggie-12",
-    "clean-7x14",
-    "cherry-13-r",
-    "marumoji-14"
+    "clean-7x14"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -4679,7 +4868,7 @@
     "px437-olivettithin-9x14",
     "px437-compis",
     "fixed-12x13ja",
-    "clean-9x15"
+    "tamzen-8x15"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -4745,10 +4934,10 @@
    "similar": [
     "unifont",
     "fixed-8x13",
+    "tamzen-8x15",
     "leggie-18",
     "px437-olivettithin-9x14",
-    "clean-9x15",
-    "uw-ttyp0-18"
+    "clean-9x15"
    ],
    "italic": false,
    "weight-class": "light",
@@ -4816,10 +5005,10 @@
    "similar": [
     "unifont",
     "leggie-18",
+    "tamzen-8x15",
     "fixed-9x18",
     "clean-9x15",
-    "uw-ttyp0-18",
-    "galmuri-11"
+    "uw-ttyp0-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -4878,11 +5067,11 @@
    "variant": "Regular",
    "similar": [
     "galmuri-mono-9",
+    "quanta-strike-10-mono",
     "pixel-code",
     "fixed-9x15b",
     "nf-pixels",
-    "pellet-mono",
-    "limes-12"
+    "pellet-mono"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -4946,10 +5135,10 @@
    "similar": [
     "kiosk-9x9-bold",
     "pixel-ae-bold",
+    "tamzen-7x13-bold",
     "retro-pixel-thick",
     "px437-cl-stingray-8x19-bold",
-    "mplus-bitmap-10-bold",
-    "pixel-operator-mono-16-bold"
+    "mplus-bitmap-10-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -5014,9 +5203,9 @@
     "retro-pixel-cute-mono",
     "kiosk-9x9",
     "pixel-ae",
+    "tamzen-6x12",
     "rhinegrid",
-    "px437-olivettithin-9x16",
-    "ark-pixel-10-proportional"
+    "px437-olivettithin-9x16"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -5146,9 +5335,9 @@
     "retro-pixel-cute-mono",
     "kiosk-9x9",
     "pixel-ae",
+    "tamzen-6x12",
     "rhinegrid",
-    "px437-olivettithin-9x16",
-    "ark-pixel-10-proportional"
+    "px437-olivettithin-9x16"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -5212,9 +5401,9 @@
     "px437-ibm-model3x-alt1",
     "pixel-operator-hb-16",
     "pixel-operator-mono-hb-16",
+    "tamzen-8x15-bold",
     "px437-paradise132-7x16",
-    "fixed-9x18b",
-    "unixel"
+    "fixed-9x18b"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -5277,9 +5466,9 @@
     "retro-pixel-cute-mono",
     "kiosk-9x9",
     "pixel-ae",
+    "tamzen-6x12",
     "rhinegrid",
-    "px437-olivettithin-9x16",
-    "ark-pixel-10-proportional"
+    "px437-olivettithin-9x16"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -5342,10 +5531,10 @@
    "similar": [
     "kiosk-9x9-bold",
     "pixel-ae-bold",
+    "tamzen-7x13-bold",
     "retro-pixel-thick",
     "px437-cl-stingray-8x19-bold",
-    "mplus-bitmap-10-bold",
-    "pixel-operator-mono-16-bold"
+    "mplus-bitmap-10-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -5544,8 +5733,8 @@
     "limes-22-bold",
     "kappa-20-bold",
     "px437-acm-vga-9x14",
-    "px437-olivettithin-8x14",
-    "leggie-18b"
+    "quanta-strike-18-mono",
+    "px437-olivettithin-8x14"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -5607,11 +5796,11 @@
    "bytes": 3359872,
    "similar": [
     "efont-unicode-12",
+    "anakron",
     "pixel-operator-hb-16",
+    "tamzen-8x15-bold",
     "pixel-operator-mono-16-bold",
-    "nile-pixel",
-    "px437-nec-apc3-8x8",
-    "silkscreen"
+    "nile-pixel"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -5675,9 +5864,9 @@
     "unixel",
     "px437-mbytepc230-mono",
     "jacquarda-bastarda-9",
+    "tamzen-7x13",
     "departure-mono",
-    "pixel-operator-16",
-    "limes-24"
+    "pixel-operator-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -5741,9 +5930,9 @@
     "unixel",
     "px437-mbytepc230-mono",
     "jacquarda-bastarda-9",
+    "tamzen-7x13",
     "departure-mono",
-    "pixel-operator-16",
-    "limes-24"
+    "pixel-operator-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -6059,11 +6248,11 @@
    "bytes": 406271,
    "similar": [
     "nf-pixels",
+    "quanta-strike-10",
     "pellet-mono",
     "mplus-bitmap-system-10",
-    "scientifica",
-    "ark-pixel-10",
-    "fusion-pixel-10"
+    "tamzen-5x9",
+    "scientifica"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -6129,8 +6318,8 @@
     "matrixtype-display-bold",
     "maruminya-12",
     "galmuri-9",
-    "nf-pixels",
-    "carreau-light"
+    "quanta-strike-10",
+    "nf-pixels"
    ],
    "italic": false,
    "weight-class": "light",
@@ -6445,11 +6634,11 @@
    "bytes": 109679,
    "similar": [
     "mplus-bitmap-system-10-bold",
+    "tamzen-7x13-bold",
     "gohufont-11b",
     "pxplus-toshibasat-8x14",
     "not-jam-ui-condensed-16",
-    "limes-14-bold",
-    "pellet-sans-bold"
+    "limes-14-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -6636,12 +6825,12 @@
    "license_file": "fonts/fixed-7x14b/LICENSE.txt",
    "bytes": 118381,
    "similar": [
+    "tamzen-7x14-bold",
     "pxplus-toshibasat-8x14",
     "not-jam-ui-condensed-16",
     "mplus-bitmap-system-10-bold",
     "gohufont-11b",
-    "limes-14-bold",
-    "galmuri-11-bold"
+    "limes-14-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -6705,10 +6894,10 @@
    "similar": [
     "efont-unicode-16",
     "unifont",
+    "quanta-strike-14-mono",
     "limes-14",
     "px437-olivettithin-8x14",
-    "galmuri-11",
-    "px437-apricotxenc"
+    "galmuri-11"
    ],
    "italic": false,
    "weight-class": "light",
@@ -6770,9 +6959,9 @@
     "pxplus-toshibasat-8x14",
     "limes-14-bold",
     "px437-phoenixega-8x14",
+    "quanta-strike-18",
     "not-jam-mono-clean-13",
-    "spleen-5x8",
-    "mplus-bitmap-sans-12-bold"
+    "sergamon"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -6830,11 +7019,11 @@
    "bytes": 156825,
    "similar": [
     "px437-olivettithin-9x14",
+    "quanta-strike-14",
     "unifont",
     "efont-unicode-16",
     "limes-18",
-    "galmuri-11",
-    "pixel-operator-mono-16"
+    "galmuri-11"
    ],
    "italic": true,
    "weight-class": "light",
@@ -6902,7 +7091,7 @@
     "ayu-18-gothic",
     "px437-apricotxenc",
     "limes-18",
-    "gohufont-14"
+    "quanta-strike-16-mono"
    ],
    "italic": false,
    "weight-class": "light",
@@ -6965,9 +7154,9 @@
     "galmuri-11-condensed",
     "ark-pixel-12",
     "fusion-pixel-12",
+    "jelly-pixel-12",
     "limes-12",
-    "gohufont-11",
-    "shinonome-14"
+    "gohufont-11"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -7034,7 +7223,7 @@
     "efont-unicode-16",
     "unifont",
     "ayu-20-gothic",
-    "clean-9x15"
+    "tamzen-8x15"
    ],
    "italic": false,
    "weight-class": "light",
@@ -7096,9 +7285,9 @@
     "uw-ttyp0-18-bold",
     "clean-9x15-bold",
     "leggie-18b",
+    "pix-cyrillic",
     "pixel-operator-16-bold",
-    "px437-wang-pro-mono",
-    "pixel-operator-mono-hb-16"
+    "px437-wang-pro-mono"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -7160,10 +7349,10 @@
    "similar": [
     "ark-pixel-10",
     "galmuri-7",
+    "quanta-strike-10-mono",
     "carreau-light",
     "nf-pixels",
-    "pellet-mono",
-    "fixed-6x12"
+    "pellet-mono"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -7292,11 +7481,11 @@
    "bytes": 5741605,
    "similar": [
     "ark-pixel-12",
+    "jelly-pixel-12",
     "proggy-tiny",
     "galmuri-mono-11",
     "mplus-bitmap-sans-12",
-    "limes-12",
-    "shinonome-14"
+    "limes-12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -7554,11 +7743,11 @@
    "bytes": 4326160,
    "similar": [
     "rhinegrid",
+    "quanta-strike-14-mono",
     "unifont",
     "efont-unicode-16",
     "px437-sperrypc-8x16",
-    "fixed-8x13",
-    "ayu-18-gothic"
+    "fixed-8x13"
    ],
    "italic": false,
    "weight-class": "light",
@@ -7617,11 +7806,11 @@
    "bytes": 2632619,
    "similar": [
     "pxplus-toshibasat-8x14",
+    "quanta-strike-18",
     "fixed-7x14b",
     "wayfarer",
     "limes-14-bold",
-    "mplus-bitmap-sans-12-bold",
-    "px437-trident-8x11"
+    "mplus-bitmap-sans-12-bold"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -7749,7 +7938,7 @@
     "uw-ttyp0-18",
     "fixed-9x18",
     "clean-9x15",
-    "limes-18"
+    "quanta-strike-14-mono"
    ],
    "italic": false,
    "weight-class": "light",
@@ -7813,8 +8002,8 @@
     "fusion-pixel-10",
     "nf-pixels",
     "carreau-light",
-    "pellet-mono",
-    "mplus-bitmap-sans-10"
+    "quanta-strike-10",
+    "pellet-mono"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -7881,7 +8070,7 @@
     "ark-pixel-10",
     "fusion-pixel-10",
     "maruminya-12",
-    "fixed-6x13"
+    "jelly-pixel-12"
    ],
    "italic": false,
    "weight-class": "light",
@@ -7946,10 +8135,10 @@
    "similar": [
     "ark-pixel-12",
     "fusion-pixel-12",
+    "jelly-pixel-12",
     "mplus-bitmap-sans-12",
     "shinonome-14",
-    "px437-tsengeva-132-6x14",
-    "fixed-9x15b"
+    "px437-tsengeva-132-6x14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -8011,11 +8200,11 @@
    "bytes": 1668166,
    "similar": [
     "fusion-pixel-8",
+    "quanta-strike-6",
     "k8x12",
     "pxplus-toshibasat-9x14",
     "mplus-bitmap-12-bold",
-    "pixelzone",
-    "misaki-gothic-2nd"
+    "pixelzone"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -8383,7 +8572,7 @@
     "curie-bold",
     "px437-cl-stingray-8x19-bold",
     "not-jam-ui-condensed-16",
-    "px437-phoenixega-8x14"
+    "tamzen-7x13-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -8437,10 +8626,10 @@
    "similar": [
     "px437-ibm-model3x-alt3",
     "px437-olivettithin-8x14",
+    "quanta-strike-16-mono",
     "fixed-9x15",
     "limes-14",
-    "clean-8x14",
-    "uw-ttyp0-18"
+    "clean-8x14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -8555,11 +8744,11 @@
    "bytes": 267476,
    "similar": [
     "limes-18-bold",
+    "quanta-strike-20-mono",
     "px437-ibm-model3x-alt3",
     "pxplus-toshibasat-8x14",
     "sony-fixed-8x16",
-    "fixed-9x15b",
-    "gohufont-14"
+    "fixed-9x15b"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -8616,8 +8805,8 @@
     "uw-ttyp0-22",
     "departure-mono",
     "px437-mbytepc230-8x16",
-    "kirsch",
-    "clean-7x12"
+    "quanta-strike-12-mono",
+    "kirsch"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -8675,7 +8864,7 @@
     "px437-dos-v-re-ank30",
     "clearlyu-12",
     "px437-ibm-ps-55-re",
-    "uw-ttyp0-22"
+    "sorena"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -8730,13 +8919,76 @@
    "similar": [
     "pixel-operator-16",
     "departure-mono",
+    "quanta-strike-12-mono",
+    "tamzen-7x14",
     "unixel",
-    "px437-mbytepc230-mono",
-    "kirsch",
-    "leggie-12"
+    "px437-mbytepc230-mono"
    ],
    "italic": false,
    "weight-class": "light",
+   "width-class": "normal"
+  },
+  {
+   "slug": "jelly-pixel-12",
+   "name": "Jelly Pixel 12",
+   "author": "TakWolf",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Jelly Pixel 12 by TakWolf, SIL Open Font License 1.1",
+   "source": "https://github.com/TakWolf/jelly-pixel-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "cjk",
+    "monospace"
+   ],
+   "added": "2026-12-23",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Box drawing",
+    "Braille"
+   ],
+   "stroke": 1,
+   "weight": 0.125,
+   "width": 0.75,
+   "slant": -0.052,
+   "x-ratio": 0.75,
+   "preview": "previews/jelly-pixel-12.txt",
+   "height": 12,
+   "ascent": 10,
+   "descent": 2,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 3419,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 99,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/jelly-pixel-12/jelly-pixel-12.txt",
+   "license_file": "fonts/jelly-pixel-12/LICENSE.txt",
+   "bytes": 475345,
+   "family": "Jelly Pixel 12",
+   "variant": "Regular",
+   "similar": [
+    "ark-pixel-12",
+    "fusion-pixel-12",
+    "proggy-tiny",
+    "galmuri-mono-11",
+    "mplus-bitmap-sans-12",
+    "limes-12"
+   ],
+   "italic": false,
+   "weight-class": "regular",
    "width-class": "normal"
   },
   {
@@ -8844,12 +9096,12 @@
    "family": "Jersey",
    "variant": "15",
    "similar": [
+    "pix-cyrillic",
     "uw-ttyp0-22-bold",
     "pixel-operator-mono-hb-16",
     "pixel-operator-16-bold",
     "px437-wang-pro-mono",
-    "retro-pixel-thick",
-    "fixed-9x18b"
+    "retro-pixel-thick"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -8903,11 +9155,11 @@
    "variant": "20",
    "similar": [
     "limes-32-bold",
+    "quanta-strike-32",
     "retro-pixel-thick",
     "uw-ttyp0-22-bold",
     "delta-block",
-    "px437-wang-pro-mono",
-    "pixel-operator-mono-hb-16"
+    "pix-cyrillic"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -8961,11 +9213,11 @@
    "variant": "25",
    "similar": [
     "jacquard-24",
+    "quanta-strike-32-mono",
     "delta-block",
     "limes-32-bold",
     "uw-ttyp0-22-bold",
-    "pxplus-cordata-ppc-400",
-    "px437-dos-v-re-ank30"
+    "pxplus-cordata-ppc-400"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -9085,12 +9337,12 @@
    "license_file": "fonts/k6x8-gothic/LICENSE.txt",
    "bytes": 435801,
    "similar": [
+    "xiuzhen-pixel",
     "shinonome-12-bold",
     "px437-master-512-bold",
     "px437-acm-vga-8x8",
     "clean-8x8-bold",
-    "not-jam-play-19",
-    "x8y12pxdenkichip"
+    "not-jam-play-19"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -9148,12 +9400,12 @@
    "license_file": "fonts/k6x8-mincho/LICENSE.txt",
    "bytes": 435801,
    "similar": [
+    "xiuzhen-pixel",
     "shinonome-12-bold",
     "px437-master-512-bold",
     "px437-acm-vga-8x8",
     "clean-8x8-bold",
-    "not-jam-play-19",
-    "x8y12pxdenkichip"
+    "not-jam-play-19"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -9215,7 +9467,7 @@
     "pxplus-toshibasat-9x16",
     "fixed-4x6",
     "pxplus-rainbow100-re-80",
-    "clean-4x6"
+    "quanta-strike-12-bold"
    ],
    "italic": false,
    "weight-class": "light",
@@ -9277,7 +9529,7 @@
     "pxplus-toshibasat-9x16",
     "fixed-4x6",
     "pxplus-rainbow100-re-80",
-    "clean-4x6"
+    "quanta-strike-12-bold"
    ],
    "italic": false,
    "weight-class": "light",
@@ -9334,12 +9586,12 @@
    "license_file": "fonts/k8x12s/LICENSE.txt",
    "bytes": 809086,
    "similar": [
+    "quanta-strike-6",
     "galmuri-mono-7",
     "pxplus-toshibasat-9x14",
     "fusion-pixel-8",
     "pixelzone",
-    "fixed-7x13b",
-    "monogram"
+    "fixed-7x13b"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -9690,10 +9942,10 @@
    "similar": [
     "kenney-pixel",
     "pellet-mono",
+    "tamzen-5x9",
     "scientifica",
     "nf-pixels",
-    "mplus-bitmap-system-10",
-    "ark-pixel-10-proportional"
+    "mplus-bitmap-system-10"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -9865,8 +10117,8 @@
     "nf-pixels",
     "mplus-bitmap-sans-10",
     "pixel-code",
-    "pellet-mono",
-    "carreau-light"
+    "quanta-strike-10",
+    "pellet-mono"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -9980,8 +10232,8 @@
     "mplus-bitmap-cube-6",
     "px437-olivettithin-9x14",
     "kenney-pixel",
-    "efont-unicode-14",
-    "retro-pixel-petty-5x5"
+    "tamzen-8x15",
+    "efont-unicode-14"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -10244,10 +10496,10 @@
    "similar": [
     "fairfax-bold",
     "mplus-bitmap-sans-10-bold",
+    "tamzen-7x13-bold",
     "retro-pixel-thick",
     "pixel-ae-bold",
-    "jersey-10",
-    "pixel-operator-mono-16-bold"
+    "jersey-10"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -10306,11 +10558,11 @@
    "variant": "Regular",
    "similar": [
     "px437-mbytepc230-8x16",
+    "quanta-strike-12-mono",
     "departure-mono",
     "clean-7x12",
     "unixel",
-    "jacquarda-bastarda-9",
-    "cozette"
+    "jacquarda-bastarda-9"
    ],
    "italic": false,
    "weight-class": "light",
@@ -10368,11 +10620,11 @@
    "bytes": 536648,
    "similar": [
     "px437-mbytepc230-8x16",
+    "quanta-strike-12-mono",
     "departure-mono",
     "clean-7x12",
     "unixel",
-    "jacquarda-bastarda-9",
-    "cozette"
+    "jacquarda-bastarda-9"
    ],
    "italic": false,
    "weight-class": "light",
@@ -10431,12 +10683,12 @@
    "license_file": "fonts/leggie-12/LICENSE.txt",
    "bytes": 152766,
    "similar": [
+    "tamzen-7x13",
+    "quanta-strike-12-mono",
     "departure-mono",
     "px437-mbytepc230-ega",
     "marumoji-14",
-    "pixel-operator-16",
-    "cherry-13-r",
-    "cozette"
+    "pixel-operator-16"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -10497,8 +10749,8 @@
     "mplus-bitmap-system-10-bold",
     "shinonome-14-bold",
     "px437-dos-v-twn16",
-    "fixed-6x13b",
-    "pellet-sans-bold"
+    "tamzen-7x13-bold",
+    "fixed-6x13b"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -10555,12 +10807,12 @@
    "license_file": "fonts/leggie-12bi/LICENSE.txt",
    "bytes": 48768,
    "similar": [
+    "tamzen-8x15-bold",
     "pixel-operator-16-bold",
     "clean-9x15-bold",
     "fixed-6x13o",
     "pixel-operator-mono-16-bold",
-    "px437-acm-vga-9x14",
-    "mplus-bitmap-system-10-bold"
+    "anakron"
    ],
    "italic": true,
    "weight-class": "bold",
@@ -10617,11 +10869,11 @@
    "bytes": 48763,
    "similar": [
     "fixed-6x13o",
+    "tamzen-8x15",
     "clean-6x12-italic",
     "uw-ttyp0-18-italic",
     "unifont",
-    "efont-unicode-16",
-    "kenney-mini"
+    "efont-unicode-16"
    ],
    "italic": true,
    "weight-class": "regular",
@@ -10680,12 +10932,12 @@
    "license_file": "fonts/leggie-18/LICENSE.txt",
    "bytes": 316447,
    "similar": [
+    "tamzen-8x15",
+    "quanta-strike-14-mono",
     "fixed-9x18",
     "limes-18",
     "efont-unicode-16",
-    "unifont",
-    "galmuri-14",
-    "px437-olivettithin-9x14"
+    "unifont"
    ],
    "italic": false,
    "weight-class": "light",
@@ -10742,12 +10994,12 @@
    "license_file": "fonts/leggie-18b/LICENSE.txt",
    "bytes": 101082,
    "similar": [
+    "quanta-strike-18-mono",
     "clean-9x15-bold",
     "fixed-9x18b",
     "limes-18-bold",
     "px437-dos-v-twn16",
-    "px437-wang-pro-mono",
-    "pixel-operator-hb-16"
+    "pix-cyrillic"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -10807,9 +11059,9 @@
     "fixed-6x13o",
     "clean-9x15-bold",
     "limes-18-bold",
+    "quanta-strike-18-mono",
     "pixel-operator-hb-16",
-    "unifont",
-    "px437-wang-pro-mono"
+    "unifont"
    ],
    "italic": true,
    "weight-class": "regular",
@@ -10865,12 +11117,12 @@
    "license_file": "fonts/leggie-18i/LICENSE.txt",
    "bytes": 101084,
    "similar": [
+    "tamzen-8x15",
     "uw-ttyp0-18-italic",
     "unifont",
     "efont-unicode-16",
     "fixed-9x18",
-    "limes-18",
-    "px437-olivettithin-9x14"
+    "limes-18"
    ],
    "italic": true,
    "weight-class": "light",
@@ -10929,12 +11181,12 @@
    "license_file": "fonts/leggie-24/LICENSE.txt",
    "bytes": 541508,
    "similar": [
+    "quanta-strike-14-mono",
     "limes-24-bold",
+    "tamzen-8x15",
     "spleen-16x32",
     "efont-unicode-16",
-    "unifont",
-    "px437-wang-pro-mono",
-    "px437-ibm-model3x-alt3"
+    "unifont"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -10991,12 +11243,12 @@
    "license_file": "fonts/leggie-24b/LICENSE.txt",
    "bytes": 173023,
    "similar": [
+    "quanta-strike-18-mono",
     "px437-dos-v-twn16",
     "limes-18-bold",
     "px437-wang-pro-mono",
-    "carreau",
-    "clean-9x15-bold",
-    "jersey-15"
+    "pix-cyrillic",
+    "carreau"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -11053,12 +11305,12 @@
    "license_file": "fonts/leggie-24bi/LICENSE.txt",
    "bytes": 173030,
    "similar": [
+    "quanta-strike-18-mono",
     "jersey-15",
+    "pix-cyrillic",
     "px437-wang-pro-mono",
     "clean-9x15-bold",
-    "limes-18-bold",
-    "pixel-operator-16-bold",
-    "pixel-operator-mono-16-bold"
+    "limes-18-bold"
    ],
    "italic": true,
    "weight-class": "bold",
@@ -11117,9 +11369,9 @@
     "unifont",
     "efont-unicode-16",
     "limes-32",
-    "spleen-16x32",
-    "px437-olivettithin-9x14",
-    "px437-wang-pro-mono"
+    "quanta-strike-14-mono",
+    "tamzen-8x15",
+    "spleen-16x32"
    ],
    "italic": true,
    "weight-class": "regular",
@@ -11323,11 +11575,11 @@
    "bytes": 175085,
    "similar": [
     "px437-olivettithin-8x14",
+    "quanta-strike-14-mono",
     "gohufont-14",
     "px437-ibm-model3x-alt3",
     "fixed-9x15",
-    "leggie-18",
-    "efont-unicode-16"
+    "leggie-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -11393,11 +11645,11 @@
    "bytes": 175095,
    "similar": [
     "pxplus-toshibasat-8x14",
+    "quanta-strike-18",
     "px437-phoenixvga-8x14",
     "fixed-8x13b",
-    "maruminya-12",
-    "mplus-bitmap-sans-12-bold",
-    "galmuri-mono-9"
+    "sergamon",
+    "maruminya-12"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -11464,9 +11716,9 @@
     "px437-ibm-model3x-alt4",
     "px437-olivettithin-8x16",
     "uw-ttyp0-16",
+    "tamzen-8x16",
     "gohufont-14",
-    "clean-8x16",
-    "fixed-9x15"
+    "clean-8x16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -11600,12 +11852,12 @@
    "license_file": "fonts/limes-18/LICENSE.txt",
    "bytes": 270773,
    "similar": [
+    "quanta-strike-14-mono",
     "fixed-9x15",
     "px437-olivettithin-8x14",
     "px437-ibm-model3x-alt3",
     "leggie-18",
-    "uw-ttyp0-18",
-    "gohufont-14"
+    "uw-ttyp0-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -11673,9 +11925,9 @@
     "leggie-18b",
     "fixed-10x20",
     "px437-acm-vga-9x14",
+    "quanta-strike-18-mono",
     "px437-dos-v-twn16",
-    "gohufont-14b",
-    "uw-ttyp0-18-bold"
+    "gohufont-14b"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -11739,12 +11991,12 @@
    "license_file": "fonts/limes-20/LICENSE.txt",
    "bytes": 300011,
    "similar": [
+    "quanta-strike-16-mono",
     "fixed-9x15",
     "uw-ttyp0-18",
     "px437-ibm-model3x-alt3",
     "px437-dos-v-re-prc19",
-    "leggie-18",
-    "gohufont-14"
+    "leggie-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -11812,9 +12064,9 @@
     "fixed-10x20",
     "px437-nec-apc3-8x16",
     "spleen-12x24",
+    "quanta-strike-20-mono",
     "uw-ttyp0-18-bold",
-    "px437-dos-v-twn19",
-    "gohufont-14"
+    "px437-dos-v-twn19"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -11878,12 +12130,12 @@
    "license_file": "fonts/limes-22/LICENSE.txt",
    "bytes": 358488,
    "similar": [
+    "quanta-strike-16-mono",
+    "tamzen-10x20",
     "uw-ttyp0-18",
     "px437-dos-v-re-prc19",
     "fixed-9x15",
-    "leggie-18",
-    "px437-olivettithin-8x16",
-    "ayu-20-gothic"
+    "leggie-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -11952,8 +12204,8 @@
     "spleen-12x24",
     "px437-nec-apc3-8x16",
     "px437-ibm-model3x-alt4",
-    "gohufont-14",
-    "uw-ttyp0-18-bold"
+    "quanta-strike-20-mono",
+    "gohufont-14"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12017,12 +12269,12 @@
    "license_file": "fonts/limes-24/LICENSE.txt",
    "bytes": 422280,
    "similar": [
+    "tamzen-10x20",
     "uw-ttyp0-18",
     "fixed-9x18",
     "leggie-18",
-    "px437-dos-v-re-prc19",
-    "galmuri-14",
-    "ayu-20-gothic"
+    "quanta-strike-16-mono",
+    "px437-dos-v-re-prc19"
    ],
    "italic": false,
    "weight-class": "light",
@@ -12089,10 +12341,10 @@
    "similar": [
     "spleen-12x24",
     "px437-ibm-model3x-alt3",
+    "quanta-strike-20-mono",
     "leggie-24",
     "gohufont-14",
-    "px437-olivettithin-8x14",
-    "fixed-9x15"
+    "px437-olivettithin-8x14"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12158,10 +12410,10 @@
    "similar": [
     "spleen-12x24",
     "seven-fifteen",
+    "quanta-strike-16",
     "px437-ibm-model3x-alt3",
     "pxplus-cordata-ppc-21",
-    "plain-pixel",
-    "gohufont-14"
+    "plain-pixel"
    ],
    "italic": false,
    "weight-class": "light",
@@ -12228,10 +12480,10 @@
    "similar": [
     "spleen-16x32",
     "pxplus-cordata-ppc-21",
+    "quanta-strike-20-mono",
     "px437-ibm-model3x-alt3",
     "leggie-24",
-    "gohufont-14",
-    "fixed-10x20"
+    "gohufont-14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -12299,8 +12551,8 @@
     "leggie-24",
     "pxplus-cordata-ppc-21",
     "seven-fifteen",
-    "px437-ibm-ps-55-re",
-    "galmuri-14"
+    "quanta-strike-20-mono",
+    "px437-ibm-ps-55-re"
    ],
    "italic": false,
    "weight-class": "light",
@@ -12366,11 +12618,11 @@
    "bytes": 730618,
    "similar": [
     "spleen-16x32",
+    "quanta-strike-32",
     "leggie-24",
     "px437-dos-v-re-jpn30",
     "pxplus-cordata-ppc-21",
-    "jersey-20",
-    "seven-fifteen"
+    "jersey-20"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12549,8 +12801,8 @@
     "clean-6x13",
     "cherry-11-r",
     "leggie-12",
-    "departure-mono",
-    "cozette"
+    "tamzen-7x14",
+    "departure-mono"
    ],
    "italic": false,
    "weight-class": "light",
@@ -13262,12 +13514,12 @@
    "family": "Micro 5",
    "variant": "Regular",
    "similar": [
+    "quanta-strike-12",
     "kiosk-7x7",
     "pixel-operator-mono-16",
     "fusion-pixel-8-proportional",
     "px437-compis",
-    "tiny5",
-    "pixelzone"
+    "tiny5"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -13838,10 +14090,10 @@
    "similar": [
     "pixel-code",
     "nf-pixels",
+    "quanta-strike-10",
     "kenney-pixel",
     "scientifica",
-    "mplus-bitmap-sans-10",
-    "carreau-light"
+    "mplus-bitmap-sans-10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -13898,8 +14150,8 @@
     "kenney-mini",
     "nf-pixels",
     "px437-olivettithin-9x14",
-    "ark-pixel-10-proportional",
-    "fusion-pixel-10-proportional"
+    "quanta-strike-10",
+    "ark-pixel-10-proportional"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -13955,12 +14207,12 @@
    "license_file": "fonts/mplus-bitmap-10/LICENSE.txt",
    "bytes": 1041456,
    "similar": [
+    "tamzen-6x12",
     "clean-6x12",
     "px437-ibm-xga-ai-7x15",
     "retro-pixel-cute-mono",
     "kiosk-9x9",
-    "fairfax-hax",
-    "px437-robotron-a7100"
+    "fairfax-hax"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -14076,9 +14328,9 @@
     "galmuri-9",
     "ark-pixel-12",
     "fusion-pixel-12",
+    "jelly-pixel-12",
     "shinonome-14",
-    "nf-pixels",
-    "fixed-6x13"
+    "nf-pixels"
    ],
    "italic": false,
    "weight-class": "light",
@@ -14248,7 +14500,7 @@
     "fusion-pixel-10-proportional",
     "abacus-11",
     "tessera-11",
-    "pellet-sans"
+    "quanta-strike-10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -14301,11 +14553,11 @@
    "bytes": 17125,
    "similar": [
     "pellet-sans-bold",
+    "tamzen-7x13-bold",
     "kiosk-9x9-bold",
     "wayfarer",
     "not-jam-ui-condensed-16",
-    "fixed-7x13b",
-    "fairfax-bold"
+    "fixed-7x13b"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -14360,8 +14612,8 @@
     "tessera-11",
     "ark-pixel-12",
     "fusion-pixel-12",
-    "galmuri-mono-11",
-    "proggy-tiny"
+    "jelly-pixel-12",
+    "galmuri-mono-11"
    ],
    "italic": false,
    "weight-class": "light",
@@ -14416,9 +14668,9 @@
     "fixed-9x15b",
     "ark-pixel-12",
     "fusion-pixel-12",
+    "jelly-pixel-12",
     "proggy-tiny",
-    "pxplus-toshibasat-8x14",
-    "clean-6x12"
+    "tamzen-6x12"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -14474,7 +14726,7 @@
     "fusion-pixel-10-proportional",
     "abacus-11",
     "tessera-11",
-    "pellet-sans"
+    "quanta-strike-10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -14526,12 +14778,12 @@
    "license_file": "fonts/mplus-bitmap-system-10-bold/LICENSE.txt",
    "bytes": 17701,
    "similar": [
+    "tamzen-7x13-bold",
     "pellet-sans-bold",
     "fixed-7x13b",
     "not-jam-ui-condensed-16",
     "pixel-operator-mono-16-bold",
-    "wayfarer",
-    "kiosk-9x9-bold"
+    "wayfarer"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -14758,12 +15010,12 @@
    "family": "NF Pixels",
    "variant": "Regular",
    "similar": [
+    "quanta-strike-10",
     "mplus-bitmap-sans-10",
     "pellet-mono",
     "fixed-6x12",
     "carreau-light",
-    "ark-pixel-12-proportional",
-    "fusion-pixel-12-proportional"
+    "ark-pixel-12-proportional"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -14826,9 +15078,9 @@
     "efont-unicode-12",
     "pixel-operator-mono-16",
     "pixel-operator-hb-16",
+    "tamzen-8x15-bold",
     "px437-olivettithin-9x14",
-    "fairfax-serif",
-    "fixed-9x18"
+    "fairfax-serif"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -14886,7 +15138,7 @@
     "not-jam-play-19",
     "px437-nix8810-m15",
     "not-jam-glasgow-13",
-    "not-jam-third-dimension-15"
+    "pixellari"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -14939,11 +15191,11 @@
    "variant": "Regular",
    "similar": [
     "not-jam-serif-12",
+    "pixellari",
     "px437-tridentearly-8x8",
     "unscii-8-alt",
     "pixel-operator-hb-8",
-    "px437-nec-multispeed-bold",
-    "pixel-operator-mono-8-bold"
+    "px437-nec-multispeed-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -15116,7 +15368,7 @@
     "unscii-8",
     "pixel-operator-hb-8",
     "pixel-operator-mono-8-bold",
-    "not-jam-scrawl-9"
+    "bescii"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -15577,8 +15829,8 @@
     "px437-sanyombc16",
     "not-jam-mono-old-peculiar-8",
     "unscii-8-thin",
-    "not-jam-mono-casual-10",
-    "not-jam-novel-13"
+    "changban-song-16",
+    "bescii"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -15634,9 +15886,9 @@
     "unscii-8-alt",
     "pxplus-tandy1k-ii-200l",
     "px437-sigma-rm-8x8",
+    "bescii",
     "not-jam-mono-clean-8",
-    "pixel-operator-mono-8-bold",
-    "not-jam-mono-prophet-8"
+    "pixel-operator-mono-8-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -15747,10 +15999,10 @@
    "similar": [
     "px437-ati-smallw-6x8",
     "px437-telepc",
+    "quanta-strike-16",
     "gohufont-14",
     "sony-fixed-8x16",
-    "limes-16",
-    "fixed-9x15"
+    "limes-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -15808,7 +16060,7 @@
     "unscii-8-tall",
     "not-jam-glasgow-13",
     "px437-cl-eagleii-8x16",
-    "fixed-8x13b"
+    "pixellari"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -15976,10 +16228,10 @@
    "similar": [
     "px437-epsonmga-mono",
     "px437-tridentearly-9x8",
+    "pixellari",
+    "bescii",
     "coin-slot",
-    "unscii-16",
-    "not-jam-blackletter-13",
-    "pixel-operator-mono-8-bold"
+    "unscii-16"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -16032,10 +16284,10 @@
    "similar": [
     "px437-igs-vga-8x16",
     "px437-epsonmga-mono",
+    "pixellari",
     "spleen-8x16",
     "not-jam-blackletter-13",
-    "moeum",
-    "moja"
+    "moeum"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -16089,11 +16341,11 @@
    "variant": "Regular",
    "similar": [
     "px437-master-512-m7-bold",
+    "pixellari",
     "not-jam-atomic-20",
     "not-jam-giant-ui-22",
     "bore-blasters-16",
-    "not-jam-blackletter-13",
-    "not-jam-serif-12"
+    "not-jam-blackletter-13"
    ],
    "italic": false,
    "weight-class": "light",
@@ -16204,10 +16456,10 @@
    "similar": [
     "mplus-bitmap-system-10-bold",
     "curie-bold",
+    "tamzen-7x14-bold",
     "px437-cl-stingray-8x19-bold",
     "fixed-7x14b",
-    "retro-pixel-thick",
-    "pellet-sans-bold"
+    "retro-pixel-thick"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -16270,10 +16522,10 @@
    "similar": [
     "scientifica",
     "nf-pixels",
+    "quanta-strike-10-mono",
     "mplus-bitmap-system-10",
     "creep2",
-    "fixed-6x12",
-    "ark-pixel-12-proportional"
+    "tamzen-5x9"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -16400,11 +16652,11 @@
    "bytes": 102180,
    "similar": [
     "mplus-bitmap-system-10-bold",
+    "tamzen-7x13-bold",
     "not-jam-ui-condensed-16",
     "fixed-7x13b",
     "pixel-operator-mono-16-bold",
-    "kiosk-9x9-bold",
-    "pixel-operator-16-bold"
+    "kiosk-9x9-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -16467,6 +16719,65 @@
    ],
    "italic": false,
    "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "pix-cyrillic",
+   "name": "Pix Cyrillic",
+   "author": "Zacchary Dempsey-Plante and lotva",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Pix Cyrillic by Zacchary Dempsey-Plante and lotva, SIL Open Font License 1.1",
+   "source": "https://github.com/lotva/pix-cyrillic",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "game",
+    "ui"
+   ],
+   "added": "2026-12-23",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Cyrillic"
+   ],
+   "stroke": 2,
+   "weight": 0.182,
+   "width": 0.813,
+   "slant": 0,
+   "x-ratio": 0.727,
+   "preview": "previews/pix-cyrillic.txt",
+   "height": 19,
+   "ascent": 15,
+   "descent": 4,
+   "cap-height": 11,
+   "x-height": 8,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 401,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 99,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pix-cyrillic/pix-cyrillic.txt",
+   "license_file": "fonts/pix-cyrillic/LICENSE.txt",
+   "bytes": 76822,
+   "family": "Pix Cyrillic",
+   "variant": "Regular",
+   "similar": [
+    "pixel-operator-16-bold",
+    "pixel-operator-mono-16-bold",
+    "jersey-15",
+    "fixed-9x18b",
+    "px437-wang-pro-mono",
+    "tamzen-8x15-bold"
+   ],
+   "italic": false,
+   "weight-class": "regular",
    "width-class": "normal"
   },
   {
@@ -16580,7 +16891,7 @@
     "kiosk-9x9-bold",
     "mplus-bitmap-10-bold",
     "retro-pixel-thick",
-    "jersey-10"
+    "tamzen-7x13-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -16640,10 +16951,10 @@
    "similar": [
     "monocraft",
     "nf-pixels",
+    "quanta-strike-10",
     "pellet-mono",
     "kenney-pixel",
-    "creep2",
-    "scientifica"
+    "creep2"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -16695,11 +17006,11 @@
    "bytes": 31644,
    "similar": [
     "departure-mono",
+    "quanta-strike-12-mono",
+    "tamzen-7x14",
     "unixel",
     "leggie-12",
-    "jacquarda-bastarda-9",
-    "px437-mbytepc230-mono",
-    "uw-ttyp0-14"
+    "jacquarda-bastarda-9"
    ],
    "italic": false,
    "weight-class": "light",
@@ -16752,11 +17063,11 @@
    "bytes": 35297,
    "similar": [
     "pixel-operator-mono-hb-16",
+    "tamzen-8x15-bold",
+    "anakron",
+    "pix-cyrillic",
     "fixed-9x18b",
-    "clean-9x15-bold",
-    "px437-wang-pro-mono",
-    "uw-ttyp0-22-bold",
-    "jersey-15"
+    "clean-9x15-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -16869,9 +17180,9 @@
     "px437-master-512",
     "pixel-operator-mono-hb-8",
     "px437-nec-multispeed-bold",
+    "bescii",
     "unscii-8",
-    "not-jam-mono-old-peculiar-8",
-    "not-jam-blackletter-13"
+    "not-jam-mono-old-peculiar-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -16922,12 +17233,12 @@
    "license_file": "fonts/pixel-operator-hb-16/LICENSE.txt",
    "bytes": 37430,
    "similar": [
+    "tamzen-8x15-bold",
     "pixel-operator-mono-hb-16",
+    "anakron",
     "px437-wang-pro-mono",
-    "fixed-9x18b",
-    "clean-9x15-bold",
-    "efont-unicode-14",
-    "leggie-18b"
+    "pix-cyrillic",
+    "fixed-9x18b"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -16981,10 +17292,10 @@
    "similar": [
     "pixel-operator-mono-hb-8",
     "px437-master-512",
+    "bescii",
     "px437-nec-multispeed-bold",
     "unscii-8",
-    "not-jam-faithless-9",
-    "not-jam-mono-old-peculiar-8"
+    "not-jam-faithless-9"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -17037,11 +17348,11 @@
    "bytes": 35352,
    "similar": [
     "pixel-operator-mono-hb-16",
+    "tamzen-8x15-bold",
+    "anakron",
+    "pix-cyrillic",
     "fixed-9x18b",
-    "clean-9x15-bold",
-    "uw-ttyp0-22-bold",
-    "px437-wang-pro-mono",
-    "px437-acm-vga-9x14"
+    "clean-9x15-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -17095,10 +17406,10 @@
    "similar": [
     "px437-compis",
     "efont-unicode-12",
+    "quanta-strike-14",
     "px437-olivettithin-9x14",
     "fixed-9x18",
-    "uw-ttyp0-18",
-    "leggie-18"
+    "uw-ttyp0-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -17152,11 +17463,11 @@
    "bytes": 35595,
    "similar": [
     "pixel-operator-16-bold",
+    "pix-cyrillic",
+    "tamzen-8x15-bold",
     "uw-ttyp0-22-bold",
-    "jersey-15",
-    "unscii-16",
-    "px437-wang-pro-mono",
-    "fixed-9x18b"
+    "anakron",
+    "jersey-15"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -17269,11 +17580,11 @@
    "bytes": 18531,
    "similar": [
     "pixel-operator-hb-8",
+    "bescii",
     "unscii-8",
     "px437-tridentearly-8x8",
     "px437-master-512",
-    "not-jam-mono-old-peculiar-8",
-    "not-jam-faithless-9"
+    "not-jam-mono-old-peculiar-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -17326,11 +17637,11 @@
    "bytes": 37729,
    "similar": [
     "pixel-operator-16-bold",
+    "tamzen-8x15-bold",
+    "pix-cyrillic",
+    "anakron",
     "uw-ttyp0-22-bold",
-    "jersey-15",
-    "fixed-9x18b",
-    "px437-wang-pro-mono",
-    "clean-9x15-bold"
+    "jersey-15"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -17385,10 +17696,10 @@
    "similar": [
     "pixel-operator-hb-8",
     "px437-master-512",
+    "bescii",
     "unscii-8",
     "px437-tridentearly-8x8",
-    "not-jam-mono-old-peculiar-8",
-    "not-jam-faithless-9"
+    "not-jam-mono-old-peculiar-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -17441,11 +17752,11 @@
    "bytes": 31714,
    "similar": [
     "departure-mono",
+    "quanta-strike-12-mono",
+    "tamzen-7x14",
     "unixel",
     "jacquarda-bastarda-9",
-    "px437-mbytepc230-mono",
-    "uw-ttyp0-14",
-    "leggie-12"
+    "px437-mbytepc230-mono"
    ],
    "italic": false,
    "weight-class": "light",
@@ -17499,11 +17810,11 @@
    "bytes": 35319,
    "similar": [
     "pixel-operator-mono-hb-16",
+    "tamzen-8x15-bold",
+    "anakron",
+    "pix-cyrillic",
     "clean-9x15-bold",
-    "fixed-9x18b",
-    "px437-acm-vga-9x14",
-    "uw-ttyp0-22-bold",
-    "px437-wang-pro-mono"
+    "fixed-9x18b"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -17561,11 +17872,69 @@
     "pixtile",
     "pixel-operator-mono-8",
     "not-jam-mono-casual-10",
-    "fixed-6x10"
+    "changban-song-16"
    ],
    "italic": false,
    "weight-class": "regular",
    "width-class": "wide"
+  },
+  {
+   "slug": "pixellari",
+   "name": "Pixellari",
+   "author": "Zacchary Dempsey-Plante",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Pixellari by Zacchary Dempsey-Plante, SIL Open Font License 1.1",
+   "source": "https://github.com/zedseven/Pixellari",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "game",
+    "ui"
+   ],
+   "added": "2026-12-23",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 2,
+   "weight": 0.182,
+   "width": 0.815,
+   "slant": 0,
+   "x-ratio": 0.727,
+   "preview": "previews/pixellari.txt",
+   "height": 16,
+   "ascent": 12,
+   "descent": 4,
+   "cap-height": 11,
+   "x-height": 8,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 317,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 99,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/pixellari/pixellari.txt",
+   "license_file": "fonts/pixellari/LICENSE.txt",
+   "bytes": 50638,
+   "family": "Pixellari",
+   "variant": "Regular",
+   "similar": [
+    "px437-acm-vga-9x16",
+    "px437-master-512-m7",
+    "tamzen-8x16-bold",
+    "not-jam-serif-12",
+    "clean-8x12-bold",
+    "pix-cyrillic"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
   },
   {
    "slug": "pixelzone",
@@ -17619,12 +17988,12 @@
    "license_file": "fonts/pixelzone/LICENSE.txt",
    "bytes": 115966,
    "similar": [
+    "quanta-strike-12-bold",
     "micro-5",
     "pxplus-toshibasat-9x14",
+    "sergamon",
     "retro-pixel-thick",
-    "px437-tridentearly-9x14",
-    "tiny5",
-    "wayfarer"
+    "px437-tridentearly-9x14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -17981,10 +18350,10 @@
    "similar": [
     "ark-pixel-12",
     "fusion-pixel-12",
+    "jelly-pixel-12",
     "mplus-bitmap-sans-12",
     "shinonome-12",
-    "gohufont-11",
-    "limes-12"
+    "gohufont-11"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -18397,10 +18766,10 @@
    "similar": [
     "px437-dos-v-twn19",
     "clean-8x16-bold",
+    "pixellari",
     "px437-att-pc6300",
     "gohufont-14b",
-    "px437-apricot-mono",
-    "limes-20-bold"
+    "tamzen-8x16-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -18572,12 +18941,12 @@
    "bytes": 42262,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "tamzen-8x16-bold",
     "px437-dos-v-twn19",
+    "pixellari",
     "px437-apricot-mono",
-    "uw-ttyp0-18-bold",
-    "clean-8x16-bold",
-    "px437-ibm-xga-ai-12x23",
-    "px437-ibm-model3x-alt1"
+    "pix-cyrillic",
+    "uw-ttyp0-18-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -18635,8 +19004,8 @@
     "pixel-operator-hb-8",
     "pixel-operator-mono-hb-8",
     "px437-le-model-d-cga",
-    "px437-nec-multispeed-bold",
-    "px437-tridentearly-8x8"
+    "bescii",
+    "px437-nec-multispeed-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -20054,7 +20423,7 @@
     "not-jam-ui-condensed-16",
     "wayfarer",
     "mplus-bitmap-10-bold",
-    "fairfax-bold"
+    "tamzen-7x14-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -20172,7 +20541,7 @@
     "pxplus-toshibatxl2-8x16",
     "fixed-9x15",
     "px437-apricotxenc",
-    "uw-ttyp0-18"
+    "quanta-strike-14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -20348,8 +20717,8 @@
     "px437-olivettithin-9x16",
     "px437-ibm-dos-iso9",
     "px437-robotron-a7100",
-    "px437-dos-v-re-prc19",
-    "uw-ttyp0-16"
+    "quanta-strike-14",
+    "px437-dos-v-re-prc19"
    ],
    "italic": false,
    "weight-class": "light",
@@ -20582,11 +20951,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "px437-dos-v-re-prc16",
+    "quanta-strike-14",
     "pxplus-toshibatxl2-8x16",
     "limes-18",
     "fixed-9x15",
-    "ayu-18-gothic",
-    "sony-fixed-8x16"
+    "ayu-18-gothic"
    ],
    "italic": false,
    "weight-class": "light",
@@ -20641,11 +21010,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "uw-ttyp0-18",
+    "quanta-strike-14",
     "px437-dos-v-re-prc19",
     "limes-20",
     "fixed-9x15",
-    "ayu-18-gothic",
-    "pxplus-toshibatxl2-8x16"
+    "ayu-18-gothic"
    ],
    "italic": false,
    "weight-class": "light",
@@ -20940,7 +21309,7 @@
     "kappa-20",
     "galmuri-14",
     "px437-olivettithin-8x14",
-    "uw-ttyp0-18"
+    "quanta-strike-14-mono"
    ],
    "italic": false,
    "weight-class": "light",
@@ -21114,10 +21483,10 @@
    "similar": [
     "px437-compaqthin-8x14",
     "pxplus-toshibatxl2-8x16",
+    "quanta-strike-14",
     "px437-olivettithin-8x14",
     "px437-ibm-model3x-alt3",
-    "limes-18",
-    "shinonome-16"
+    "limes-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -21171,12 +21540,12 @@
    "bytes": 45061,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "quanta-strike-14",
     "uw-ttyp0-18",
     "limes-20",
     "px437-compaqthin-8x14",
     "px437-olivettithin-8x14",
-    "px437-robotron-a7100",
-    "pxplus-toshibatxl2-8x16"
+    "px437-robotron-a7100"
    ],
    "italic": false,
    "weight-class": "light",
@@ -21235,7 +21604,7 @@
     "leggie-18b",
     "clean-8x14-bold",
     "limes-18-bold",
-    "fixed-10x20"
+    "quanta-strike-18-mono"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -22471,10 +22840,10 @@
    "similar": [
     "uw-ttyp0-16",
     "px437-olivettithin-8x16",
+    "tamzen-8x16",
     "limes-16",
     "px437-robotron-a7100",
-    "px437-siemens-pc-d",
-    "px437-apricot-mono"
+    "px437-siemens-pc-d"
    ],
    "italic": false,
    "weight-class": "light",
@@ -22530,10 +22899,10 @@
    "similar": [
     "px437-olivettithin-8x16",
     "px437-robotron-a7100",
+    "tamzen-8x16",
     "uw-ttyp0-16",
     "limes-16",
-    "px437-ibm-dos-iso8",
-    "clean-8x16"
+    "px437-ibm-dos-iso8"
    ],
    "italic": false,
    "weight-class": "light",
@@ -22590,9 +22959,9 @@
     "gohufont-14",
     "px437-olivettithin-8x14",
     "px437-apricotxenc",
+    "quanta-strike-16",
     "limes-18",
-    "fixed-9x15",
-    "px437-sperrypc-8x16"
+    "fixed-9x15"
    ],
    "italic": false,
    "weight-class": "light",
@@ -22651,7 +23020,7 @@
     "px437-robotron-a7100",
     "uw-ttyp0-16",
     "px437-ibm-dos-iso8",
-    "px437-ibm-dos-iso9"
+    "tamzen-8x16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -22823,12 +23192,12 @@
    "bytes": 77577,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "tamzen-10x20-bold",
     "pxplus-ibm-xga-ai-12x20",
     "pxplus-cordata-ppc-21",
     "uw-ttyp0-16",
     "pxplus-cordata-ppc-400",
-    "proggy-clean",
-    "px437-ibm-model3x-alt1"
+    "proggy-clean"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -22882,12 +23251,12 @@
    "bytes": 32107,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "tamzen-6x12",
     "clean-6x12",
     "mplus-bitmap-10",
     "px437-tsengeva-132-6x14",
     "spleen-6x12",
-    "retro-pixel-cute-mono",
-    "pixel-ae"
+    "retro-pixel-cute-mono"
    ],
    "italic": false,
    "weight-class": "light",
@@ -23298,9 +23667,9 @@
     "pixel-operator-8-bold",
     "pixel-operator-mono-hb-8",
     "px437-nec-multispeed-bold",
+    "bescii",
     "px437-acm-vga-9x8",
-    "unscii-8",
-    "px437-tridentearly-8x8"
+    "unscii-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -23414,12 +23783,12 @@
    "bytes": 47345,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "pixellari",
     "px437-ibm-xga-ai-12x23",
     "px437-acm-vga-9x16",
+    "tamzen-8x16-bold",
     "pxplus-ibm-xga-ai-12x20",
-    "not-jam-serif-11",
-    "pxplus-cordata-ppc-400",
-    "px437-apricot-mono"
+    "not-jam-serif-11"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -23475,11 +23844,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "not-jam-third-dimension-15",
+    "pixellari",
     "px437-acm-vga-8x16",
     "px437-master-512-bold",
     "px437-att-pc6300",
-    "px437-tandy1k-i-225l",
-    "not-jam-atomic-20"
+    "px437-tandy1k-i-225l"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -23535,10 +23904,10 @@
    "similar": [
     "kirsch",
     "clean-7x12",
+    "quanta-strike-12-mono",
     "departure-mono",
     "cozette",
-    "unixel",
-    "pixel-operator-16"
+    "unixel"
    ],
    "italic": false,
    "weight-class": "light",
@@ -23652,11 +24021,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "cozette",
+    "quanta-strike-12-mono",
     "clean-6x10",
     "cherry-11-r",
     "departure-mono",
-    "marumoji-14",
-    "leggie-12"
+    "marumoji-14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -23710,12 +24079,12 @@
    "bytes": 37187,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "quanta-strike-12-mono",
     "departure-mono",
+    "tamzen-7x14",
     "cherry-11-r",
     "cozette",
-    "clean-7x14",
-    "marumoji-14",
-    "leggie-12"
+    "clean-7x14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -24010,8 +24379,8 @@
     "px437-master-512",
     "pixel-operator-mono-8-bold",
     "px437-tridentearly-8x8",
-    "unscii-8",
-    "px437-acm-vga-9x8"
+    "bescii",
+    "unscii-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -24187,8 +24556,8 @@
     "px437-acer-vga-8x8",
     "px437-tridentearly-8x8",
     "px437-ami-ega-8x8",
-    "pxplus-tandy1k-ii-200l",
-    "pixel-operator-mono-8-bold"
+    "bescii",
+    "pxplus-tandy1k-ii-200l"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -24246,8 +24615,8 @@
     "px437-tridentearly-9x8",
     "px437-nix8810-m35",
     "px437-wang-pro-color",
-    "pixel-operator-mono-8-bold",
-    "px437-eaglespcga-alt2"
+    "bescii",
+    "pixel-operator-mono-8-bold"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -24362,10 +24731,10 @@
    "similar": [
     "px437-ibm-model3x-alt2",
     "px437-robotron-a7100",
+    "tamzen-8x16",
     "uw-ttyp0-16",
     "limes-16",
-    "clean-8x16",
-    "px437-ibm-dos-iso8"
+    "clean-8x16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -24420,11 +24789,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "leggie-18",
+    "quanta-strike-14",
+    "tamzen-8x15",
     "efont-unicode-16",
     "unifont",
-    "limes-18",
-    "fixed-8x13",
-    "rhinegrid"
+    "limes-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -24482,8 +24851,8 @@
     "px437-robotron-a7100",
     "px437-ibm-model3x-alt2",
     "px437-ibm-dos-iso8",
-    "uw-ttyp0-16",
-    "limes-16"
+    "tamzen-8x16",
+    "uw-ttyp0-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -25542,10 +25911,10 @@
    "similar": [
     "px437-ibm-model3x-alt2",
     "px437-olivettithin-8x16",
+    "tamzen-8x16",
     "limes-16",
     "uw-ttyp0-16",
-    "px437-ibm-dos-iso8",
-    "px437-ibm-dos-iso9"
+    "px437-ibm-dos-iso8"
    ],
    "italic": false,
    "weight-class": "light",
@@ -26366,12 +26735,12 @@
    "bytes": 38200,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "quanta-strike-14-mono",
     "limes-14",
     "shinonome-16",
     "px437-olivettithin-8x14",
     "px437-ibm-model3x-alt3",
-    "px437-apricotxenc",
-    "galmuri-11"
+    "px437-apricotxenc"
    ],
    "italic": false,
    "weight-class": "light",
@@ -26782,9 +27151,9 @@
     "px437-siemens-pc-d",
     "limes-16",
     "px437-ibm-model3x-alt4",
+    "tamzen-10x20",
     "px437-robotron-a7100",
-    "uw-ttyp0-16",
-    "px437-ibm-dos-iso8"
+    "uw-ttyp0-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -26841,9 +27210,9 @@
     "px437-siemens-pc-d",
     "limes-16",
     "px437-ibm-model3x-alt4",
+    "tamzen-10x20",
     "uw-ttyp0-16",
-    "px437-ibm-dos-iso8",
-    "px437-robotron-a7100"
+    "px437-ibm-dos-iso8"
    ],
    "italic": false,
    "weight-class": "light",
@@ -27078,8 +27447,8 @@
     "pxplus-toshibatxl2-8x16",
     "shinonome-16",
     "sony-fixed-8x16",
-    "px437-compaqthin-8x14",
-    "px437-ibm-model3x-alt3"
+    "quanta-strike-16",
+    "px437-compaqthin-8x14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -27312,10 +27681,10 @@
    "similar": [
     "pxplus-toshibasat-9x14",
     "pxplus-rainbow100-re-40",
+    "sergamon",
     "limes-14-bold",
     "pxplus-ibm-ega-8x14",
-    "pxplus-ibm-vga-8x14",
-    "fixed-8x13b"
+    "pxplus-ibm-vga-8x14"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -27900,12 +28269,12 @@
    "bytes": 19916,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "bescii",
     "pixel-operator-mono-8-bold",
     "unscii-8-alt",
     "px437-nix8810-m35",
     "px437-nec-multispeed-bold",
-    "pixel-operator-hb-8",
-    "px437-master-512"
+    "pixel-operator-hb-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -28077,12 +28446,12 @@
    "bytes": 21948,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "bescii",
     "unscii-8-alt",
     "pixel-operator-mono-8-bold",
     "px437-nix8810-m35",
     "px437-nec-multispeed-bold",
-    "pixel-operator-hb-8",
-    "px437-acer-vga-9x8"
+    "pixel-operator-hb-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -28140,8 +28509,8 @@
     "px437-ibm-xga-ai-7x15",
     "galmuri-11-condensed",
     "fixed-7x14",
-    "ark-pixel-12",
-    "fusion-pixel-12"
+    "tamzen-6x12",
+    "ark-pixel-12"
    ],
    "italic": false,
    "weight-class": "light",
@@ -28672,7 +29041,7 @@
     "unscii-16",
     "px437-tridentearly-9x8",
     "pixel-operator-mono-8-bold",
-    "pixel-operator-hb-8"
+    "bescii"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -28726,12 +29095,12 @@
    "bytes": 68681,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "quanta-strike-18-mono",
     "fixed-9x18b",
     "pixel-operator-hb-16",
+    "pix-cyrillic",
     "pixel-operator-mono-hb-16",
-    "leggie-18b",
-    "clean-9x15-bold",
-    "uw-ttyp0-18-bold"
+    "leggie-18b"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -29156,7 +29525,7 @@
     "spleen-16x32",
     "px437-ibm-model3x-alt4",
     "px437-olivettithin-8x16",
-    "px437-robotron-a7100"
+    "tamzen-10x20"
    ],
    "italic": false,
    "weight-class": "light",
@@ -30348,12 +30717,12 @@
    "bytes": 198159,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "tamzen-10x20-bold",
     "px437-ibm-xga-ai-12x23",
     "pxplus-cordata-ppc-21",
     "uw-ttyp0-16",
     "limes-16",
-    "px437-siemens-pc-d",
-    "px437-ibm-model3x-alt4"
+    "px437-siemens-pc-d"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -30791,10 +31160,10 @@
    "similar": [
     "limes-14-bold",
     "fixed-8x13b",
+    "quanta-strike-18",
     "px437-phoenixega-8x14",
     "px437-phoenixvga-8x14",
-    "px437-trident-8x11",
-    "px437-ati-8x14"
+    "px437-trident-8x11"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -30979,11 +31348,11 @@
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
     "limes-14-bold",
+    "quanta-strike-18",
     "px437-trident-8x11",
     "px437-phoenixvga-9x14",
     "fixed-8x13b",
-    "px437-phoenixega-8x14",
-    "px437-ati-8x14"
+    "px437-phoenixega-8x14"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -31242,6 +31611,1051 @@
    "width-class": "normal"
   },
   {
+   "slug": "quanta-strike-10",
+   "name": "Quanta Strike 10",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 10 by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "ui"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "10",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 0.712,
+   "slant": -0.013,
+   "x-ratio": 0.714,
+   "preview": "previews/quanta-strike-10.txt",
+   "height": 12,
+   "ascent": 10,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-10/quanta-strike-10.txt",
+   "license_file": "fonts/quanta-strike-10/LICENSE.txt",
+   "bytes": 29100,
+   "similar": [
+    "nf-pixels",
+    "mplus-bitmap-system-10",
+    "pellet-mono",
+    "carreau-light",
+    "fixed-6x12",
+    "pixel-code"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "quanta-strike-10-mono",
+   "name": "Quanta Strike 10 Mono",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 10 Mono by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "10 Mono",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 0.714,
+   "slant": -0.013,
+   "x-ratio": 0.714,
+   "preview": "previews/quanta-strike-10-mono.txt",
+   "height": 12,
+   "ascent": 10,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-10-mono/quanta-strike-10-mono.txt",
+   "license_file": "fonts/quanta-strike-10-mono/LICENSE.txt",
+   "bytes": 29098,
+   "similar": [
+    "nf-pixels",
+    "pellet-mono",
+    "mplus-bitmap-system-10",
+    "carreau-light",
+    "fixed-6x12",
+    "scientifica"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "quanta-strike-12",
+   "name": "Quanta Strike 12",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 12 by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "ui"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "12",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Box drawing",
+    "Braille"
+   ],
+   "stroke": 1,
+   "weight": 0.125,
+   "width": 0.873,
+   "slant": -0.021,
+   "x-ratio": 0.75,
+   "preview": "previews/quanta-strike-12.txt",
+   "height": 14,
+   "ascent": 11,
+   "descent": 3,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 1093,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-12/quanta-strike-12.txt",
+   "license_file": "fonts/quanta-strike-12/LICENSE.txt",
+   "bytes": 123513,
+   "similar": [
+    "micro-5",
+    "pxplus-toshibasat-9x14",
+    "px437-phoenixvga-9x14",
+    "pixel-operator-mono-16",
+    "tiny5",
+    "fusion-pixel-8-proportional"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-12-bold",
+   "name": "Quanta Strike 12 Bold",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 12 Bold by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "ui",
+    "bold"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "12 Bold",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Box drawing",
+    "Braille"
+   ],
+   "stroke": 2,
+   "weight": 0.25,
+   "width": 0.993,
+   "slant": -0.021,
+   "x-ratio": 0.75,
+   "preview": "previews/quanta-strike-12-bold.txt",
+   "height": 14,
+   "ascent": 11,
+   "descent": 3,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 1093,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-12-bold/quanta-strike-12-bold.txt",
+   "license_file": "fonts/quanta-strike-12-bold/LICENSE.txt",
+   "bytes": 129860,
+   "similar": [
+    "pixelzone",
+    "micro-5",
+    "pxplus-toshibasat-9x14",
+    "px437-phoenixvga-9x14",
+    "sergamon",
+    "retro-pixel-thick"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-12-mono",
+   "name": "Quanta Strike 12 Mono",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 12 Mono by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "12 Mono",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Box drawing",
+    "Braille"
+   ],
+   "stroke": 1,
+   "weight": 0.125,
+   "width": 0.875,
+   "slant": -0.021,
+   "x-ratio": 0.75,
+   "preview": "previews/quanta-strike-12-mono.txt",
+   "height": 14,
+   "ascent": 11,
+   "descent": 3,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 1093,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-12-mono/quanta-strike-12-mono.txt",
+   "license_file": "fonts/quanta-strike-12-mono/LICENSE.txt",
+   "bytes": 128843,
+   "similar": [
+    "departure-mono",
+    "tamzen-7x14",
+    "px437-mbytepc230-mono",
+    "leggie-12",
+    "pixel-operator-16",
+    "kirsch"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-12-mono-bold",
+   "name": "Quanta Strike 12 Mono Bold",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 12 Mono Bold by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal",
+    "bold"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "12 Mono Bold",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Box drawing",
+    "Braille"
+   ],
+   "stroke": 2,
+   "weight": 0.25,
+   "width": 0.875,
+   "slant": -0.021,
+   "x-ratio": 0.75,
+   "preview": "previews/quanta-strike-12-mono-bold.txt",
+   "height": 14,
+   "ascent": 11,
+   "descent": 3,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 1093,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-12-mono-bold/quanta-strike-12-mono-bold.txt",
+   "license_file": "fonts/quanta-strike-12-mono-bold/LICENSE.txt",
+   "bytes": 128848,
+   "similar": [
+    "clean-6x12-bold",
+    "uw-ttyp0-14-bold",
+    "cherry-11-b",
+    "leggie-12",
+    "cozette",
+    "px437-mbytepc230-ega"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-14",
+   "name": "Quanta Strike 14",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 14 by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "ui"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "14",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 1,
+   "weight": 0.091,
+   "width": 0.776,
+   "slant": -0.011,
+   "x-ratio": 0.727,
+   "preview": "previews/quanta-strike-14.txt",
+   "height": 17,
+   "ascent": 14,
+   "descent": 3,
+   "cap-height": 11,
+   "x-height": 8,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-14/quanta-strike-14.txt",
+   "license_file": "fonts/quanta-strike-14/LICENSE.txt",
+   "bytes": 60730,
+   "similar": [
+    "px437-dos-v-re-prc19",
+    "limes-18",
+    "px437-olivettithin-9x14",
+    "uw-ttyp0-18",
+    "leggie-18",
+    "fixed-8x13"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-14-mono",
+   "name": "Quanta Strike 14 Mono",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 14 Mono by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "14 Mono",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 1,
+   "weight": 0.091,
+   "width": 0.727,
+   "slant": -0.011,
+   "x-ratio": 0.727,
+   "preview": "previews/quanta-strike-14-mono.txt",
+   "height": 17,
+   "ascent": 14,
+   "descent": 3,
+   "cap-height": 11,
+   "x-height": 8,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-14-mono/quanta-strike-14-mono.txt",
+   "license_file": "fonts/quanta-strike-14-mono/LICENSE.txt",
+   "bytes": 59312,
+   "similar": [
+    "limes-18",
+    "leggie-18",
+    "px437-sperrypc-8x16",
+    "px437-olivettithin-8x14",
+    "tamzen-8x15",
+    "fixed-8x13"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-16",
+   "name": "Quanta Strike 16",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 16 by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "ui"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "16",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 1,
+   "weight": 0.083,
+   "width": 0.747,
+   "slant": -0.014,
+   "x-ratio": 0.75,
+   "preview": "previews/quanta-strike-16.txt",
+   "height": 17,
+   "ascent": 14,
+   "descent": 3,
+   "cap-height": 12,
+   "x-height": 9,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-16/quanta-strike-16.txt",
+   "license_file": "fonts/quanta-strike-16/LICENSE.txt",
+   "bytes": 62328,
+   "similar": [
+    "limes-20",
+    "px437-ibm-model3x-alt3",
+    "gohufont-14",
+    "fixed-9x15",
+    "px437-sperrypc-8x16",
+    "ayu-18-gothic"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-16-mono",
+   "name": "Quanta Strike 16 Mono",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 16 Mono by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "16 Mono",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 1,
+   "weight": 0.083,
+   "width": 0.75,
+   "slant": -0.014,
+   "x-ratio": 0.75,
+   "preview": "previews/quanta-strike-16-mono.txt",
+   "height": 17,
+   "ascent": 14,
+   "descent": 3,
+   "cap-height": 12,
+   "x-height": 9,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-16-mono/quanta-strike-16-mono.txt",
+   "license_file": "fonts/quanta-strike-16-mono/LICENSE.txt",
+   "bytes": 65653,
+   "similar": [
+    "limes-20",
+    "gohufont-14",
+    "fixed-9x15",
+    "px437-ibm-model3x-alt3",
+    "px437-olivettithin-8x14",
+    "ayu-18-gothic"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-18",
+   "name": "Quanta Strike 18",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 18 by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "ui"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "18",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 2,
+   "weight": 0.143,
+   "width": 0.779,
+   "slant": -0.02,
+   "x-ratio": 0.786,
+   "preview": "previews/quanta-strike-18.txt",
+   "height": 21,
+   "ascent": 18,
+   "descent": 3,
+   "cap-height": 14,
+   "x-height": 11,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-18/quanta-strike-18.txt",
+   "license_file": "fonts/quanta-strike-18/LICENSE.txt",
+   "bytes": 91358,
+   "similar": [
+    "pxplus-toshibasat-9x14",
+    "limes-14-bold",
+    "sergamon",
+    "px437-phoenixvga-9x14",
+    "galmuri-11-bold",
+    "nf-pixels"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-18-mono",
+   "name": "Quanta Strike 18 Mono",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 18 Mono by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "18 Mono",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 2,
+   "weight": 0.143,
+   "width": 0.786,
+   "slant": -0.02,
+   "x-ratio": 0.786,
+   "preview": "previews/quanta-strike-18-mono.txt",
+   "height": 21,
+   "ascent": 18,
+   "descent": 3,
+   "cap-height": 14,
+   "x-height": 11,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-18-mono/quanta-strike-18-mono.txt",
+   "license_file": "fonts/quanta-strike-18-mono/LICENSE.txt",
+   "bytes": 96240,
+   "similar": [
+    "leggie-18b",
+    "px437-wang-pro-mono",
+    "limes-18-bold",
+    "pix-cyrillic",
+    "fixed-10x20",
+    "clean-9x15-bold"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-20",
+   "name": "Quanta Strike 20",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 20 by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "ui"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "20",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 2,
+   "weight": 0.125,
+   "width": 0.867,
+   "slant": -0.021,
+   "x-ratio": 0.813,
+   "preview": "previews/quanta-strike-20.txt",
+   "height": 24,
+   "ascent": 20,
+   "descent": 4,
+   "cap-height": 16,
+   "x-height": 13,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-20/quanta-strike-20.txt",
+   "license_file": "fonts/quanta-strike-20/LICENSE.txt",
+   "bytes": 128498,
+   "similar": [
+    "pxplus-toshibasat-9x16",
+    "limes-32-bold",
+    "pxplus-rainbow100-re-80",
+    "sergamon",
+    "spleen-8x16",
+    "uw-ttyp0-16-bold"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-20-mono",
+   "name": "Quanta Strike 20 Mono",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 20 Mono by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "20 Mono",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 2,
+   "weight": 0.125,
+   "width": 0.813,
+   "slant": -0.021,
+   "x-ratio": 0.813,
+   "preview": "previews/quanta-strike-20-mono.txt",
+   "height": 24,
+   "ascent": 20,
+   "descent": 4,
+   "cap-height": 16,
+   "x-height": 13,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-20-mono/quanta-strike-20-mono.txt",
+   "license_file": "fonts/quanta-strike-20-mono/LICENSE.txt",
+   "bytes": 127572,
+   "similar": [
+    "limes-28-bold",
+    "spleen-12x24",
+    "leggie-24",
+    "px437-ibm-model3x-alt3",
+    "gohufont-14",
+    "pxplus-cordata-ppc-21"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-32",
+   "name": "Quanta Strike 32",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 32 by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "ui"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "32",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 3,
+   "weight": 0.136,
+   "width": 0.815,
+   "slant": -0.024,
+   "x-ratio": 0.773,
+   "preview": "previews/quanta-strike-32.txt",
+   "height": 32,
+   "ascent": 27,
+   "descent": 5,
+   "cap-height": 22,
+   "x-height": 17,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-32/quanta-strike-32.txt",
+   "license_file": "fonts/quanta-strike-32/LICENSE.txt",
+   "bytes": 214202,
+   "similar": [
+    "limes-32-bold",
+    "jersey-20",
+    "pxplus-toshibasat-9x16",
+    "px437-dos-v-re-jpn30",
+    "spleen-16x32",
+    "leggie-24"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-32-mono",
+   "name": "Quanta Strike 32 Mono",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 32 Mono by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "32 Mono",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 3,
+   "weight": 0.136,
+   "width": 0.773,
+   "slant": -0.024,
+   "x-ratio": 0.773,
+   "preview": "previews/quanta-strike-32-mono.txt",
+   "height": 32,
+   "ascent": 27,
+   "descent": 5,
+   "cap-height": 22,
+   "x-height": 17,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-32-mono/quanta-strike-32-mono.txt",
+   "license_file": "fonts/quanta-strike-32-mono/LICENSE.txt",
+   "bytes": 217092,
+   "similar": [
+    "spleen-16x32",
+    "limes-32",
+    "leggie-24b",
+    "fixed-10x20",
+    "px437-dos-v-re-ank30",
+    "px437-dos-v-twn16"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-6",
+   "name": "Quanta Strike 6",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 6 by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "ui"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "6",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 1,
+   "weight": 0.2,
+   "width": 0.8,
+   "slant": -0.025,
+   "x-ratio": 0.8,
+   "preview": "previews/quanta-strike-6.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 5,
+   "x-height": 4,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-6/quanta-strike-6.txt",
+   "license_file": "fonts/quanta-strike-6/LICENSE.txt",
+   "bytes": 17221,
+   "similar": [
+    "k8x12s",
+    "galmuri-mono-7",
+    "pixelzone",
+    "tiny5",
+    "pxplus-toshibasat-9x14",
+    "fusion-pixel-8"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "quanta-strike-6-mono",
+   "name": "Quanta Strike 6 Mono",
+   "author": "dithernaut",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Quanta Strike 6 Mono by dithernaut, SIL Open Font License 1.1",
+   "source": "https://github.com/dithernaut/quanta-strike",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Quanta Strike",
+   "variant": "6 Mono",
+   "scripts": [
+    "Latin",
+    "Latin Extended"
+   ],
+   "stroke": 1,
+   "weight": 0.2,
+   "width": 0.8,
+   "slant": -0.025,
+   "x-ratio": 0.8,
+   "preview": "previews/quanta-strike-6-mono.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": 5,
+   "x-height": 4,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 373,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/quanta-strike-6-mono/quanta-strike-6-mono.txt",
+   "license_file": "fonts/quanta-strike-6-mono/LICENSE.txt",
+   "bytes": 17159,
+   "similar": [
+    "k8x12s",
+    "galmuri-mono-7",
+    "pixelzone",
+    "tiny5",
+    "pxplus-toshibasat-9x14",
+    "fusion-pixel-8"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
    "slug": "raster-forge",
    "name": "Raster Forge",
    "author": "GGBotNet",
@@ -31292,8 +32706,8 @@
     "curie-bold",
     "mplus-bitmap-sans-10-bold",
     "pellet-sans-bold",
-    "px437-cl-stingray-8x19-bold",
-    "galmuri-11-bold"
+    "tamzen-7x14-bold",
+    "px437-cl-stingray-8x19-bold"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -31408,9 +32822,9 @@
     "fairfax-hax",
     "kiosk-9x9",
     "pixel-ae",
+    "tamzen-6x12",
     "mplus-bitmap-10",
-    "px437-olivettithin-9x16",
-    "clean-6x12"
+    "px437-olivettithin-9x16"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -31522,9 +32936,9 @@
     "kenney-mini-square-mono",
     "mplus-bitmap-cube-6",
     "kenney-pixel-square",
+    "tamzen-5x9",
     "scientifica-bold",
-    "pellet-mono",
-    "nf-pixels"
+    "pellet-mono"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -31579,9 +32993,9 @@
     "kenney-mini-square-mono",
     "mplus-bitmap-cube-6",
     "kenney-pixel-square",
+    "tamzen-5x9",
     "scientifica-bold",
-    "pellet-mono",
-    "kenney-rocket-square"
+    "pellet-mono"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -31703,7 +33117,7 @@
     "fusion-pixel-10-proportional",
     "abacus-11",
     "tessera-11",
-    "clean-9x15"
+    "tamzen-8x15"
    ],
    "italic": false,
    "weight-class": "light",
@@ -31761,9 +33175,9 @@
     "creep2",
     "pellet-mono",
     "nf-pixels",
-    "mplus-bitmap-system-10",
-    "kenney-mini",
-    "pixel-code"
+    "quanta-strike-10-mono",
+    "tamzen-5x9",
+    "mplus-bitmap-system-10"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -31820,11 +33234,11 @@
    "bytes": 98382,
    "similar": [
     "creep2",
+    "quanta-strike-10",
     "kenney-mini-square",
     "carreau-light",
     "kenney-pixel",
-    "nf-pixels",
-    "pellet-mono"
+    "nf-pixels"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -31881,14 +33295,82 @@
    "similar": [
     "creep2",
     "pellet-mono",
+    "tamzen-5x9",
     "nf-pixels",
-    "fixed-6x12",
-    "mplus-bitmap-system-10",
-    "kenney-mini"
+    "quanta-strike-10-mono",
+    "fixed-6x12"
    ],
    "italic": true,
    "weight-class": "bold",
    "width-class": "wide"
+  },
+  {
+   "slug": "sergamon",
+   "name": "Sergamon",
+   "author": "Sergamon Contributors",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Sergamon by Sergamon Contributors, SIL Open Font License 1.1",
+   "source": "https://github.com/sgmonda/sergamon",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Greek",
+    "Cyrillic",
+    "Hebrew",
+    "Armenian",
+    "Devanagari",
+    "Georgian",
+    "Arabic",
+    "Thai",
+    "Box drawing",
+    "Braille"
+   ],
+   "stroke": 2,
+   "weight": 0.2,
+   "width": 0.8,
+   "slant": -0.014,
+   "x-ratio": 0.7,
+   "preview": "previews/sergamon.txt",
+   "height": 16,
+   "ascent": 13,
+   "descent": 3,
+   "cap-height": 10,
+   "x-height": 7,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 3800,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/sergamon/sergamon.txt",
+   "license_file": "fonts/sergamon/LICENSE.txt",
+   "bytes": 568601,
+   "family": "Sergamon",
+   "variant": "Regular",
+   "similar": [
+    "px437-cl-stingray-8x19",
+    "px437-sigma-rm-8x14",
+    "limes-14-bold",
+    "quanta-strike-18",
+    "fixed-9x15b",
+    "mplus-bitmap-sans-12-bold"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
   },
   {
    "slug": "seven-fifteen",
@@ -32015,10 +33497,10 @@
    "similar": [
     "ark-pixel-12",
     "fusion-pixel-12",
+    "jelly-pixel-12",
     "proggy-tiny",
     "galmuri-mono-11",
-    "px437-tsengeva-132-6x14",
-    "fixed-9x15b"
+    "px437-tsengeva-132-6x14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -32140,8 +33622,8 @@
     "galmuri-mono-11",
     "ark-pixel-12",
     "fusion-pixel-12",
-    "mplus-bitmap-12",
-    "limes-12"
+    "jelly-pixel-12",
+    "mplus-bitmap-12"
    ],
    "italic": false,
    "weight-class": "light",
@@ -32264,7 +33746,7 @@
     "ayu-20-gothic",
     "kappa-20",
     "px437-apricotxenc",
-    "fixed-9x15"
+    "quanta-strike-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -32384,10 +33866,10 @@
    "similar": [
     "ark-pixel-12",
     "fusion-pixel-12",
+    "jelly-pixel-12",
     "proggy-tiny",
     "galmuri-mono-11",
-    "px437-tsengeva-132-6x14",
-    "fixed-9x15b"
+    "px437-tsengeva-132-6x14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -32445,10 +33927,10 @@
    "similar": [
     "ark-pixel-12",
     "fusion-pixel-12",
+    "jelly-pixel-12",
     "proggy-tiny",
     "galmuri-mono-11",
-    "px437-tsengeva-132-6x14",
-    "fixed-9x15b"
+    "px437-tsengeva-132-6x14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -32508,8 +33990,8 @@
     "galmuri-mono-11",
     "ark-pixel-12",
     "fusion-pixel-12",
-    "mplus-bitmap-12",
-    "limes-12"
+    "jelly-pixel-12",
+    "mplus-bitmap-12"
    ],
    "italic": false,
    "weight-class": "light",
@@ -32562,12 +34044,12 @@
    "family": "Silkscreen",
    "variant": "Regular",
    "similar": [
+    "tamzen-7x13",
     "departure-mono",
+    "quanta-strike-12-mono",
     "pixel-operator-sc-16",
     "cherry-13-r",
-    "leggie-12",
-    "px437-mbytepc230-mono",
-    "clean-7x14"
+    "leggie-12"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -32621,12 +34103,12 @@
    "family": "Silkscreen",
    "variant": "Bold",
    "similar": [
+    "anakron",
+    "tamzen-8x15-bold",
     "pixel-operator-16-bold",
     "fixed-12x13ja",
     "pixel-operator-mono-16-bold",
-    "px437-wyse700a",
-    "departure-mono",
-    "leggie-12"
+    "px437-wyse700a"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -32801,7 +34283,7 @@
     "px437-sperrypc-8x16",
     "kappa-20",
     "ayu-18-mincho",
-    "fixed-9x15"
+    "quanta-strike-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -32860,11 +34342,69 @@
     "px437-sperrypc-8x16",
     "kappa-20",
     "ayu-18-mincho",
-    "fixed-9x15"
+    "quanta-strike-16"
    ],
    "italic": false,
    "weight-class": "light",
    "width-class": "condensed"
+  },
+  {
+   "slug": "sorena",
+   "name": "Sorena",
+   "author": "Mohammad Darvishi",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Sorena by Mohammad Darvishi, SIL Open Font License 1.1",
+   "source": "https://github.com/MDarvishi5124/Sorena",
+   "original_format": "TTF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "game",
+    "ui"
+   ],
+   "added": "2026-12-23",
+   "scripts": [
+    "Latin",
+    "Arabic"
+   ],
+   "stroke": 2,
+   "weight": 0.25,
+   "width": 1.005,
+   "slant": -0.071,
+   "x-ratio": 0.75,
+   "preview": "previews/sorena.txt",
+   "height": 38,
+   "ascent": 24,
+   "descent": 14,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 458,
+   "coverage": {
+    "Basic Latin": 99,
+    "French": 63,
+    "German": 90,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/sorena/sorena.txt",
+   "license_file": "fonts/sorena/LICENSE.txt",
+   "bytes": 155735,
+   "family": "Sorena",
+   "variant": "Regular",
+   "similar": [
+    "clearlyu-12",
+    "seven-fifteen",
+    "vt323",
+    "plain-pixel",
+    "newspaper-arabic-24",
+    "limes-24"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "wide"
   },
   {
    "slug": "spleen-12x24",
@@ -32918,11 +34458,11 @@
    "variant": "12x24",
    "similar": [
     "limes-24-bold",
+    "quanta-strike-20-mono",
     "px437-ibm-model3x-alt3",
     "gohufont-14",
     "leggie-24",
-    "seven-fifteen",
-    "px437-nec-apc3-8x16"
+    "seven-fifteen"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -32983,8 +34523,8 @@
     "seven-fifteen",
     "pxplus-cordata-ppc-21",
     "leggie-24",
-    "plain-pixel",
-    "galmuri-14"
+    "quanta-strike-20-mono",
+    "plain-pixel"
    ],
    "italic": false,
    "weight-class": "light",
@@ -33044,9 +34584,9 @@
     "limes-32",
     "jersey-25",
     "jacquard-24",
+    "sorena",
     "seven-fifteen",
-    "pxplus-cordata-ppc-400",
-    "px437-dos-v-re-jpn30"
+    "quanta-strike-32-mono"
    ],
    "italic": false,
    "weight-class": "light",
@@ -33160,10 +34700,10 @@
    "similar": [
     "clean-6x12",
     "px437-ibm-xga-ai-7x15",
+    "tamzen-6x12",
     "undead-pixel-light-8",
     "moeum",
-    "moja",
-    "mplus-bitmap-10"
+    "moja"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -33226,6 +34766,811 @@
     "pxplus-toshibasat-8x16",
     "uw-ttyp0-16-bold",
     "px437-ati-8x16"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-10x20",
+   "name": "Tamzen 10x20",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 10x20 by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "10x20",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.091,
+   "width": 0.909,
+   "slant": -0.04,
+   "x-ratio": 0.727,
+   "preview": "previews/tamzen-10x20.txt",
+   "height": 20,
+   "ascent": 14,
+   "descent": 6,
+   "cap-height": 11,
+   "x-height": 8,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 173,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-10x20/tamzen-10x20.txt",
+   "license_file": "fonts/tamzen-10x20/LICENSE.txt",
+   "bytes": 39179,
+   "similar": [
+    "limes-22",
+    "px437-olivettithin-8x16",
+    "px437-ibm-model3x-alt2",
+    "uw-ttyp0-18",
+    "fixed-9x18",
+    "quanta-strike-16-mono"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-10x20-bold",
+   "name": "Tamzen 10x20 Bold",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 10x20 Bold by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal",
+    "bold"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "10x20 Bold",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.182,
+   "width": 0.909,
+   "slant": -0.04,
+   "x-ratio": 0.727,
+   "preview": "previews/tamzen-10x20-bold.txt",
+   "height": 20,
+   "ascent": 14,
+   "descent": 6,
+   "cap-height": 11,
+   "x-height": 8,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 173,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-10x20-bold/tamzen-10x20-bold.txt",
+   "license_file": "fonts/tamzen-10x20-bold/LICENSE.txt",
+   "bytes": 39184,
+   "similar": [
+    "px437-ibm-xga-ai-12x23",
+    "pxplus-ibm-xga-ai-12x20",
+    "uw-ttyp0-16",
+    "pixel-operator-mono-hb-16",
+    "pixel-operator-16-bold",
+    "limes-16"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-5x9",
+   "name": "Tamzen 5x9",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 5x9 by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "5x9",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.2,
+   "width": 1,
+   "slant": -0.018,
+   "x-ratio": 0.8,
+   "preview": "previews/tamzen-5x9.txt",
+   "height": 9,
+   "ascent": 7,
+   "descent": 2,
+   "cap-height": 5,
+   "x-height": 4,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 173,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-5x9/tamzen-5x9.txt",
+   "license_file": "fonts/tamzen-5x9/LICENSE.txt",
+   "bytes": 10457,
+   "similar": [
+    "scientifica-italic",
+    "pellet-mono",
+    "creep2",
+    "nf-pixels",
+    "kenney-mini",
+    "mplus-bitmap-sans-10"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-5x9-bold",
+   "name": "Tamzen 5x9 Bold",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 5x9 Bold by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal",
+    "bold"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "5x9 Bold",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.4,
+   "width": 1,
+   "slant": -0.018,
+   "x-ratio": 0.8,
+   "preview": "previews/tamzen-5x9-bold.txt",
+   "height": 9,
+   "ascent": 7,
+   "descent": 2,
+   "cap-height": 5,
+   "x-height": 4,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 173,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-5x9-bold/tamzen-5x9-bold.txt",
+   "license_file": "fonts/tamzen-5x9-bold/LICENSE.txt",
+   "bytes": 10462,
+   "similar": [
+    "pellet-sans-bold",
+    "mplus-bitmap-system-10-bold",
+    "not-jam-ui-condensed-16",
+    "fixed-7x13b",
+    "pixel-operator-mono-16-bold",
+    "anakron"
+   ],
+   "italic": false,
+   "weight-class": "heavy",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-6x12",
+   "name": "Tamzen 6x12",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 6x12 by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "6x12",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 0.857,
+   "slant": -0.013,
+   "x-ratio": 0.714,
+   "preview": "previews/tamzen-6x12.txt",
+   "height": 12,
+   "ascent": 10,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 173,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-6x12/tamzen-6x12.txt",
+   "license_file": "fonts/tamzen-6x12/LICENSE.txt",
+   "bytes": 15649,
+   "similar": [
+    "clean-6x12",
+    "px437-ibm-xga-ai-7x15",
+    "mplus-bitmap-10",
+    "retro-pixel-cute-mono",
+    "fairfax-hax",
+    "px437-tsengeva-132-6x14"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-6x12-bold",
+   "name": "Tamzen 6x12 Bold",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 6x12 Bold by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal",
+    "bold"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "6x12 Bold",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 0.857,
+   "slant": -0.013,
+   "x-ratio": 0.714,
+   "preview": "previews/tamzen-6x12-bold.txt",
+   "height": 12,
+   "ascent": 10,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 173,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-6x12-bold/tamzen-6x12-bold.txt",
+   "license_file": "fonts/tamzen-6x12-bold/LICENSE.txt",
+   "bytes": 15654,
+   "similar": [
+    "retro-pixel-arcade",
+    "clean-6x12",
+    "mplus-bitmap-10",
+    "px437-ibm-pgc",
+    "not-jam-ui-condensed-16",
+    "jersey-10"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-7x13",
+   "name": "Tamzen 7x13",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 7x13 by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "7x13",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 1,
+   "slant": -0.027,
+   "x-ratio": 0.714,
+   "preview": "previews/tamzen-7x13.txt",
+   "height": 13,
+   "ascent": 11,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 173,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-7x13/tamzen-7x13.txt",
+   "license_file": "fonts/tamzen-7x13/LICENSE.txt",
+   "bytes": 19109,
+   "similar": [
+    "departure-mono",
+    "quanta-strike-12-mono",
+    "leggie-12",
+    "pixel-operator-16",
+    "cherry-13-r",
+    "px437-mbytepc230-mono"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-7x13-bold",
+   "name": "Tamzen 7x13 Bold",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 7x13 Bold by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal",
+    "bold"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "7x13 Bold",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 1,
+   "slant": -0.027,
+   "x-ratio": 0.714,
+   "preview": "previews/tamzen-7x13-bold.txt",
+   "height": 13,
+   "ascent": 11,
+   "descent": 2,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 173,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-7x13-bold/tamzen-7x13-bold.txt",
+   "license_file": "fonts/tamzen-7x13-bold/LICENSE.txt",
+   "bytes": 19114,
+   "similar": [
+    "mplus-bitmap-system-10-bold",
+    "pellet-sans-bold",
+    "fixed-7x13b",
+    "pixel-operator-mono-16-bold",
+    "kiosk-9x9-bold",
+    "fairfax-bold"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-7x14",
+   "name": "Tamzen 7x14",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 7x14 by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "7x14",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.125,
+   "width": 0.875,
+   "slant": -0.042,
+   "x-ratio": 0.75,
+   "preview": "previews/tamzen-7x14.txt",
+   "height": 14,
+   "ascent": 11,
+   "descent": 3,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 172,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-7x14/tamzen-7x14.txt",
+   "license_file": "fonts/tamzen-7x14/LICENSE.txt",
+   "bytes": 20376,
+   "similar": [
+    "departure-mono",
+    "quanta-strike-12-mono",
+    "px437-mbytepc230-mono",
+    "pixel-operator-16",
+    "leggie-12",
+    "cherry-13-r"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-7x14-bold",
+   "name": "Tamzen 7x14 Bold",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 7x14 Bold by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal",
+    "bold"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "7x14 Bold",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.25,
+   "width": 0.875,
+   "slant": -0.042,
+   "x-ratio": 0.75,
+   "preview": "previews/tamzen-7x14-bold.txt",
+   "height": 14,
+   "ascent": 11,
+   "descent": 3,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 173,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-7x14-bold/tamzen-7x14-bold.txt",
+   "license_file": "fonts/tamzen-7x14-bold/LICENSE.txt",
+   "bytes": 20498,
+   "similar": [
+    "mplus-bitmap-system-10-bold",
+    "pellet-sans-bold",
+    "not-jam-ui-condensed-16",
+    "fixed-7x14b",
+    "pixel-operator-mono-16-bold",
+    "retro-pixel-thick"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-8x15",
+   "name": "Tamzen 8x15",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 8x15 by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "8x15",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.125,
+   "width": 1,
+   "slant": -0.05,
+   "x-ratio": 0.75,
+   "preview": "previews/tamzen-8x15.txt",
+   "height": 15,
+   "ascent": 12,
+   "descent": 3,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 172,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-8x15/tamzen-8x15.txt",
+   "license_file": "fonts/tamzen-8x15/LICENSE.txt",
+   "bytes": 24332,
+   "similar": [
+    "leggie-18",
+    "clean-9x15",
+    "efont-unicode-16",
+    "unifont",
+    "fixed-9x18",
+    "quanta-strike-14-mono"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-8x15-bold",
+   "name": "Tamzen 8x15 Bold",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 8x15 Bold by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal",
+    "bold"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "8x15 Bold",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.25,
+   "width": 1,
+   "slant": -0.042,
+   "x-ratio": 0.75,
+   "preview": "previews/tamzen-8x15-bold.txt",
+   "height": 15,
+   "ascent": 12,
+   "descent": 3,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 173,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-8x15-bold/tamzen-8x15-bold.txt",
+   "license_file": "fonts/tamzen-8x15-bold/LICENSE.txt",
+   "bytes": 24477,
+   "similar": [
+    "pixel-operator-hb-16",
+    "anakron",
+    "pixel-operator-mono-hb-16",
+    "clean-9x15-bold",
+    "pix-cyrillic",
+    "fixed-9x18b"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-8x16",
+   "name": "Tamzen 8x16",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 8x16 by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "8x16",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 1,
+   "weight": 0.111,
+   "width": 0.889,
+   "slant": -0.041,
+   "x-ratio": 0.778,
+   "preview": "previews/tamzen-8x16.txt",
+   "height": 16,
+   "ascent": 12,
+   "descent": 4,
+   "cap-height": 9,
+   "x-height": 7,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 172,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-8x16/tamzen-8x16.txt",
+   "license_file": "fonts/tamzen-8x16/LICENSE.txt",
+   "bytes": 25880,
+   "similar": [
+    "uw-ttyp0-16",
+    "px437-ibm-model3x-alt2",
+    "px437-olivettithin-8x16",
+    "limes-16",
+    "fixed-9x15",
+    "clean-8x16"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "normal"
+  },
+  {
+   "slug": "tamzen-8x16-bold",
+   "name": "Tamzen 8x16 Bold",
+   "author": "Scott Fial and Suraj N. Kurapati",
+   "license": "Tamsyn license",
+   "commercial": true,
+   "attribution": "Tamzen 8x16 Bold by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+   "source": "https://github.com/sunaku/tamzen-font",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "monospace",
+    "terminal",
+    "bold"
+   ],
+   "added": "2026-12-23",
+   "family": "Tamzen",
+   "variant": "8x16 Bold",
+   "scripts": [
+    "Latin"
+   ],
+   "stroke": 2,
+   "weight": 0.222,
+   "width": 0.889,
+   "slant": -0.034,
+   "x-ratio": 0.778,
+   "preview": "previews/tamzen-8x16-bold.txt",
+   "height": 16,
+   "ascent": 12,
+   "descent": 4,
+   "cap-height": 9,
+   "x-height": 7,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 173,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 94,
+    "German": 97,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/tamzen-8x16-bold/tamzen-8x16-bold.txt",
+   "license_file": "fonts/tamzen-8x16-bold/LICENSE.txt",
+   "bytes": 26034,
+   "similar": [
+    "pixel-operator-mono-hb-16",
+    "pixel-operator-16-bold",
+    "px437-acm-vga-9x16",
+    "uw-ttyp0-22-bold",
+    "pix-cyrillic",
+    "px437-ibm-xga-ai-12x23"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -33408,11 +35753,11 @@
    "variant": "Regular",
    "similar": [
     "fusion-pixel-8-proportional",
+    "quanta-strike-12",
     "micro-5",
     "mplus-bitmap-sans-10-bold",
     "pellet-sans",
-    "kiosk-7x7",
-    "kenney-mini"
+    "kiosk-7x7"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -33524,9 +35869,9 @@
     "spleen-6x12",
     "coin-slot",
     "clean-6x12",
+    "tamzen-6x12",
     "moeum",
-    "moja",
-    "mplus-bitmap-10"
+    "moja"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -33595,10 +35940,10 @@
    "similar": [
     "efont-unicode-16",
     "leggie-18",
+    "tamzen-8x15",
     "fixed-9x18",
     "clean-9x15",
-    "uw-ttyp0-18",
-    "galmuri-11"
+    "uw-ttyp0-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -33667,10 +36012,10 @@
    "similar": [
     "efont-unicode-16",
     "leggie-18",
+    "tamzen-8x15",
     "fixed-9x18",
     "clean-9x15",
-    "uw-ttyp0-18",
-    "galmuri-11"
+    "uw-ttyp0-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -33726,9 +36071,9 @@
     "pixel-operator-16",
     "clearlyu-12",
     "departure-mono",
+    "quanta-strike-12-mono",
     "px437-mbytepc230-8x16",
-    "jacquarda-bastarda-9",
-    "kirsch"
+    "jacquarda-bastarda-9"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -33794,7 +36139,7 @@
     "px437-ati-8x14",
     "pixel-operator-16-bold",
     "uw-ttyp0-22-bold",
-    "fixed-10x20"
+    "pix-cyrillic"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -33855,12 +36200,12 @@
    "license_file": "fonts/unscii-8/LICENSE.txt",
    "bytes": 164385,
    "similar": [
+    "bescii",
     "pixel-operator-mono-8-bold",
     "px437-tridentearly-8x8",
     "pixel-operator-hb-8",
     "px437-master-512",
-    "not-jam-mono-old-peculiar-8",
-    "not-jam-faithless-9"
+    "not-jam-mono-old-peculiar-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -33924,9 +36269,9 @@
     "px437-nix8810-m35",
     "px437-tridentearly-8x8",
     "pixel-operator-mono-8-bold",
+    "bescii",
     "pixel-operator-hb-8",
-    "not-jam-mono-old-peculiar-8",
-    "not-jam-faithless-9"
+    "not-jam-mono-old-peculiar-8"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -33989,10 +36334,10 @@
    "similar": [
     "px437-tridentearly-9x8",
     "px437-nix8810-m35",
+    "bescii",
     "pixel-operator-mono-8-bold",
     "pixel-operator-hb-8",
-    "not-jam-chunky-sans-6",
-    "not-jam-mono-old-peculiar-8"
+    "not-jam-chunky-sans-6"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -34119,12 +36464,12 @@
    "license_file": "fonts/unscii-8-tall/LICENSE.txt",
    "bytes": 316606,
    "similar": [
+    "bescii",
     "pixel-operator-mono-8-bold",
     "px437-tridentearly-8x8",
     "pixel-operator-hb-8",
     "px437-master-512",
-    "delta-block",
-    "x8y12pxdenkichip"
+    "delta-block"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -34457,10 +36802,10 @@
    "similar": [
     "cherry-11-b",
     "clean-6x10-bold",
+    "quanta-strike-12-mono-bold",
     "px437-nix8810-m16",
     "cozette",
-    "px437-dos-v-re-jpn12",
-    "leggie-12"
+    "px437-dos-v-re-jpn12"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -34522,12 +36867,12 @@
    "license_file": "fonts/uw-ttyp0-16/LICENSE.txt",
    "bytes": 490646,
    "similar": [
+    "tamzen-8x16",
     "px437-ibm-model3x-alt2",
     "px437-olivettithin-8x16",
     "limes-16",
     "clean-8x16",
-    "fixed-9x15",
-    "ayu-18-gothic"
+    "fixed-9x15"
    ],
    "italic": false,
    "weight-class": "light",
@@ -34657,12 +37002,12 @@
    "license_file": "fonts/uw-ttyp0-16-italic/LICENSE.txt",
    "bytes": 490653,
    "similar": [
+    "tamzen-10x20-bold",
     "fairfax-italic",
     "clean-6x12-italic",
     "pxplus-ibm-xga-ai-12x20",
     "px437-olivettithin-8x16",
-    "leggie-18i",
-    "fixed-9x15"
+    "leggie-18i"
    ],
    "italic": true,
    "weight-class": "light",
@@ -34929,9 +37274,9 @@
     "pixel-operator-16",
     "clean-7x14",
     "departure-mono",
+    "quanta-strike-12-mono",
     "proggy-clean",
-    "px437-mbytepc230-8x16",
-    "unixel"
+    "px437-mbytepc230-8x16"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -34995,11 +37340,11 @@
    "bytes": 884012,
    "similar": [
     "pixel-operator-mono-16-bold",
+    "pix-cyrillic",
     "fixed-9x18b",
+    "tamzen-8x16-bold",
     "jersey-15",
-    "pixel-operator-16-bold",
-    "clean-9x15-bold",
-    "px437-le-model-d-mono"
+    "pixel-operator-16-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -35239,7 +37584,7 @@
     "curie-bold",
     "fixed-7x14b",
     "galmuri-11-bold",
-    "not-jam-ui-condensed-16"
+    "tamzen-7x13-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -35298,7 +37643,69 @@
     "fixed-7x14b",
     "unscii-8-tall",
     "pixel-operator-mono-8-bold",
-    "not-jam-mono-clean-8"
+    "bescii"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "xiuzhen-pixel",
+   "name": "XiuZhenXiangSuTi",
+   "author": "yzdnn and Num Kadoma",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "XiuZhenXiangSuTi by yzdnn and Num Kadoma, SIL Open Font License 1.1",
+   "source": "https://github.com/yzdnn/XiuZhenXiangSuTi",
+   "original_format": "BDF",
+   "reserved_font_name": false,
+   "converted": "2026-12-23",
+   "tags": [
+    "cjk",
+    "small"
+   ],
+   "added": "2026-12-23",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters",
+    "Box drawing"
+   ],
+   "stroke": 1,
+   "weight": 0.2,
+   "width": 0.6,
+   "slant": -0.013,
+   "x-ratio": null,
+   "preview": "previews/xiuzhen-pixel.txt",
+   "height": 8,
+   "ascent": 7,
+   "descent": 1,
+   "cap-height": null,
+   "x-height": null,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 12981,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 95,
+    "German": 98,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/xiuzhen-pixel/xiuzhen-pixel.txt",
+   "license_file": "fonts/xiuzhen-pixel/LICENSE.txt",
+   "bytes": 799052,
+   "family": "XiuZhenXiangSuTi",
+   "variant": "Regular",
+   "similar": [
+    "k6x8-gothic",
+    "shinonome-12-bold",
+    "px437-master-512-bold",
+    "px437-acm-vga-8x8",
+    "clean-8x8-bold",
+    "not-jam-play-19"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -35353,10 +37760,10 @@
    "similar": [
     "px437-ti-pro",
     "px437-fmtowns-re-8x16",
+    "quanta-strike-16-mono",
     "gohufont-14",
     "home-video",
-    "fixed-9x15",
-    "sony-fixed-8x16"
+    "fixed-9x15"
    ],
    "italic": false,
    "weight-class": "light",

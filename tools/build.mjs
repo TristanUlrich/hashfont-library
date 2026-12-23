@@ -116,8 +116,8 @@ const slugFam = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-
 const licences = {}; for (const f of polices) licences[f.license] = (licences[f.license] || 0) + 1;
 const ecritures = {}; for (const [, vs] of parFam) for (const sc of new Set(vs.flatMap((f) => f.scripts))) ecritures[sc] = (ecritures[sc] || 0) + 1;
 const stats = `**${polices.length} fonts in ${parFam.size} families, ${nb(glyphes)} glyphs**, from ${Math.min(...polices.map((f) => f.height))} to ${Math.max(...polices.map((f) => f.height))} pixels tall.\n\n` +
-  `| License | Fonts |\n|---|---|\n${Object.entries(licences).sort((a, b) => b[1] - a[1]).map(([l, n]) => `| ${l} | ${n} |`).join('\n')}\n\n` +
-  `Writing systems (families): ${Object.entries(ecritures).sort((a, b) => b[1] - a[1]).map(([e, n]) => `${e} ${n}`).join(', ')}.`;
+  `<details>\n<summary><b>Licenses, by number of fonts</b></summary>\n\n| License | Fonts |\n|---|---|\n${Object.entries(licences).sort((a, b) => b[1] - a[1]).map(([l, n]) => `| ${l} | ${n} |`).join('\n')}\n\n</details>\n\n` +
+  `Writing systems, in families: ${Object.entries(ecritures).sort((a, b) => b[1] - a[1]).map(([e, n]) => `${e} ${n}`).join(', ')}.`;
 // the catalogue: one block per family (specimen at its own size, one line of facts, its styles),
 // grouped by kind; the big PC collection folds away so it does not hide the rest
 let tailles = {};

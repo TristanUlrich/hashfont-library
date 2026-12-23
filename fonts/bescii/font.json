@@ -1,0 +1,17 @@
+{
+  "name": "BESCII",
+  "author": "Damian Vila",
+  "license": "CC0-1.0",
+  "commercial": true,
+  "attribution": "BESCII by Damian Vila, CC0 1.0",
+  "source": "https://github.com/damianvila/font-bescii",
+  "original_format": "TTF",
+  "reserved_font_name": false,
+  "converted": "2026-12-23",
+  "tags": [
+    "monospace",
+    "retro",
+    "game"
+  ],
+  "added": "2026-12-23"
+}

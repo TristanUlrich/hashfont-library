@@ -15,6 +15,8 @@ Plain Pixel is a free monospace pixel font by Douglas Vautour, 28 pixels tall. B
 |---|---|---|---|---|---|
 | Regular | 28 px | 20439 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/plain-pixel.ttf | https://tristanulrich.github.io/hashfont-library/files/plain-pixel/plain-pixel.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/plain-pixel/plain-pixel.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/plain-pixel.zip
+
 ## Use it
 
 On a website:

@@ -15,6 +15,8 @@ Not Jam Third Dimension 15 is a free proportional pixel font by Not Jam, 15 pixe
 |---|---|---|---|---|---|
 | Regular | 15 px | 125 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-third-dimension-15.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-third-dimension-15/not-jam-third-dimension-15.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-third-dimension-15/not-jam-third-dimension-15.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-third-dimension-15.zip
+
 ## Use it
 
 On a website:

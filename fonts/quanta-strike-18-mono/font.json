@@ -1,0 +1,18 @@
+{
+  "name": "Quanta Strike 18 Mono",
+  "author": "dithernaut",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Quanta Strike 18 Mono by dithernaut, SIL Open Font License 1.1",
+  "source": "https://github.com/dithernaut/quanta-strike",
+  "original_format": "TTF",
+  "reserved_font_name": false,
+  "converted": "2026-12-23",
+  "tags": [
+    "monospace",
+    "terminal"
+  ],
+  "added": "2026-12-23",
+  "family": "Quanta Strike",
+  "variant": "18 Mono"
+}

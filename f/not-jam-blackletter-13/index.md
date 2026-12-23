@@ -15,6 +15,8 @@ Not Jam Blackletter 13 is a free proportional pixel font by Not Jam, 13 pixels t
 |---|---|---|---|---|---|
 | Regular | 13 px | 120 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-blackletter-13.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-blackletter-13/not-jam-blackletter-13.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-blackletter-13/not-jam-blackletter-13.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-blackletter-13.zip
+
 ## Use it
 
 On a website:

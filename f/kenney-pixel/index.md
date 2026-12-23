@@ -16,6 +16,8 @@ Kenney Pixel is a free proportional pixel font by Kenney, in 2 styles, 12 pixels
 | Regular | 12 px | 208 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kenney-pixel.ttf | https://tristanulrich.github.io/hashfont-library/files/kenney-pixel/kenney-pixel.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/kenney-pixel/kenney-pixel.txt |
 | Square | 12 px | 208 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kenney-pixel-square.ttf | https://tristanulrich.github.io/hashfont-library/files/kenney-pixel-square/kenney-pixel-square.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/kenney-pixel-square/kenney-pixel-square.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kenney-pixel.zip
+
 ## Use it
 
 On a website:

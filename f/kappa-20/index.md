@@ -16,6 +16,8 @@ Kappa 20 is a free monospace pixel font by KANOU Hiroki, in 2 styles, 20 pixels 
 | Mincho | 20 px | 7036 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kappa-20.ttf | https://tristanulrich.github.io/hashfont-library/files/kappa-20/kappa-20.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/kappa-20/kappa-20.txt |
 | Mincho Bold | 20 px | 7036 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kappa-20-bold.ttf | https://tristanulrich.github.io/hashfont-library/files/kappa-20-bold/kappa-20-bold.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/kappa-20-bold/kappa-20-bold.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kappa-20.zip
+
 ## Use it
 
 On a website:

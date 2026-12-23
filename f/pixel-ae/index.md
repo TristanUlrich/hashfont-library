@@ -16,6 +16,8 @@ Pixel AE is a free proportional pixel font by Essssam, in 2 styles, 17 pixels ta
 | Regular | 17 px | 227 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pixel-ae.ttf | https://tristanulrich.github.io/hashfont-library/files/pixel-ae/pixel-ae.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/pixel-ae/pixel-ae.txt |
 | Bold | 17 px | 227 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pixel-ae-bold.ttf | https://tristanulrich.github.io/hashfont-library/files/pixel-ae-bold/pixel-ae-bold.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/pixel-ae-bold/pixel-ae-bold.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pixel-ae.zip
+
 ## Use it
 
 On a website:

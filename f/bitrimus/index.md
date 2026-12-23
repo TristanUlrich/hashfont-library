@@ -15,6 +15,8 @@ Bitrimus is a free proportional pixel font by GGBotNet, 13 pixels tall. It draws
 |---|---|---|---|---|---|
 | Regular | 13 px | 328 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/bitrimus.ttf | https://tristanulrich.github.io/hashfont-library/files/bitrimus/bitrimus.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/bitrimus/bitrimus.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/bitrimus.zip
+
 ## Use it
 
 On a website:

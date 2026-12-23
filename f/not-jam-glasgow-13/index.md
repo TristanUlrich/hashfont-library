@@ -15,6 +15,8 @@ Not Jam Glasgow 13 is a free proportional pixel font by Not Jam, 13 pixels tall.
 |---|---|---|---|---|---|
 | Regular | 13 px | 125 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-glasgow-13.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-glasgow-13/not-jam-glasgow-13.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-glasgow-13/not-jam-glasgow-13.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-glasgow-13.zip
+
 ## Use it
 
 On a website:

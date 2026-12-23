@@ -15,6 +15,8 @@ Y224 is a free monospace pixel font by GGBotNet, 10 pixels tall. Besides Latin, 
 |---|---|---|---|---|---|
 | Regular | 10 px | 351 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/y224.ttf | https://tristanulrich.github.io/hashfont-library/files/y224/y224.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/y224/y224.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/y224.zip
+
 ## Use it
 
 On a website:

@@ -15,6 +15,8 @@ Pixelated Elegance is a free proportional pixel font by GGBotNet, 8 pixels tall.
 |---|---|---|---|---|---|
 | Regular | 8 px | 267 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pixelated-elegance.ttf | https://tristanulrich.github.io/hashfont-library/files/pixelated-elegance/pixelated-elegance.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/pixelated-elegance/pixelated-elegance.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pixelated-elegance.zip
+
 ## Use it
 
 On a website:

@@ -1,0 +1,16 @@
+{
+  "name": "Sergamon",
+  "author": "Sergamon Contributors",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Sergamon by Sergamon Contributors, SIL Open Font License 1.1",
+  "source": "https://github.com/sgmonda/sergamon",
+  "original_format": "TTF",
+  "reserved_font_name": false,
+  "converted": "2026-12-23",
+  "tags": [
+    "monospace",
+    "terminal"
+  ],
+  "added": "2026-12-23"
+}

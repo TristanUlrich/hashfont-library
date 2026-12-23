@@ -17,6 +17,8 @@ Ayu is a free monospace pixel font by Chisato Yamauchi, in 3 styles, from 18 to 
 | 18 Mincho | 18 px | 7120 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/ayu-18-mincho.ttf | https://tristanulrich.github.io/hashfont-library/files/ayu-18-mincho/ayu-18-mincho.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/ayu-18-mincho/ayu-18-mincho.txt |
 | 20 Gothic | 20 px | 7120 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/ayu-20-gothic.ttf | https://tristanulrich.github.io/hashfont-library/files/ayu-20-gothic/ayu-20-gothic.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/ayu-20-gothic/ayu-20-gothic.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/ayu.zip
+
 ## Use it
 
 On a website:

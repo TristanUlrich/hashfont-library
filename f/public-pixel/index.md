@@ -15,6 +15,8 @@ Public Pixel is a free monospace pixel font by GGBotNet, 8 pixels tall. Besides 
 |---|---|---|---|---|---|
 | Regular | 8 px | 1284 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/public-pixel.ttf | https://tristanulrich.github.io/hashfont-library/files/public-pixel/public-pixel.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/public-pixel/public-pixel.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/public-pixel.zip
+
 ## Use it
 
 On a website:

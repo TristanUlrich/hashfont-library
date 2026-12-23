@@ -1,29 +1,31 @@
 # hashfont library
 
-Free pixel fonts you can use, change and ship. Each font is a
-[hashfont](https://github.com/TristanUlrich/hashfont) text file, where each glyph is a block of
-`#` and `.`, kept with its original license and a link to its source. There are terminal
-fonts, game and display fonts, blackletter, the fonts of old PCs, and fonts for Japanese,
-Chinese, Korean and dozens of other scripts.
+Pixel fonts you can use, change and ship in what you sell. Terminal fonts, game fonts, blackletter,
+the fonts of old PCs, and fonts for Japanese, Chinese, Korean, Arabic and other scripts.
 
-**[Browse the library](https://tristanulrich.github.io/hashfont/app/#library)** · [Website](https://tristanulrich.github.io/hashfont-library/) · [Downloads](https://github.com/TristanUlrich/hashfont-library/releases/tag/fonts) ·
-[Catalogue](#catalogue) · [Made by the community](#made-by-the-community) · [Add your font](#add-your-font) ·
-[For scripts and AI agents](#for-scripts-and-ai-agents) · [Licenses](#licenses)
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/letter-g-dark.svg">
+  <img src="docs/letter-g-light.svg" alt="The letter g drawn by 32 families of the library, each with its name" width="100%">
+</picture></p>
 
-<img src="docs/library.png" alt="The library in hashfont, in grid view: each family's name drawn in its own font, filters by style, height, writing system, weight and width" width="100%">
+**[Try them with your own text](https://tristanulrich.github.io/hashfont/app/#library)** · [One page per family](https://tristanulrich.github.io/hashfont-library/) · [Every download](https://github.com/TristanUlrich/hashfont-library/releases/tag/fonts) · [Catalogue](#catalogue) · [Add your font](#add-your-font)
 
 <!-- stats -->
-**581 fonts in 229 families, 1,443,139 glyphs**, from 4 to 64 pixels tall.
+**622 fonts in 240 families, 1,494,049 glyphs**, from 4 to 64 pixels tall.
+
+<details>
+<summary><b>Licenses, by number of fonts</b></summary>
 
 | License | Fonts |
 |---|---|
 | CC-BY-SA-4.0 | 221 |
-| OFL-1.1 | 103 |
-| CC0-1.0 | 78 |
+| OFL-1.1 | 129 |
+| CC0-1.0 | 79 |
 | Public domain | 40 |
 | HPND | 36 |
 | MIT | 22 |
 | CC-BY-4.0 | 18 |
+| Tamsyn license | 14 |
 | TTYP0 | 12 |
 | Baekmuk license | 11 |
 | M+ License | 11 |
@@ -35,43 +37,42 @@ Chinese, Korean and dozens of other scripts.
 | ISAS license | 3 |
 | LicenseRef-Misaki | 3 |
 
-Writing systems (families): Latin 229, Cyrillic 73, Greek 72, Latin Extended 65, Box drawing 34, Hebrew 34, Japanese kana 32, Chinese characters 28, Braille 21, Korean 14, Armenian 13, Arabic 11, Georgian 10, Thai 8, Devanagari 5.
+</details>
+
+Writing systems, in families: Latin 240, Cyrillic 80, Greek 78, Latin Extended 72, Box drawing 41, Japanese kana 36, Hebrew 36, Chinese characters 30, Braille 25, Korean 14, Armenian 14, Arabic 13, Georgian 11, Thai 9, Devanagari 6.
 <!-- /stats -->
 
-## Use a font
+## Get a font
 
-<img src="docs/demo-library.gif" alt="Typing a sentence previews it in every font, then filtering by weight, showing the look-alikes of Spleen, opening its page and searching a glyph" width="100%">
+| You need | Take |
+|---|---|
+| A font for a computer, an app, Unity or GameMaker | the `.ttf`, on the family's page |
+| A font for a website | the `.woff2`, on the family's page |
+| A font for Godot, Phaser or LÖVE | BMFont, in the family's `.zip` |
+| A font for an Arduino or ESP32 screen | the Adafruit GFX header in the `.zip`, or the BDF for U8g2 and ESPHome |
+| Your own version | **Open in editor**, then change any letter |
 
-In the browser, open the [library](https://tristanulrich.github.io/hashfont/app/#library):
+A pixel font is sharp at its own height or at a whole multiple of it: 16, 32 or 48 px for a font
+16 px tall. Each page gives the height, and the credit line to copy.
 
-- Preview your own text in every font at once, at three sizes, in a list or a grid.
-- Filter by style, height, writing system, spacing and look. Weight and width are measured on
-  the pixels of each font. Sort from lightest to boldest or narrowest to widest.
-- For any font, see the six fonts whose letters are shaped the most like it.
-- Star the fonts you like. The page address keeps your filters, so a search can be shared.
-- Open a font's page to see every glyph (each one also as text), search a character, and read
-  its measures, the languages it covers, its license and the credit line to copy.
-- Download TTF, WOFF2, BDF or the text source, or open the font in the editor to make your own
-  version.
+The library page previews your text in every font. It filters by use, style, height, writing system
+and license, finds the fonts that contain a character (type `→` or `U+20AC`), and shows the
+look-alikes of a font.
 
-<img src="docs/font-page.png" alt="The page of Ark Pixel 12: a map of 23,893 glyphs, with the Chinese character 像 shown large and as text" width="100%">
+<img src="docs/demo-library.gif" alt="Typing GAME OVER 1UP previews it in every font of the library, then searching Jacquard and opening it in the editor" width="100%">
 
-Every font also has its own address, for example
-[`#font/spleen-8x16`](https://tristanulrich.github.io/hashfont/app/#font/spleen-8x16).
-
-From the command line, the [hashfont tool](https://github.com/TristanUlrich/hashfont#command-line)
-builds any of these files into real fonts:
+Each font is a [hashfont](https://github.com/TristanUlrich/hashfont) text file, where a glyph is a
+block of `#` and `.`. The [command line](https://github.com/TristanUlrich/hashfont#command-line)
+builds the same files:
 
 ```sh
-hashfont build fonts/spleen-8x16/spleen-8x16.txt -o dist   # .ttf .woff2 .bdf .yaff .css
-hashfont render fonts/jersey-10/jersey-10.txt "GAME OVER" -o title.png
+npx hashfont build fonts/spleen-8x16/spleen-8x16.txt -o dist   # .ttf .woff2 .bdf .yaff .css .fnt .h
+npx hashfont render fonts/jersey-10/jersey-10.txt "GAME OVER" -o title.png
 ```
 
 ## For scripts and AI agents
 
-An agent connected to the [hashfont MCP server](https://github.com/TristanUlrich/hashfont/blob/main/docs/MCP.md) searches this library and starts from a font with two tools, `search_library` and `get_library_font`. Without it, everything is text and JSON.
-
-The files are static:
+The [hashfont MCP server](https://github.com/TristanUlrich/hashfont/blob/main/docs/MCP.md) has two tools for this library, `search_library` and `get_library_font`. Without it, read the files directly:
 
 | What | Where |
 |---|---|
@@ -103,9 +104,9 @@ None yet. Draw one in hashfont and [submit it](#add-your-font): it will be liste
 <!-- catalogue -->
 Click a specimen to open the font's page in hashfont.
 
-[Terminal and code](#terminal-and-code-30-families) · [Game, display and interface](#game-display-and-interface-54-families) · [Blackletter](#blackletter-3-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-36-families) · [Many writing systems](#many-writing-systems-3-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
+[Terminal and code](#terminal-and-code-33-families) · [Game, display and interface](#game-display-and-interface-57-families) · [Blackletter](#blackletter-3-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-40-families) · [Many writing systems](#many-writing-systems-4-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
 
-### Terminal and code (30 families)
+### Terminal and code (33 families)
 
 #### 3x3 Mono
 
@@ -113,6 +114,13 @@ Click a specimen to open the font's page in hashfont.
 
 GGBotNet · CC0-1.0 · 4 px · 276 glyphs · Greek<br>
 [3x3 Mono](fonts/3x3-mono/)
+
+#### ANAKRON
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/anakron"><img src="specimens/anakron.png" alt="ANAKRON, specimen" width="892"></a>
+
+molarmanful · OFL-1.1 · 12 px · 1,724 glyphs · Greek, Cyrillic, Box drawing, Braille<br>
+[ANAKRON](fonts/anakron/)
 
 #### Cherry
 
@@ -282,6 +290,13 @@ Jayvee Enaguas · CC0-1.0 · 6 styles, 8 to 17 px · 237 glyphs<br>
 Tristan Grimmer · MIT · 4 styles, 10 to 14 px · 190 glyphs<br>
 [Small](fonts/proggy-small/) · [Tiny](fonts/proggy-tiny/) · [Square](fonts/proggy-square/) · [Clean](fonts/proggy-clean/)
 
+#### Quanta Strike
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/quanta-strike-6"><img src="specimens/quanta-strike.png" alt="Quanta Strike, specimen" width="805"></a>
+
+dithernaut · OFL-1.1 · 18 styles, 8 to 32 px · 1,093 glyphs · Box drawing, Braille<br>
+[6](fonts/quanta-strike-6/) · [6 Mono](fonts/quanta-strike-6-mono/) · [10](fonts/quanta-strike-10/) · [10 Mono](fonts/quanta-strike-10-mono/) · [12](fonts/quanta-strike-12/) · [12 Mono](fonts/quanta-strike-12-mono/) · [12 Bold](fonts/quanta-strike-12-bold/) · [12 Mono Bold](fonts/quanta-strike-12-mono-bold/) · [14](fonts/quanta-strike-14/) · [14 Mono](fonts/quanta-strike-14-mono/) · [16](fonts/quanta-strike-16/) · [16 Mono](fonts/quanta-strike-16-mono/) · [18](fonts/quanta-strike-18/) · [18 Mono](fonts/quanta-strike-18-mono/) · [20](fonts/quanta-strike-20/) · [20 Mono](fonts/quanta-strike-20-mono/) · [32](fonts/quanta-strike-32/) · [32 Mono](fonts/quanta-strike-32-mono/)
+
 #### Retro Pixel
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/retro-pixel-petty-5h"><img src="specimens/retro-pixel.png" alt="Retro Pixel, specimen" width="829"></a>
@@ -303,6 +318,13 @@ Akshay Oppiliappan · OFL-1.1 · 3 styles, 11 px · 1,010 glyphs · Greek, Box d
 Frederic Cambus · BSD-2-Clause · 6 styles, 8 to 64 px · 1,012 glyphs · Braille, Cyrillic, Greek, Box drawing<br>
 [5x8](fonts/spleen-5x8/) · [6x12](fonts/spleen-6x12/) · [8x16](fonts/spleen-8x16/) · [12x24](fonts/spleen-12x24/) · [16x32](fonts/spleen-16x32/) · [32x64](fonts/spleen-32x64/)
 
+#### Tamzen
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/tamzen-5x9"><img src="specimens/tamzen.png" alt="Tamzen, specimen" width="829"></a>
+
+Scott Fial and Suraj N. Kurapati · Tamsyn license · 14 styles, 9 to 20 px · 173 glyphs<br>
+[5x9](fonts/tamzen-5x9/) · [5x9 Bold](fonts/tamzen-5x9-bold/) · [6x12](fonts/tamzen-6x12/) · [6x12 Bold](fonts/tamzen-6x12-bold/) · [7x13](fonts/tamzen-7x13/) · [7x13 Bold](fonts/tamzen-7x13-bold/) · [7x14](fonts/tamzen-7x14/) · [7x14 Bold](fonts/tamzen-7x14-bold/) · [8x15](fonts/tamzen-8x15/) · [8x15 Bold](fonts/tamzen-8x15-bold/) · [8x16](fonts/tamzen-8x16/) · [8x16 Bold](fonts/tamzen-8x16-bold/) · [10x20](fonts/tamzen-10x20/) · [10x20 Bold](fonts/tamzen-10x20-bold/)
+
 #### Tom Thumb
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/tom-thumb"><img src="specimens/tom-thumb.png" alt="Tom Thumb, specimen" width="718"></a>
@@ -317,7 +339,7 @@ Brian Swetland and Robey Pointer · MIT · 6 px · 201 glyphs<br>
 Peter Hull · OFL-1.1 · 32 px · 564 glyphs<br>
 [VT323](fonts/vt323/)
 
-### Game, display and interface (54 families)
+### Game, display and interface (57 families)
 
 #### Arabixel
 
@@ -578,6 +600,13 @@ Not Jam · CC0-1.0 · 16 px · 125 glyphs<br>
 Joseph White (zep), Lexaloffle Games · CC0-1.0 · 5 px · 95 glyphs<br>
 [PICO-8](fonts/pico-8/)
 
+#### Pix Cyrillic
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/pix-cyrillic"><img src="specimens/pix-cyrillic.png" alt="Pix Cyrillic, specimen" width="590"></a>
+
+Zacchary Dempsey-Plante and lotva · OFL-1.1 · 19 px · 401 glyphs · Cyrillic<br>
+[Pix Cyrillic](fonts/pix-cyrillic/)
+
 #### Pixel AE
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/pixel-ae"><img src="specimens/pixel-ae.png" alt="Pixel AE, specimen" width="604"></a>
@@ -598,6 +627,13 @@ Jayvee Enaguas · CC0-1.0 · 9 styles, 8 to 17 px · 237 glyphs<br>
 
 GGBotNet · CC0-1.0 · 8 px · 267 glyphs · Hebrew<br>
 [Pixelated Elegance](fonts/pixelated-elegance/)
+
+#### Pixellari
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/pixellari"><img src="specimens/pixellari.png" alt="Pixellari, specimen" width="590"></a>
+
+Zacchary Dempsey-Plante · OFL-1.1 · 16 px · 317 glyphs<br>
+[Pixellari](fonts/pixellari/)
 
 #### Pixelzone
 
@@ -640,6 +676,13 @@ GGBotNet · OFL-1.1 · 15 px · 412 glyphs · based on Pixelbasel<br>
 
 Jason Kottke · OFL-1.1 · 2 styles, 10 px · 223 glyphs<br>
 [Regular](fonts/silkscreen/) · [Bold](fonts/silkscreen-bold/)
+
+#### Sorena
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/sorena"><img src="specimens/sorena.png" alt="Sorena, specimen" width="796"></a>
+
+Mohammad Darvishi · OFL-1.1 · 38 px · 458 glyphs · Arabic<br>
+[Sorena](fonts/sorena/)
 
 #### Thaleah Fat
 
@@ -720,7 +763,7 @@ Sarah Cadigan-Fried · OFL-1.1 · 17 px · 329 glyphs<br>
 Not Jam · CC0-1.0 · 13 px · 120 glyphs<br>
 [Not Jam Blackletter 13](fonts/not-jam-blackletter-13/)
 
-### Japanese, Chinese and Korean (36 families)
+### Japanese, Chinese and Korean (40 families)
 
 #### Abacus 11
 
@@ -770,6 +813,20 @@ Kim Jeong-Hwan · Baekmuk license · 3 styles, 12 to 26 px · 8,224 glyphs · Gr
 
 Kim Jeong-Hwan · Baekmuk license · 2 styles, 17 to 25 px · 8,224 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Korean, Box drawing<br>
 [16 px](fonts/baekmuk-headline-16/) · [24 px](fonts/baekmuk-headline-24/)
+
+#### BESCII
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/bescii"><img src="specimens/bescii.png" alt="BESCII, specimen" width="864"></a>
+
+Damian Vila · CC0-1.0 · 8 px · 751 glyphs · Greek, Cyrillic, Hebrew, Japanese kana, Box drawing<br>
+[BESCII](fonts/bescii/)
+
+#### ChangBanDianSong 16
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/changban-song-16"><img src="specimens/changbandiansong-16.png" alt="ChangBanDianSong 16, specimen" width="660"></a>
+
+yzdnn and Keitarou Hiraki · OFL-1.1 · 16 px · 15,046 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
+[ChangBanDianSong 16](fonts/changban-song-16/)
 
 #### ClearlyU
 
@@ -833,6 +890,13 @@ Institute of Software, Academia Sinica · ISAS license · 16 px · 7,445 glyphs 
 
 Institute of Software, Academia Sinica · ISAS license · 2 styles, 16 to 24 px · 7,445 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
 [16 px](fonts/gb-song-16/) · [24 px](fonts/gb-song-24/)
+
+#### Jelly Pixel 12
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/jelly-pixel-12"><img src="specimens/jelly-pixel-12.png" alt="Jelly Pixel 12, specimen" width="718"></a>
+
+TakWolf · OFL-1.1 · 12 px · 3,419 glyphs · Greek, Cyrillic, Japanese kana, Box drawing, Braille<br>
+[Jelly Pixel 12](fonts/jelly-pixel-12/)
 
 #### k12x8
 
@@ -974,7 +1038,14 @@ Roman Czyborra, Paul Hardy and contributors · OFL-1.1 · 2 styles, 16 px · 55,
 hicchicc · OFL-1.1 · 12 px · 3,453 glyphs · Japanese kana, Chinese characters<br>
 [x8y12pxDenkiChip](fonts/x8y12pxdenkichip/)
 
-### Many writing systems (3 families)
+#### XiuZhenXiangSuTi
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/xiuzhen-pixel"><img src="specimens/xiuzhenxiangsuti.png" alt="XiuZhenXiangSuTi, specimen" width="441"></a>
+
+yzdnn and Num Kadoma · OFL-1.1 · 8 px · 12,981 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing<br>
+[XiuZhenXiangSuTi](fonts/xiuzhen-pixel/)
+
+### Many writing systems (4 families)
 
 #### Leggie
 
@@ -982,6 +1053,13 @@ hicchicc · OFL-1.1 · 12 px · 3,453 glyphs · Japanese kana, Chinese character
 
 Wiktor Kerr · CC-BY-4.0 · 12 styles, 12 to 24 px · 1,705 glyphs · Greek, Cyrillic, Hebrew, Armenian, Georgian, Braille<br>
 [12](fonts/leggie-12/) · [12 Italic](fonts/leggie-12i/) · [12 Bold](fonts/leggie-12b/) · [12 Bold Italic](fonts/leggie-12bi/) · [18](fonts/leggie-18/) · [18 Italic](fonts/leggie-18i/) · [18 Bold](fonts/leggie-18b/) · [18 Bold Italic](fonts/leggie-18bi/) · [24](fonts/leggie-24/) · [24 Italic](fonts/leggie-24i/) · [24 Bold](fonts/leggie-24b/) · [24 Bold Italic](fonts/leggie-24bi/)
+
+#### Sergamon
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/sergamon"><img src="specimens/sergamon.png" alt="Sergamon, specimen" width="792"></a>
+
+Sergamon Contributors · OFL-1.1 · 16 px · 3,800 glyphs · Greek, Cyrillic, Hebrew, Armenian, Devanagari, Georgian, Arabic, Thai, Box drawing, Braille<br>
+[Sergamon](fonts/sergamon/)
 
 #### Unscii
 
@@ -1814,8 +1892,10 @@ To every author whose work is here:
 - **Coji Morishita (M+ FONTS PROJECT)**: M+ Bitmap
 - **Computing Research Labs, New Mexico State University**: Newspaper Arabic
 - **Dale Schumacher**: Clean
+- **Damian Vila**: BESCII
 - **Daniel Linssen**: m5x7
 - **Dimitar Zhekov**: Limes
+- **dithernaut**: Quanta Strike
 - **Douglas Vautour**: Plain Pixel, Seven Fifteen
 - **Essssam**: Pixel AE
 - **Eunbin Jeong**: Moja
@@ -1838,8 +1918,8 @@ To every author whose work is here:
 - **Lee Minseo**: Galmuri
 - **Mark Leisher, Computing Research Lab, NMSU**: ClearlyU
 - **Markus Kuhn and contributors**: Fixed
-- **Mohammad Darvishi**: Unixel
-- **molarmanful**: Kirsch
+- **Mohammad Darvishi**: Sorena, Unixel
+- **molarmanful**: ANAKRON, Kirsch
 - **Not Jam**: 23 families
 - **Num Kadoma**: k12x8, k6x8, k8x12, Misaki
 - **Peter Hull**: VT323
@@ -1849,11 +1929,13 @@ To every author whose work is here:
 - **Roman Czyborra, Paul Hardy and contributors**: Unifont
 - **Romeo Van Snick and Raymond W. Ko**: creep2
 - **Sarah Cadigan-Fried**: Jacquard, Jacquarda Bastarda 9, Jersey, Micro 5
+- **Scott Fial and Suraj N. Kurapati**: Tamzen
 - **scott0107000**: Kiosk
+- **Sergamon Contributors**: Sergamon
 - **Sony Corporation**: Sony Fixed
 - **Stefan Schmidt**: Tiny5
 - **Steve Gigou**: NF Pixels
-- **TakWolf**: Ark Pixel, Fusion Pixel, Retro Pixel
+- **TakWolf**: Ark Pixel, Fusion Pixel, Jelly Pixel 12, Retro Pixel
 - **The Electronic Font Open Laboratory (/efont/)**: Efont Unicode, Shinonome
 - **the-moonwitch**: Cozette
 - **Trip5**: Matrix
@@ -1866,4 +1948,8 @@ To every author whose work is here:
 - **viznut**: Unscii
 - **Wiktor Kerr**: Leggie
 - **X Consortium contributors**: Micro Misc
+- **yzdnn and Keitarou Hiraki**: ChangBanDianSong 16
+- **yzdnn and Num Kadoma**: XiuZhenXiangSuTi
+- **Zacchary Dempsey-Plante**: Pixellari
+- **Zacchary Dempsey-Plante and lotva**: Pix Cyrillic
 <!-- /thanks -->

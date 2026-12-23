@@ -1,0 +1,17 @@
+{
+  "name": "ANAKRON",
+  "author": "molarmanful",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "ANAKRON by molarmanful, SIL Open Font License 1.1",
+  "source": "https://github.com/molarmanful/ANAKRON",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-23",
+  "tags": [
+    "monospace",
+    "terminal",
+    "bold"
+  ],
+  "added": "2026-12-23"
+}

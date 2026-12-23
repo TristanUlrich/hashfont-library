@@ -16,6 +16,8 @@ Kenney Rocket is a free proportional pixel font by Kenney, in 2 styles, 10 pixel
 | Regular | 10 px | 208 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kenney-rocket.ttf | https://tristanulrich.github.io/hashfont-library/files/kenney-rocket/kenney-rocket.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/kenney-rocket/kenney-rocket.txt |
 | Square | 10 px | 208 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kenney-rocket-square.ttf | https://tristanulrich.github.io/hashfont-library/files/kenney-rocket-square/kenney-rocket-square.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/kenney-rocket-square/kenney-rocket-square.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kenney-rocket.zip
+
 ## Use it
 
 On a website:

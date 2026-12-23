@@ -15,6 +15,8 @@ Fivefold is a free monospace pixel font by GGBotNet, 6 pixels tall, based on Qui
 |---|---|---|---|---|---|
 | Regular | 6 px | 1013 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/fivefold.ttf | https://tristanulrich.github.io/hashfont-library/files/fivefold/fivefold.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/fivefold/fivefold.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/fivefold.zip
+
 ## Use it
 
 On a website:

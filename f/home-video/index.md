@@ -15,6 +15,8 @@ Home Video is a free monospace pixel font by GGBotNet, 18 pixels tall. Besides L
 |---|---|---|---|---|---|
 | Regular | 18 px | 1135 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/home-video.ttf | https://tristanulrich.github.io/hashfont-library/files/home-video/home-video.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/home-video/home-video.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/home-video.zip
+
 ## Use it
 
 On a website:

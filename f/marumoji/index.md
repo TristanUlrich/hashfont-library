@@ -15,6 +15,8 @@ Marumoji is a free monospace pixel font by K. Odajima and K. Shirakami, 14 pixel
 |---|---|---|---|---|---|
 | 14 | 14 px | 7036 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/marumoji-14.ttf | https://tristanulrich.github.io/hashfont-library/files/marumoji-14/marumoji-14.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/marumoji-14/marumoji-14.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/marumoji.zip
+
 ## Use it
 
 On a website:

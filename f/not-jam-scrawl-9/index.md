@@ -15,6 +15,8 @@ Not Jam Scrawl 9 is a free proportional pixel font by Not Jam, 9 pixels tall. It
 |---|---|---|---|---|---|
 | Regular | 9 px | 113 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-scrawl-9.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-scrawl-9/not-jam-scrawl-9.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-scrawl-9/not-jam-scrawl-9.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-scrawl-9.zip
+
 ## Use it
 
 On a website:

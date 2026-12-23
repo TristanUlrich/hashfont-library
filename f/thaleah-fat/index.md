@@ -15,6 +15,8 @@ Thaleah Fat is a free proportional pixel font by Rick Hoppmann, 15 pixels tall. 
 |---|---|---|---|---|---|
 | Regular | 15 px | 104 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/thaleah-fat.ttf | https://tristanulrich.github.io/hashfont-library/files/thaleah-fat/thaleah-fat.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/thaleah-fat/thaleah-fat.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/thaleah-fat.zip
+
 ## Use it
 
 On a website:

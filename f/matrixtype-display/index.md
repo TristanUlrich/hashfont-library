@@ -15,6 +15,8 @@ MatrixType Display is a free monospace pixel font by GGBotNet, 9 pixels tall. Be
 |---|---|---|---|---|---|
 | Bold | 9 px | 279 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/matrixtype-display-bold.ttf | https://tristanulrich.github.io/hashfont-library/files/matrixtype-display-bold/matrixtype-display-bold.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/matrixtype-display-bold/matrixtype-display-bold.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/matrixtype-display.zip
+
 ## Use it
 
 On a website:

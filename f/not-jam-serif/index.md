@@ -16,6 +16,8 @@ Not Jam Serif is a free proportional pixel font by Not Jam, in 2 styles, from 11
 | 11 | 11 px | 100 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-serif-11.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-serif-11/not-jam-serif-11.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-serif-11/not-jam-serif-11.txt |
 | 12 | 12 px | 125 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-serif-12.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-serif-12/not-jam-serif-12.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-serif-12/not-jam-serif-12.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-serif.zip
+
 ## Use it
 
 On a website:

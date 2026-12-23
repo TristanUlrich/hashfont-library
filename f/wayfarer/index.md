@@ -15,6 +15,8 @@ Wayfarer is a free proportional pixel font by GGBotNet, 14 pixels tall, based on
 |---|---|---|---|---|---|
 | Regular | 14 px | 997 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/wayfarer.ttf | https://tristanulrich.github.io/hashfont-library/files/wayfarer/wayfarer.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/wayfarer/wayfarer.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/wayfarer.zip
+
 ## Use it
 
 On a website:

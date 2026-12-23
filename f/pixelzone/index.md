@@ -15,6 +15,8 @@ Pixelzone is a free proportional pixel font by GGBotNet, 15 pixels tall. Besides
 |---|---|---|---|---|---|
 | Regular | 15 px | 1354 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pixelzone.ttf | https://tristanulrich.github.io/hashfont-library/files/pixelzone/pixelzone.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/pixelzone/pixelzone.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pixelzone.zip
+
 ## Use it
 
 On a website:

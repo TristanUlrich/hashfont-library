@@ -15,6 +15,8 @@
 |---|---|---|---|---|---|
 | Regular | 4 px | 276 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/3x3-mono.ttf | https://tristanulrich.github.io/hashfont-library/files/3x3-mono/3x3-mono.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/3x3-mono/3x3-mono.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/3x3-mono.zip
+
 ## Use it
 
 On a website:

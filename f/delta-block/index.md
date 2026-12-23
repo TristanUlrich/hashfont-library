@@ -15,6 +15,8 @@ Delta Block is a free proportional pixel font by GGBotNet, 28 pixels tall. Besid
 |---|---|---|---|---|---|
 | Regular | 28 px | 526 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/delta-block.ttf | https://tristanulrich.github.io/hashfont-library/files/delta-block/delta-block.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/delta-block/delta-block.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/delta-block.zip
+
 ## Use it
 
 On a website:

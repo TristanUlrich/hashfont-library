@@ -15,6 +15,8 @@ Vaticanus is a free proportional pixel font by GGBotNet, 8 pixels tall. It draws
 |---|---|---|---|---|---|
 | Regular | 8 px | 133 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/vaticanus.ttf | https://tristanulrich.github.io/hashfont-library/files/vaticanus/vaticanus.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/vaticanus/vaticanus.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/vaticanus.zip
+
 ## Use it
 
 On a website:

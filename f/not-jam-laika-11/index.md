@@ -15,6 +15,8 @@ Not Jam Laika 11 is a free proportional pixel font by Not Jam, 11 pixels tall. I
 |---|---|---|---|---|---|
 | Regular | 11 px | 125 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-laika-11.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-laika-11/not-jam-laika-11.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-laika-11/not-jam-laika-11.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-laika-11.zip
+
 ## Use it
 
 On a website:

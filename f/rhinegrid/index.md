@@ -15,6 +15,8 @@ Rhinegrid is a free proportional pixel font by GGBotNet, 15 pixels tall, based o
 |---|---|---|---|---|---|
 | Regular | 15 px | 412 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/rhinegrid.ttf | https://tristanulrich.github.io/hashfont-library/files/rhinegrid/rhinegrid.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/rhinegrid/rhinegrid.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/rhinegrid.zip
+
 ## Use it
 
 On a website:

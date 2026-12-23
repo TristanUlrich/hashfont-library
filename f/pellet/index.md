@@ -17,6 +17,8 @@ Pellet is a free monospace and proportional pixel font by GGBotNet, in 3 styles,
 | Regular | 11 px | 1111 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pellet-sans.ttf | https://tristanulrich.github.io/hashfont-library/files/pellet-sans/pellet-sans.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/pellet-sans/pellet-sans.txt |
 | Bold | 11 px | 1111 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pellet-sans-bold.ttf | https://tristanulrich.github.io/hashfont-library/files/pellet-sans-bold/pellet-sans-bold.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/pellet-sans-bold/pellet-sans-bold.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/pellet.zip
+
 ## Use it
 
 On a website:

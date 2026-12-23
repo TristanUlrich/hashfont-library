@@ -15,6 +15,8 @@ Blaec is a free proportional pixel font by GGBotNet, 16 pixels tall. Besides Lat
 |---|---|---|---|---|---|
 | Regular | 16 px | 828 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/blaec.ttf | https://tristanulrich.github.io/hashfont-library/files/blaec/blaec.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/blaec/blaec.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/blaec.zip
+
 ## Use it
 
 On a website:

@@ -1,0 +1,18 @@
+{
+  "name": "Tamzen 8x16",
+  "author": "Scott Fial and Suraj N. Kurapati",
+  "license": "Tamsyn license",
+  "commercial": true,
+  "attribution": "Tamzen 8x16 by Scott Fial and Suraj N. Kurapati, Tamsyn license",
+  "source": "https://github.com/sunaku/tamzen-font",
+  "original_format": "BDF",
+  "reserved_font_name": false,
+  "converted": "2026-12-23",
+  "tags": [
+    "monospace",
+    "terminal"
+  ],
+  "added": "2026-12-23",
+  "family": "Tamzen",
+  "variant": "8x16"
+}

@@ -16,6 +16,8 @@ Kenney High is a free proportional pixel font by Kenney, in 2 styles, 14 pixels 
 | Regular | 14 px | 208 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kenney-high.ttf | https://tristanulrich.github.io/hashfont-library/files/kenney-high/kenney-high.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/kenney-high/kenney-high.txt |
 | Square | 14 px | 208 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kenney-high-square.ttf | https://tristanulrich.github.io/hashfont-library/files/kenney-high-square/kenney-high-square.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/kenney-high-square/kenney-high-square.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/kenney-high.zip
+
 ## Use it
 
 On a website:

@@ -15,6 +15,8 @@ Not Jam Faithless 9 is a free proportional pixel font by Not Jam, 9 pixels tall.
 |---|---|---|---|---|---|
 | Regular | 9 px | 103 | https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-faithless-9.ttf | https://tristanulrich.github.io/hashfont-library/files/not-jam-faithless-9/not-jam-faithless-9.woff2 | https://tristanulrich.github.io/hashfont-library/fonts/not-jam-faithless-9/not-jam-faithless-9.txt |
 
+Every style and format in one archive (TTF, WOFF2, BDF, BMFont for Godot and Phaser, Arduino headers, source, license): https://github.com/TristanUlrich/hashfont-library/releases/download/fonts/not-jam-faithless-9.zip
+
 ## Use it
 
 On a website:
