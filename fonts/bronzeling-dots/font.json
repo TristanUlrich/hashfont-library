@@ -1,0 +1,23 @@
+{
+  "name": "Bronzeling Dots",
+  "author": "Mohamad Darvishi",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Bronzeling Dots by Mohamad Darvishi, based on Rooyin Dots, SIL Open Font License 1.1",
+  "source": "https://github.com/MohamadDarvishi/Rooyin",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-24",
+  "tags": [
+    "game",
+    "ui"
+  ],
+  "added": "2026-12-24",
+  "based_on": {
+    "name": "Rooyin Dots",
+    "author": "Mohamad Darvishi",
+    "source": "https://github.com/MohamadDarvishi/Rooyin"
+  },
+  "family": "Bronzeling",
+  "variant": "Dots"
+}

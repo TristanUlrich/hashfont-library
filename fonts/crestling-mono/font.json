@@ -1,0 +1,26 @@
+{
+  "name": "Crestling Mono",
+  "author": "Mushsooni",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Crestling Mono by Mushsooni, based on Mulmaru Mono, SIL Open Font License 1.1",
+  "source": "https://github.com/mushsooni/mulmaru",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-24",
+  "tags": [
+    "korean",
+    "bold",
+    "game",
+    "multiscript",
+    "monospace"
+  ],
+  "added": "2026-12-24",
+  "based_on": {
+    "name": "Mulmaru Mono",
+    "author": "Mushsooni",
+    "source": "https://github.com/mushsooni/mulmaru"
+  },
+  "family": "Crestling",
+  "variant": "12 Mono"
+}

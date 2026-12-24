@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23",
- "count": 622,
- "families": 240,
- "glyphs": 1494049,
+ "updated": "2026-12-24",
+ "count": 631,
+ "families": 245,
+ "glyphs": 1568729,
  "fonts": [
   {
    "slug": "3x3-mono",
@@ -556,10 +556,10 @@
    "similar": [
     "fusion-pixel-12",
     "jelly-pixel-12",
+    "elevenfold",
     "proggy-tiny",
     "galmuri-mono-11",
-    "mplus-bitmap-sans-12",
-    "limes-12"
+    "mplus-bitmap-sans-12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -1618,12 +1618,12 @@
    "license_file": "fonts/bitrimus/LICENSE.txt",
    "bytes": 30275,
    "similar": [
+    "crestling-mono",
     "wayfarer",
     "mplus-bitmap-12-bold",
     "fixed-7x13b",
     "tamzen-7x13-bold",
-    "pellet-sans-bold",
-    "px437-cl-stingray-8x19-bold"
+    "pellet-sans-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -1749,6 +1749,197 @@
    "width-class": "wide"
   },
   {
+   "slug": "bronzeling",
+   "name": "Bronzeling",
+   "author": "Mohamad Darvishi",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Bronzeling by Mohamad Darvishi, based on Rooyin, SIL Open Font License 1.1",
+   "source": "https://github.com/MohamadDarvishi/Rooyin",
+   "original_format": "TTF",
+   "reserved_font_name": true,
+   "converted": "2026-12-24",
+   "tags": [
+    "game",
+    "ui"
+   ],
+   "added": "2026-12-24",
+   "based_on": {
+    "name": "Rooyin",
+    "author": "Mohamad Darvishi",
+    "source": "https://github.com/MohamadDarvishi/Rooyin"
+   },
+   "family": "Bronzeling",
+   "variant": "Regular",
+   "sample": "Arabic",
+   "scripts": [
+    "Latin",
+    "Arabic"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 0.797,
+   "slant": -0.027,
+   "x-ratio": 0.714,
+   "preview": "previews/bronzeling.txt",
+   "height": 20,
+   "ascent": 15,
+   "descent": 5,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 508,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 64,
+    "German": 90,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/bronzeling/bronzeling.txt",
+   "license_file": "fonts/bronzeling/LICENSE.txt",
+   "bytes": 67101,
+   "similar": [
+    "fairfax-hax",
+    "retro-pixel-cute-mono",
+    "kiosk-9x9",
+    "px437-olivettithin-8x16",
+    "pixel-ae",
+    "plain-pixel"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
+   "slug": "bronzeling-bold",
+   "name": "Bronzeling Bold",
+   "author": "Mohamad Darvishi",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Bronzeling Bold by Mohamad Darvishi, based on Rooyin Bold, SIL Open Font License 1.1",
+   "source": "https://github.com/MohamadDarvishi/Rooyin",
+   "original_format": "TTF",
+   "reserved_font_name": true,
+   "converted": "2026-12-24",
+   "tags": [
+    "game",
+    "ui",
+    "bold"
+   ],
+   "added": "2026-12-24",
+   "based_on": {
+    "name": "Rooyin Bold",
+    "author": "Mohamad Darvishi",
+    "source": "https://github.com/MohamadDarvishi/Rooyin"
+   },
+   "family": "Bronzeling",
+   "variant": "Bold",
+   "scripts": [
+    "Latin",
+    "Arabic"
+   ],
+   "stroke": 2,
+   "weight": 0.286,
+   "width": 0.953,
+   "slant": -0.027,
+   "x-ratio": 0.714,
+   "preview": "previews/bronzeling-bold.txt",
+   "height": 20,
+   "ascent": 15,
+   "descent": 5,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 508,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 64,
+    "German": 90,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/bronzeling-bold/bronzeling-bold.txt",
+   "license_file": "fonts/bronzeling-bold/LICENSE.txt",
+   "bytes": 79956,
+   "similar": [
+    "kiosk-9x9-bold",
+    "fairfax-bold",
+    "retro-pixel-cute-mono",
+    "pixel-operator-hb-16",
+    "tamzen-8x15-bold",
+    "m5x7"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "bronzeling-dots",
+   "name": "Bronzeling Dots",
+   "author": "Mohamad Darvishi",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Bronzeling Dots by Mohamad Darvishi, based on Rooyin Dots, SIL Open Font License 1.1",
+   "source": "https://github.com/MohamadDarvishi/Rooyin",
+   "original_format": "TTF",
+   "reserved_font_name": true,
+   "converted": "2026-12-24",
+   "tags": [
+    "game",
+    "ui"
+   ],
+   "added": "2026-12-24",
+   "based_on": {
+    "name": "Rooyin Dots",
+    "author": "Mohamad Darvishi",
+    "source": "https://github.com/MohamadDarvishi/Rooyin"
+   },
+   "family": "Bronzeling",
+   "variant": "Dots",
+   "scripts": [
+    "Latin",
+    "Arabic"
+   ],
+   "stroke": 1,
+   "weight": 0.143,
+   "width": 0.797,
+   "slant": -0.027,
+   "x-ratio": 0.714,
+   "preview": "previews/bronzeling-dots.txt",
+   "height": 20,
+   "ascent": 15,
+   "descent": 5,
+   "cap-height": 7,
+   "x-height": 5,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 508,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 64,
+    "German": 90,
+    "Spanish": 79,
+    "Portuguese": 68
+   },
+   "file": "fonts/bronzeling-dots/bronzeling-dots.txt",
+   "license_file": "fonts/bronzeling-dots/LICENSE.txt",
+   "bytes": 67116,
+   "similar": [
+    "fairfax-hax",
+    "retro-pixel-cute-mono",
+    "kiosk-9x9",
+    "px437-olivettithin-8x16",
+    "pixel-ae",
+    "plain-pixel"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
    "slug": "bytesized",
    "name": "Bytesized",
    "author": "balt-dev",
@@ -1854,9 +2045,9 @@
     "leggie-12b",
     "shinonome-14-bold",
     "fixed-6x13b",
+    "crestling",
     "px437-dos-v-twn16",
-    "ark-pixel-10",
-    "fusion-pixel-10"
+    "ark-pixel-10"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -3430,8 +3621,8 @@
     "efont-unicode-16",
     "unifont",
     "limes-14",
-    "px437-sperrypc-8x16",
-    "fixed-8x13"
+    "dewbead-16",
+    "px437-sperrypc-8x16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -4456,6 +4647,144 @@
    "width-class": "wide"
   },
   {
+   "slug": "crestling",
+   "name": "Crestling",
+   "author": "Mushsooni",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Crestling by Mushsooni, based on Mulmaru, SIL Open Font License 1.1",
+   "source": "https://github.com/mushsooni/mulmaru",
+   "original_format": "TTF",
+   "reserved_font_name": true,
+   "converted": "2026-12-24",
+   "tags": [
+    "korean",
+    "bold",
+    "game",
+    "multiscript"
+   ],
+   "added": "2026-12-24",
+   "based_on": {
+    "name": "Mulmaru",
+    "author": "Mushsooni",
+    "source": "https://github.com/mushsooni/mulmaru"
+   },
+   "family": "Crestling",
+   "variant": "12",
+   "sample": "Korean",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Korean"
+   ],
+   "stroke": 2,
+   "weight": 0.222,
+   "width": 0.763,
+   "slant": -0.017,
+   "x-ratio": 0.667,
+   "preview": "previews/crestling.txt",
+   "height": 14,
+   "ascent": 12,
+   "descent": 2,
+   "cap-height": 9,
+   "x-height": 6,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 11936,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 93,
+    "German": 98,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/crestling/crestling.txt",
+   "license_file": "fonts/crestling/LICENSE.txt",
+   "bytes": 2085929,
+   "similar": [
+    "mplus-bitmap-system-10-bold",
+    "tamzen-7x13-bold",
+    "fixed-7x13b",
+    "pellet-sans-bold",
+    "wayfarer",
+    "not-jam-ui-condensed-16"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
+   "slug": "crestling-mono",
+   "name": "Crestling Mono",
+   "author": "Mushsooni",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Crestling Mono by Mushsooni, based on Mulmaru Mono, SIL Open Font License 1.1",
+   "source": "https://github.com/mushsooni/mulmaru",
+   "original_format": "TTF",
+   "reserved_font_name": true,
+   "converted": "2026-12-24",
+   "tags": [
+    "korean",
+    "bold",
+    "game",
+    "multiscript",
+    "monospace"
+   ],
+   "added": "2026-12-24",
+   "based_on": {
+    "name": "Mulmaru Mono",
+    "author": "Mushsooni",
+    "source": "https://github.com/mushsooni/mulmaru"
+   },
+   "family": "Crestling",
+   "variant": "12 Mono",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Korean"
+   ],
+   "stroke": 2,
+   "weight": 0.222,
+   "width": 0.667,
+   "slant": -0.017,
+   "x-ratio": 0.667,
+   "preview": "previews/crestling-mono.txt",
+   "height": 14,
+   "ascent": 12,
+   "descent": 2,
+   "cap-height": 9,
+   "x-height": 6,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 11936,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 93,
+    "German": 98,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/crestling-mono/crestling-mono.txt",
+   "license_file": "fonts/crestling-mono/LICENSE.txt",
+   "bytes": 2219910,
+   "similar": [
+    "wayfarer",
+    "mplus-bitmap-12-bold",
+    "bitrimus",
+    "px437-cl-stingray-8x19-bold",
+    "fixed-7x13b",
+    "tamzen-7x13-bold"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "condensed"
+  },
+  {
    "slug": "curie",
    "name": "Curie",
    "author": "Akshay Oppiliappan",
@@ -4809,6 +5138,142 @@
    "width-class": "normal"
   },
   {
+   "slug": "dewbead-12",
+   "name": "Dewbead 12",
+   "author": "Astro_2539",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Dewbead 12 by Astro_2539, based on ZLabs RoundPix 12px, SIL Open Font License 1.1",
+   "source": "https://github.com/Astro-2539/ZLabs-RoundPix-12px",
+   "original_format": "TTF",
+   "reserved_font_name": true,
+   "converted": "2026-12-24",
+   "tags": [
+    "cjk",
+    "monospace",
+    "multiscript"
+   ],
+   "added": "2026-12-24",
+   "based_on": {
+    "name": "ZLabs RoundPix 12px",
+    "author": "Astro_2539",
+    "source": "https://github.com/Astro-2539/ZLabs-RoundPix-12px"
+   },
+   "family": "Dewbead",
+   "variant": "12",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters"
+   ],
+   "stroke": 1,
+   "weight": 0.111,
+   "width": 0.667,
+   "slant": -0.025,
+   "x-ratio": 0.778,
+   "preview": "previews/dewbead-12.txt",
+   "height": 12,
+   "ascent": 11,
+   "descent": 1,
+   "cap-height": 9,
+   "x-height": 7,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 12966,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 99,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/dewbead-12/dewbead-12.txt",
+   "license_file": "fonts/dewbead-12/LICENSE.txt",
+   "bytes": 2071662,
+   "similar": [
+    "maruminya-12",
+    "limes-12",
+    "fixed-7x14",
+    "mplus-bitmap-12",
+    "galmuri-9",
+    "ark-pixel-10"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "condensed"
+  },
+  {
+   "slug": "dewbead-16",
+   "name": "Dewbead 16",
+   "author": "Astro_2539",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Dewbead 16 by Astro_2539, based on ZLabs RoundPix 16px, SIL Open Font License 1.1",
+   "source": "https://github.com/Astro-2539/ZLabs-RoundPix-16px",
+   "original_format": "TTF",
+   "reserved_font_name": true,
+   "converted": "2026-12-24",
+   "tags": [
+    "cjk",
+    "monospace",
+    "multiscript"
+   ],
+   "added": "2026-12-24",
+   "based_on": {
+    "name": "ZLabs RoundPix 16px",
+    "author": "Astro_2539",
+    "source": "https://github.com/Astro-2539/ZLabs-RoundPix-16px"
+   },
+   "family": "Dewbead",
+   "variant": "16",
+   "sample": "Chinese characters",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters",
+    "Box drawing"
+   ],
+   "stroke": 1,
+   "weight": 0.091,
+   "width": 0.727,
+   "slant": -0.01,
+   "x-ratio": 0.818,
+   "preview": "previews/dewbead-16.txt",
+   "height": 16,
+   "ascent": 14,
+   "descent": 2,
+   "cap-height": 11,
+   "x-height": 9,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 7834,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 67,
+    "German": 89,
+    "Spanish": 85,
+    "Portuguese": 78
+   },
+   "file": "fonts/dewbead-16/dewbead-16.txt",
+   "license_file": "fonts/dewbead-16/LICENSE.txt",
+   "bytes": 2143511,
+   "similar": [
+    "quanta-strike-14-mono",
+    "px437-sperrypc-8x16",
+    "limes-18",
+    "px437-ibm-model3x-alt3",
+    "galmuri-11",
+    "efont-unicode-16"
+   ],
+   "italic": false,
+   "weight-class": "light",
+   "width-class": "normal"
+  },
+  {
    "slug": "efont-unicode-12",
    "name": "Efont Unicode 12",
    "author": "The Electronic Font Open Laboratory (/efont/)",
@@ -4937,7 +5402,7 @@
     "tamzen-8x15",
     "leggie-18",
     "px437-olivettithin-9x14",
-    "clean-9x15"
+    "dewbead-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -5008,7 +5473,7 @@
     "tamzen-8x15",
     "fixed-9x18",
     "clean-9x15",
-    "uw-ttyp0-18"
+    "dewbead-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -5078,6 +5543,77 @@
    "width-class": "condensed"
   },
   {
+   "slug": "elevenfold",
+   "name": "Elevenfold",
+   "author": "Astro_2539",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Elevenfold by Astro_2539, based on ZLabs Pixel 12px, SIL Open Font License 1.1",
+   "source": "https://github.com/Astro-2539/ZLabs-Pixel-12px",
+   "original_format": "TTF",
+   "reserved_font_name": true,
+   "converted": "2026-12-24",
+   "tags": [
+    "cjk",
+    "monospace",
+    "multiscript"
+   ],
+   "added": "2026-12-24",
+   "based_on": {
+    "name": "ZLabs Pixel 12px",
+    "author": "Astro_2539",
+    "source": "https://github.com/Astro-2539/ZLabs-Pixel-12px"
+   },
+   "sample": "Chinese characters",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters",
+    "Box drawing",
+    "Braille"
+   ],
+   "stroke": 1,
+   "weight": 0.125,
+   "width": 0.75,
+   "slant": -0.01,
+   "x-ratio": 0.75,
+   "preview": "previews/elevenfold.txt",
+   "height": 12,
+   "ascent": 10,
+   "descent": 2,
+   "cap-height": 8,
+   "x-height": 6,
+   "monospace": true,
+   "lowercase": true,
+   "glyphs": 14989,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 98,
+    "German": 98,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/elevenfold/elevenfold.txt",
+   "license_file": "fonts/elevenfold/LICENSE.txt",
+   "bytes": 2368022,
+   "family": "Elevenfold",
+   "variant": "Regular",
+   "similar": [
+    "ark-pixel-12",
+    "fusion-pixel-12",
+    "jelly-pixel-12",
+    "galmuri-mono-11",
+    "shinonome-14",
+    "mplus-bitmap-sans-12"
+   ],
+   "italic": false,
+   "weight-class": "regular",
+   "width-class": "normal"
+  },
+  {
    "slug": "fairfax-bold",
    "name": "Fairfax Bold",
    "author": "Rebecca Bettencourt (Kreative Software)",
@@ -5135,10 +5671,10 @@
    "similar": [
     "kiosk-9x9-bold",
     "pixel-ae-bold",
+    "bronzeling-bold",
     "tamzen-7x13-bold",
     "retro-pixel-thick",
-    "px437-cl-stingray-8x19-bold",
-    "mplus-bitmap-10-bold"
+    "px437-cl-stingray-8x19-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -5203,9 +5739,9 @@
     "retro-pixel-cute-mono",
     "kiosk-9x9",
     "pixel-ae",
+    "bronzeling",
     "tamzen-6x12",
-    "rhinegrid",
-    "px437-olivettithin-9x16"
+    "rhinegrid"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -5335,9 +5871,9 @@
     "retro-pixel-cute-mono",
     "kiosk-9x9",
     "pixel-ae",
+    "bronzeling",
     "tamzen-6x12",
-    "rhinegrid",
-    "px437-olivettithin-9x16"
+    "rhinegrid"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -5466,9 +6002,9 @@
     "retro-pixel-cute-mono",
     "kiosk-9x9",
     "pixel-ae",
+    "bronzeling",
     "tamzen-6x12",
-    "rhinegrid",
-    "px437-olivettithin-9x16"
+    "rhinegrid"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -5531,10 +6067,10 @@
    "similar": [
     "kiosk-9x9-bold",
     "pixel-ae-bold",
+    "bronzeling-bold",
     "tamzen-7x13-bold",
     "retro-pixel-thick",
-    "px437-cl-stingray-8x19-bold",
-    "mplus-bitmap-10-bold"
+    "px437-cl-stingray-8x19-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -6122,8 +6658,8 @@
     "spleen-5x8",
     "limes-12",
     "gohufont-11",
-    "ark-pixel-12",
-    "fusion-pixel-12"
+    "elevenfold",
+    "ark-pixel-12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -6186,8 +6722,8 @@
     "px437-tsengeva-132-6x14",
     "limes-12",
     "galmuri-mono-9",
-    "gohufont-11",
-    "matrixtype-display-bold"
+    "elevenfold",
+    "gohufont-11"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -6316,10 +6852,10 @@
    "similar": [
     "mplus-bitmap-12",
     "matrixtype-display-bold",
+    "dewbead-12",
     "maruminya-12",
     "galmuri-9",
-    "quanta-strike-10",
-    "nf-pixels"
+    "quanta-strike-10"
    ],
    "italic": false,
    "weight-class": "light",
@@ -6573,8 +7109,8 @@
     "mplus-bitmap-12",
     "shinonome-14",
     "galmuri-mono-9",
-    "maruminya-12",
-    "efont-unicode-14"
+    "dewbead-12",
+    "maruminya-12"
    ],
    "italic": false,
    "weight-class": "light",
@@ -6633,12 +7169,12 @@
    "license_file": "fonts/fixed-7x13b/LICENSE.txt",
    "bytes": 109679,
    "similar": [
+    "crestling",
     "mplus-bitmap-system-10-bold",
     "tamzen-7x13-bold",
     "gohufont-11b",
     "pxplus-toshibasat-8x14",
-    "not-jam-ui-condensed-16",
-    "limes-14-bold"
+    "not-jam-ui-condensed-16"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -6764,9 +7300,9 @@
     "shinonome-14",
     "galmuri-mono-9",
     "limes-12",
+    "dewbead-12",
     "maruminya-12",
-    "px437-tsengeva-132-6x14",
-    "ark-pixel-12"
+    "px437-tsengeva-132-6x14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -6825,12 +7361,12 @@
    "license_file": "fonts/fixed-7x14b/LICENSE.txt",
    "bytes": 118381,
    "similar": [
+    "crestling",
     "tamzen-7x14-bold",
     "pxplus-toshibasat-8x14",
     "not-jam-ui-condensed-16",
     "mplus-bitmap-system-10-bold",
-    "gohufont-11b",
-    "limes-14-bold"
+    "gohufont-11b"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -6896,8 +7432,8 @@
     "unifont",
     "quanta-strike-14-mono",
     "limes-14",
-    "px437-olivettithin-8x14",
-    "galmuri-11"
+    "dewbead-16",
+    "px437-olivettithin-8x14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -7151,12 +7687,12 @@
    "license_file": "fonts/fixed-9x15b/LICENSE.txt",
    "bytes": 262306,
    "similar": [
+    "elevenfold",
     "galmuri-11-condensed",
     "ark-pixel-12",
     "fusion-pixel-12",
     "jelly-pixel-12",
-    "limes-12",
-    "gohufont-11"
+    "limes-12"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -7482,10 +8018,10 @@
    "similar": [
     "ark-pixel-12",
     "jelly-pixel-12",
+    "elevenfold",
     "proggy-tiny",
     "galmuri-mono-11",
-    "mplus-bitmap-sans-12",
-    "limes-12"
+    "mplus-bitmap-sans-12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -7742,12 +8278,12 @@
    "license_file": "fonts/galmuri-11/LICENSE.txt",
    "bytes": 4326160,
    "similar": [
+    "dewbead-16",
     "rhinegrid",
     "quanta-strike-14-mono",
     "unifont",
     "efont-unicode-16",
-    "px437-sperrypc-8x16",
-    "fixed-8x13"
+    "px437-sperrypc-8x16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -7809,8 +8345,8 @@
     "quanta-strike-18",
     "fixed-7x14b",
     "wayfarer",
-    "limes-14-bold",
-    "mplus-bitmap-sans-12-bold"
+    "crestling",
+    "limes-14-bold"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -7873,8 +8409,8 @@
     "limes-12",
     "px437-tsengeva-132-6x14",
     "eldur",
-    "px437-ibm-xga-ai-7x15",
-    "ark-pixel-12"
+    "elevenfold",
+    "px437-ibm-xga-ai-7x15"
    ],
    "italic": false,
    "weight-class": "light",
@@ -8070,7 +8606,7 @@
     "ark-pixel-10",
     "fusion-pixel-10",
     "maruminya-12",
-    "jelly-pixel-12"
+    "dewbead-12"
    ],
    "italic": false,
    "weight-class": "light",
@@ -8133,12 +8669,12 @@
    "license_file": "fonts/galmuri-mono-11/LICENSE.txt",
    "bytes": 4219968,
    "similar": [
+    "elevenfold",
     "ark-pixel-12",
     "fusion-pixel-12",
     "jelly-pixel-12",
     "mplus-bitmap-sans-12",
-    "shinonome-14",
-    "px437-tsengeva-132-6x14"
+    "shinonome-14"
    ],
    "italic": false,
    "weight-class": "light",
@@ -8629,7 +9165,7 @@
     "quanta-strike-16-mono",
     "fixed-9x15",
     "limes-14",
-    "clean-8x14"
+    "dewbead-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -8743,12 +9279,12 @@
    "license_file": "fonts/home-video/LICENSE.txt",
    "bytes": 267476,
    "similar": [
+    "dewbead-16",
     "limes-18-bold",
     "quanta-strike-20-mono",
     "px437-ibm-model3x-alt3",
     "pxplus-toshibasat-8x14",
-    "sony-fixed-8x16",
-    "fixed-9x15b"
+    "sony-fixed-8x16"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -8982,10 +9518,10 @@
    "similar": [
     "ark-pixel-12",
     "fusion-pixel-12",
+    "elevenfold",
     "proggy-tiny",
     "galmuri-mono-11",
-    "mplus-bitmap-sans-12",
-    "limes-12"
+    "mplus-bitmap-sans-12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -9588,10 +10124,10 @@
    "similar": [
     "quanta-strike-6",
     "galmuri-mono-7",
+    "crestling",
     "pxplus-toshibasat-9x14",
     "fusion-pixel-8",
-    "pixelzone",
-    "fixed-7x13b"
+    "pixelzone"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -9830,8 +10366,8 @@
     "kenney-blocks",
     "kenney-mini-square",
     "monocraft",
-    "pixel-code",
-    "retro-pixel-petty-5h"
+    "elevenfold",
+    "pixel-code"
    ],
    "italic": false,
    "weight-class": "light",
@@ -10358,9 +10894,9 @@
     "fusion-pixel-8-proportional",
     "retro-pixel-cute-mono",
     "fairfax-hax",
+    "bronzeling",
     "pixel-ae",
-    "micro-5",
-    "px437-compis"
+    "micro-5"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -10427,9 +10963,9 @@
     "retro-pixel-cute-prop",
     "fairfax-hax",
     "pixel-ae",
+    "bronzeling",
     "ark-pixel-10-proportional",
-    "fusion-pixel-10-proportional",
-    "abacus-11"
+    "fusion-pixel-10-proportional"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -10495,11 +11031,11 @@
    "bytes": 2249697,
    "similar": [
     "fairfax-bold",
+    "bronzeling-bold",
     "mplus-bitmap-sans-10-bold",
     "tamzen-7x13-bold",
     "retro-pixel-thick",
-    "pixel-ae-bold",
-    "jersey-10"
+    "pixel-ae-bold"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -11438,9 +11974,9 @@
     "galmuri-mono-9",
     "fixed-7x14",
     "px437-tsengeva-132-6x14",
+    "dewbead-12",
     "maruminya-12",
-    "gohufont-11",
-    "ark-pixel-12"
+    "gohufont-11"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -11508,9 +12044,9 @@
     "galmuri-mono-9",
     "fixed-7x14",
     "px437-tsengeva-132-6x14",
+    "dewbead-12",
     "maruminya-12",
-    "gohufont-11",
-    "ark-pixel-12"
+    "gohufont-11"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -11576,10 +12112,10 @@
    "similar": [
     "px437-olivettithin-8x14",
     "quanta-strike-14-mono",
+    "dewbead-16",
     "gohufont-14",
     "px437-ibm-model3x-alt3",
-    "fixed-9x15",
-    "leggie-18"
+    "fixed-9x15"
    ],
    "italic": false,
    "weight-class": "light",
@@ -11649,7 +12185,7 @@
     "px437-phoenixvga-8x14",
     "fixed-8x13b",
     "sergamon",
-    "maruminya-12"
+    "dewbead-12"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -11857,7 +12393,7 @@
     "px437-olivettithin-8x14",
     "px437-ibm-model3x-alt3",
     "leggie-18",
-    "uw-ttyp0-18"
+    "dewbead-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -12343,8 +12879,8 @@
     "px437-ibm-model3x-alt3",
     "quanta-strike-20-mono",
     "leggie-24",
-    "gohufont-14",
-    "px437-olivettithin-8x14"
+    "dewbead-16",
+    "gohufont-14"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12679,8 +13215,8 @@
     "px437-olivettithin-9x14",
     "ark-pixel-10-proportional",
     "fusion-pixel-10-proportional",
-    "retro-pixel-cute-prop",
-    "mplus-bitmap-system-10"
+    "bronzeling",
+    "retro-pixel-cute-prop"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -12736,12 +13272,12 @@
    "license_file": "fonts/maruminya-12/LICENSE.txt",
    "bytes": 1185036,
    "similar": [
+    "dewbead-12",
     "limes-12",
     "fixed-7x14",
     "mplus-bitmap-12",
     "galmuri-9",
-    "ark-pixel-10",
-    "fusion-pixel-10"
+    "ark-pixel-10"
    ],
    "italic": false,
    "weight-class": "light",
@@ -13459,9 +13995,9 @@
     "fixed-7x13",
     "mplus-bitmap-12",
     "galmuri-9",
+    "dewbead-12",
     "maruminya-12",
-    "ark-pixel-10",
-    "fusion-pixel-10"
+    "ark-pixel-10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -14382,12 +14918,12 @@
    "license_file": "fonts/mplus-bitmap-12-bold/LICENSE.txt",
    "bytes": 18399,
    "similar": [
+    "crestling-mono",
     "wayfarer",
     "gohufont-11b",
     "fixed-7x13b",
     "px437-cl-stingray-8x19-bold",
-    "curie-bold",
-    "not-jam-ui-condensed-16"
+    "curie-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -14554,10 +15090,10 @@
    "similar": [
     "pellet-sans-bold",
     "tamzen-7x13-bold",
+    "crestling",
     "kiosk-9x9-bold",
     "wayfarer",
-    "not-jam-ui-condensed-16",
-    "fixed-7x13b"
+    "not-jam-ui-condensed-16"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -14780,10 +15316,10 @@
    "similar": [
     "tamzen-7x13-bold",
     "pellet-sans-bold",
+    "crestling",
     "fixed-7x13b",
     "not-jam-ui-condensed-16",
-    "pixel-operator-mono-16-bold",
-    "wayfarer"
+    "pixel-operator-mono-16-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -16653,10 +17189,10 @@
    "similar": [
     "mplus-bitmap-system-10-bold",
     "tamzen-7x13-bold",
+    "crestling",
     "not-jam-ui-condensed-16",
     "fixed-7x13b",
-    "pixel-operator-mono-16-bold",
-    "kiosk-9x9-bold"
+    "pixel-operator-mono-16-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -18352,8 +18888,8 @@
     "fusion-pixel-12",
     "jelly-pixel-12",
     "mplus-bitmap-sans-12",
-    "shinonome-12",
-    "gohufont-11"
+    "elevenfold",
+    "shinonome-12"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -20423,7 +20959,7 @@
     "not-jam-ui-condensed-16",
     "wayfarer",
     "mplus-bitmap-10-bold",
-    "tamzen-7x14-bold"
+    "crestling-mono"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -24793,7 +25329,7 @@
     "tamzen-8x15",
     "efont-unicode-16",
     "unifont",
-    "limes-18"
+    "dewbead-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -26735,12 +27271,12 @@
    "bytes": 38200,
    "collection": "Ultimate Oldschool PC Font Pack",
    "similar": [
+    "dewbead-16",
     "quanta-strike-14-mono",
     "limes-14",
     "shinonome-16",
     "px437-olivettithin-8x14",
-    "px437-ibm-model3x-alt3",
-    "px437-apricotxenc"
+    "px437-ibm-model3x-alt3"
    ],
    "italic": false,
    "weight-class": "light",
@@ -28509,8 +29045,8 @@
     "px437-ibm-xga-ai-7x15",
     "galmuri-11-condensed",
     "fixed-7x14",
-    "tamzen-6x12",
-    "ark-pixel-12"
+    "elevenfold",
+    "tamzen-6x12"
    ],
    "italic": false,
    "weight-class": "light",
@@ -30911,7 +31447,7 @@
     "px437-phoenixvga-8x14",
     "mplus-bitmap-sans-12-bold",
     "px437-trident-8x11",
-    "proggy-tiny"
+    "elevenfold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -32014,9 +32550,9 @@
     "px437-dos-v-re-prc19",
     "limes-18",
     "px437-olivettithin-9x14",
+    "dewbead-16",
     "uw-ttyp0-18",
-    "leggie-18",
-    "fixed-8x13"
+    "leggie-18"
    ],
    "italic": false,
    "weight-class": "light",
@@ -32069,12 +32605,12 @@
    "license_file": "fonts/quanta-strike-14-mono/LICENSE.txt",
    "bytes": 59312,
    "similar": [
+    "dewbead-16",
     "limes-18",
     "leggie-18",
     "px437-sperrypc-8x16",
     "px437-olivettithin-8x14",
-    "tamzen-8x15",
-    "fixed-8x13"
+    "tamzen-8x15"
    ],
    "italic": false,
    "weight-class": "light",
@@ -32131,7 +32667,7 @@
     "gohufont-14",
     "fixed-9x15",
     "px437-sperrypc-8x16",
-    "ayu-18-gothic"
+    "dewbead-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -32246,7 +32782,7 @@
     "sergamon",
     "px437-phoenixvga-9x14",
     "galmuri-11-bold",
-    "nf-pixels"
+    "crestling"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -32361,7 +32897,7 @@
     "pxplus-rainbow100-re-80",
     "sergamon",
     "spleen-8x16",
-    "uw-ttyp0-16-bold"
+    "dewbead-16"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -32419,7 +32955,7 @@
     "leggie-24",
     "px437-ibm-model3x-alt3",
     "gohufont-14",
-    "pxplus-cordata-ppc-21"
+    "dewbead-16"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -32704,10 +33240,10 @@
    "similar": [
     "wayfarer",
     "curie-bold",
+    "crestling-mono",
     "mplus-bitmap-sans-10-bold",
     "pellet-sans-bold",
-    "tamzen-7x14-bold",
-    "px437-cl-stingray-8x19-bold"
+    "tamzen-7x14-bold"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -32822,9 +33358,9 @@
     "fairfax-hax",
     "kiosk-9x9",
     "pixel-ae",
+    "bronzeling",
     "tamzen-6x12",
-    "mplus-bitmap-10",
-    "px437-olivettithin-9x16"
+    "mplus-bitmap-10"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -32879,9 +33415,9 @@
     "fairfax-hax",
     "kiosk-9x9",
     "pixel-ae",
+    "bronzeling",
     "px437-olivettithin-9x16",
-    "ark-pixel-10-proportional",
-    "fusion-pixel-10-proportional"
+    "ark-pixel-10-proportional"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -33446,6 +33982,76 @@
    "width-class": "condensed"
   },
   {
+   "slug": "sevenmote",
+   "name": "Sevenmote",
+   "author": "Warren2060",
+   "license": "OFL-1.1",
+   "commercial": true,
+   "attribution": "Sevenmote by Warren2060, based on ChillBitmap 7px, SIL Open Font License 1.1",
+   "source": "https://github.com/Warren2060/ChillBitmap",
+   "original_format": "TTF",
+   "reserved_font_name": true,
+   "converted": "2026-12-24",
+   "tags": [
+    "cjk",
+    "small",
+    "multiscript"
+   ],
+   "added": "2026-12-24",
+   "based_on": {
+    "name": "ChillBitmap 7px",
+    "author": "Warren2060",
+    "source": "https://github.com/Warren2060/ChillBitmap"
+   },
+   "sample": "Chinese characters",
+   "scripts": [
+    "Latin",
+    "Latin Extended",
+    "Greek",
+    "Cyrillic",
+    "Japanese kana",
+    "Chinese characters",
+    "Box drawing"
+   ],
+   "stroke": 1,
+   "weight": 0.2,
+   "width": 0.862,
+   "slant": 0,
+   "x-ratio": 0.8,
+   "preview": "previews/sevenmote.txt",
+   "height": 8,
+   "ascent": 6,
+   "descent": 2,
+   "cap-height": 5,
+   "x-height": 4,
+   "monospace": false,
+   "lowercase": true,
+   "glyphs": 13495,
+   "coverage": {
+    "Basic Latin": 100,
+    "French": 100,
+    "German": 100,
+    "Spanish": 100,
+    "Portuguese": 100
+   },
+   "file": "fonts/sevenmote/sevenmote.txt",
+   "license_file": "fonts/sevenmote/LICENSE.txt",
+   "bytes": 1033564,
+   "family": "Sevenmote",
+   "variant": "Regular",
+   "similar": [
+    "vaticanus",
+    "tamzen-6x12",
+    "clean-6x12",
+    "retro-pixel-arcade",
+    "fusion-pixel-8-proportional",
+    "uw-ttyp0-16-bold"
+   ],
+   "italic": false,
+   "weight-class": "bold",
+   "width-class": "normal"
+  },
+  {
    "slug": "shinonome-12",
    "name": "Shinonome 12",
    "author": "The Electronic Font Open Laboratory (/efont/)",
@@ -33495,12 +34101,12 @@
    "license_file": "fonts/shinonome-12/LICENSE.txt",
    "bytes": 1135106,
    "similar": [
+    "elevenfold",
     "ark-pixel-12",
     "fusion-pixel-12",
     "jelly-pixel-12",
     "proggy-tiny",
-    "galmuri-mono-11",
-    "px437-tsengeva-132-6x14"
+    "galmuri-mono-11"
    ],
    "italic": false,
    "weight-class": "light",
@@ -33619,11 +34225,11 @@
    "bytes": 1512981,
    "similar": [
     "fixed-7x14",
+    "elevenfold",
     "galmuri-mono-11",
     "ark-pixel-12",
     "fusion-pixel-12",
-    "jelly-pixel-12",
-    "mplus-bitmap-12"
+    "jelly-pixel-12"
    ],
    "italic": false,
    "weight-class": "light",
@@ -33746,7 +34352,7 @@
     "ayu-20-gothic",
     "kappa-20",
     "px437-apricotxenc",
-    "quanta-strike-16"
+    "dewbead-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -33807,8 +34413,8 @@
     "pxplus-rainbow100-re-132",
     "kappa-20-bold",
     "sony-fixed-8x16",
-    "mplus-bitmap-sans-12-bold",
-    "px437-dos-v-re-jpn24"
+    "elevenfold",
+    "mplus-bitmap-sans-12-bold"
    ],
    "italic": false,
    "weight-class": "regular",
@@ -33864,12 +34470,12 @@
    "license_file": "fonts/shinonome-maru-12/LICENSE.txt",
    "bytes": 1135116,
    "similar": [
+    "elevenfold",
     "ark-pixel-12",
     "fusion-pixel-12",
     "jelly-pixel-12",
     "proggy-tiny",
-    "galmuri-mono-11",
-    "px437-tsengeva-132-6x14"
+    "galmuri-mono-11"
    ],
    "italic": false,
    "weight-class": "light",
@@ -33925,12 +34531,12 @@
    "license_file": "fonts/shinonome-mincho-12/LICENSE.txt",
    "bytes": 1135120,
    "similar": [
+    "elevenfold",
     "ark-pixel-12",
     "fusion-pixel-12",
     "jelly-pixel-12",
     "proggy-tiny",
-    "galmuri-mono-11",
-    "px437-tsengeva-132-6x14"
+    "galmuri-mono-11"
    ],
    "italic": false,
    "weight-class": "light",
@@ -33987,11 +34593,11 @@
    "bytes": 1512995,
    "similar": [
     "fixed-7x14",
+    "elevenfold",
     "galmuri-mono-11",
     "ark-pixel-12",
     "fusion-pixel-12",
-    "jelly-pixel-12",
-    "mplus-bitmap-12"
+    "jelly-pixel-12"
    ],
    "italic": false,
    "weight-class": "light",
@@ -34992,10 +35598,10 @@
    "similar": [
     "pellet-sans-bold",
     "mplus-bitmap-system-10-bold",
+    "crestling",
     "not-jam-ui-condensed-16",
     "fixed-7x13b",
-    "pixel-operator-mono-16-bold",
-    "anakron"
+    "pixel-operator-mono-16-bold"
    ],
    "italic": false,
    "weight-class": "heavy",
@@ -35222,10 +35828,10 @@
    "similar": [
     "mplus-bitmap-system-10-bold",
     "pellet-sans-bold",
+    "crestling",
     "fixed-7x13b",
     "pixel-operator-mono-16-bold",
-    "kiosk-9x9-bold",
-    "fairfax-bold"
+    "kiosk-9x9-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -35337,10 +35943,10 @@
    "similar": [
     "mplus-bitmap-system-10-bold",
     "pellet-sans-bold",
+    "crestling",
     "not-jam-ui-condensed-16",
     "fixed-7x14b",
-    "pixel-operator-mono-16-bold",
-    "retro-pixel-thick"
+    "pixel-operator-mono-16-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -35943,7 +36549,7 @@
     "tamzen-8x15",
     "fixed-9x18",
     "clean-9x15",
-    "uw-ttyp0-18"
+    "dewbead-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -36015,7 +36621,7 @@
     "tamzen-8x15",
     "fixed-9x18",
     "clean-9x15",
-    "uw-ttyp0-18"
+    "dewbead-16"
    ],
    "italic": false,
    "weight-class": "light",
@@ -37396,12 +38002,12 @@
    "license_file": "fonts/vaticanus/LICENSE.txt",
    "bytes": 6118,
    "similar": [
+    "sevenmote",
     "misaki-gothic",
     "px437-epsonmga-mono",
     "retro-pixel-arcade",
     "px437-ati-9x16",
-    "uw-ttyp0-16-bold",
-    "limes-16-bold"
+    "uw-ttyp0-16-bold"
    ],
    "italic": false,
    "weight-class": "bold",
@@ -37579,12 +38185,12 @@
    "license_file": "fonts/wayfarer/LICENSE.txt",
    "bytes": 107392,
    "similar": [
+    "crestling-mono",
     "mplus-bitmap-12-bold",
     "px437-cl-stingray-8x19-bold",
     "curie-bold",
     "fixed-7x14b",
-    "galmuri-11-bold",
-    "tamzen-7x13-bold"
+    "galmuri-11-bold"
    ],
    "italic": false,
    "weight-class": "bold",

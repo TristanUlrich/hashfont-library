@@ -1,0 +1,26 @@
+{
+  "name": "Crestling",
+  "author": "Mushsooni",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Crestling by Mushsooni, based on Mulmaru, SIL Open Font License 1.1",
+  "source": "https://github.com/mushsooni/mulmaru",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-24",
+  "tags": [
+    "korean",
+    "bold",
+    "game",
+    "multiscript"
+  ],
+  "added": "2026-12-24",
+  "based_on": {
+    "name": "Mulmaru",
+    "author": "Mushsooni",
+    "source": "https://github.com/mushsooni/mulmaru"
+  },
+  "family": "Crestling",
+  "variant": "12",
+  "sample": "Korean"
+}

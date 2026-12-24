@@ -11,7 +11,7 @@ the fonts of old PCs, and fonts for Japanese, Chinese, Korean, Arabic and other 
 **[Try them with your own text](https://tristanulrich.github.io/hashfont/app/#library)** · [One page per family](https://tristanulrich.github.io/hashfont-library/) · [Every download](https://github.com/TristanUlrich/hashfont-library/releases/tag/fonts) · [Catalogue](#catalogue) · [Add your font](#add-your-font)
 
 <!-- stats -->
-**622 fonts in 240 families, 1,494,049 glyphs**, from 4 to 64 pixels tall.
+**631 fonts in 245 families, 1,568,729 glyphs**, from 4 to 64 pixels tall.
 
 <details>
 <summary><b>Licenses, by number of fonts</b></summary>
@@ -19,7 +19,7 @@ the fonts of old PCs, and fonts for Japanese, Chinese, Korean, Arabic and other 
 | License | Fonts |
 |---|---|
 | CC-BY-SA-4.0 | 221 |
-| OFL-1.1 | 129 |
+| OFL-1.1 | 138 |
 | CC0-1.0 | 79 |
 | Public domain | 40 |
 | HPND | 36 |
@@ -39,7 +39,7 @@ the fonts of old PCs, and fonts for Japanese, Chinese, Korean, Arabic and other 
 
 </details>
 
-Writing systems, in families: Latin 240, Cyrillic 80, Greek 78, Latin Extended 72, Box drawing 41, Japanese kana 36, Hebrew 36, Chinese characters 30, Braille 25, Korean 14, Armenian 14, Arabic 13, Georgian 11, Thai 9, Devanagari 6.
+Writing systems, in families: Latin 245, Cyrillic 84, Greek 82, Latin Extended 74, Box drawing 44, Japanese kana 40, Hebrew 36, Chinese characters 33, Braille 26, Korean 15, Arabic 14, Armenian 14, Georgian 11, Thai 9, Devanagari 6.
 <!-- /stats -->
 
 ## Get a font
@@ -105,7 +105,7 @@ None yet. Draw one in hashfont and [submit it](#add-your-font): it will be liste
 <!-- catalogue -->
 Click a specimen to open the font's page in hashfont.
 
-[Terminal and code](#terminal-and-code-33-families) · [Game, display and interface](#game-display-and-interface-57-families) · [Blackletter](#blackletter-3-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-40-families) · [Many writing systems](#many-writing-systems-4-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
+[Terminal and code](#terminal-and-code-33-families) · [Game, display and interface](#game-display-and-interface-58-families) · [Blackletter](#blackletter-3-families) · [Japanese, Chinese and Korean](#japanese-chinese-and-korean-44-families) · [Many writing systems](#many-writing-systems-4-families) · [Old IBM and compatible PCs](#old-ibm-and-compatible-pcs-103-families)
 
 ### Terminal and code (33 families)
 
@@ -340,7 +340,7 @@ Brian Swetland and Robey Pointer · MIT · 6 px · 201 glyphs<br>
 Peter Hull · OFL-1.1 · 32 px · 564 glyphs<br>
 [VT323](fonts/vt323/)
 
-### Game, display and interface (57 families)
+### Game, display and interface (58 families)
 
 #### Arabixel
 
@@ -369,6 +369,13 @@ GGBotNet · CC0-1.0 · 16 px · 828 glyphs · Greek, Cyrillic<br>
 
 Not Jam · CC0-1.0 · 16 px · 125 glyphs<br>
 [Bore Blasters 16](fonts/bore-blasters-16/)
+
+#### Bronzeling
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/bronzeling"><img src="specimens/bronzeling.png" alt="Bronzeling, specimen" width="665"></a>
+
+Mohamad Darvishi · OFL-1.1 · 3 styles, 20 px · 508 glyphs · Arabic · based on Rooyin<br>
+[Regular](fonts/bronzeling/) · [Dots](fonts/bronzeling-dots/) · [Bold](fonts/bronzeling-bold/)
 
 #### Bytesized
 
@@ -764,7 +771,7 @@ Sarah Cadigan-Fried · OFL-1.1 · 17 px · 329 glyphs<br>
 Not Jam · CC0-1.0 · 13 px · 120 glyphs<br>
 [Not Jam Blackletter 13](fonts/not-jam-blackletter-13/)
 
-### Japanese, Chinese and Korean (40 families)
+### Japanese, Chinese and Korean (44 families)
 
 #### Abacus 11
 
@@ -843,12 +850,33 @@ Mark Leisher, Computing Research Lab, NMSU · MIT · 4 styles, 15 to 29 px · 8,
 the-moonwitch · MIT · 13 px · 4,048 glyphs · Greek, Cyrillic, Japanese kana, Box drawing, Braille<br>
 [Cozette](fonts/cozette/)
 
+#### Crestling
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/crestling"><img src="specimens/crestling.png" alt="Crestling, specimen" width="627"></a>
+
+Mushsooni · OFL-1.1 · 2 styles, 14 px · 11,936 glyphs · Greek, Cyrillic, Japanese kana, Korean · based on Mulmaru<br>
+[12](fonts/crestling/) · [12 Mono](fonts/crestling-mono/)
+
+#### Dewbead
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/dewbead-12"><img src="specimens/dewbead.png" alt="Dewbead, specimen" width="607"></a>
+
+Astro_2539 · OFL-1.1 · 2 styles, 12 to 16 px · 12,966 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing · based on ZLabs RoundPix 12px<br>
+[12](fonts/dewbead-12/) · [16](fonts/dewbead-16/)
+
 #### Efont Unicode
 
 <a href="https://tristanulrich.github.io/hashfont/app/#font/efont-unicode-12"><img src="specimens/efont-unicode.png" alt="Efont Unicode, specimen" width="792"></a>
 
 The Electronic Font Open Laboratory (/efont/) · BSD-3-Clause · 3 styles, 12 to 16 px · 24,578 glyphs · Greek, Cyrillic, Hebrew, Japanese kana, Chinese characters, Korean, Box drawing, Braille, Armenian, Georgian, Thai, Devanagari, Arabic<br>
 [12 px](fonts/efont-unicode-12/) · [14 px](fonts/efont-unicode-14/) · [16 px](fonts/efont-unicode-16/)
+
+#### Elevenfold
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/elevenfold"><img src="specimens/elevenfold.png" alt="Elevenfold, specimen" width="718"></a>
+
+Astro_2539 · OFL-1.1 · 12 px · 14,989 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing, Braille · based on ZLabs Pixel 12px<br>
+[Elevenfold](fonts/elevenfold/)
 
 #### Fairfax
 
@@ -1003,6 +1031,13 @@ Douglas Vautour · CC-BY-4.0 · 28 px · 20,439 glyphs · Greek, Cyrillic, Hebre
 
 Douglas Vautour · CC-BY-4.0 · 29 px · 25,482 glyphs · Greek, Cyrillic, Hebrew, Armenian, Devanagari, Georgian, Arabic, Thai, Japanese kana, Chinese characters, Korean, Box drawing, Braille<br>
 [Seven Fifteen](fonts/seven-fifteen/)
+
+#### Sevenmote
+
+<a href="https://tristanulrich.github.io/hashfont/app/#font/sevenmote"><img src="specimens/sevenmote.png" alt="Sevenmote, specimen" width="664"></a>
+
+Warren2060 · OFL-1.1 · 8 px · 13,495 glyphs · Greek, Cyrillic, Japanese kana, Chinese characters, Box drawing · based on ChillBitmap 7px<br>
+[Sevenmote](fonts/sevenmote/)
 
 #### Shinonome
 
@@ -1885,6 +1920,7 @@ To every author whose work is here:
 - **ACh-K**: Abacus 11, Tessera 11
 - **Akshay Oppiliappan**: Curie, Scientifica
 - **ArabianDev**: Arabixel
+- **Astro_2539**: Dewbead, Elevenfold
 - **balt-dev**: Bytesized
 - **Benjamin Pang**: Eldur
 - **Brian Swetland and Robey Pointer**: Tom Thumb
@@ -1919,8 +1955,10 @@ To every author whose work is here:
 - **Lee Minseo**: Galmuri
 - **Mark Leisher, Computing Research Lab, NMSU**: ClearlyU
 - **Markus Kuhn and contributors**: Fixed
+- **Mohamad Darvishi**: Bronzeling
 - **Mohammad Darvishi**: Sorena, Unixel
 - **molarmanful**: ANAKRON, Kirsch
+- **Mushsooni**: Crestling
 - **Not Jam**: 23 families
 - **Num Kadoma**: k12x8, k6x8, k8x12, Misaki
 - **Peter Hull**: VT323
@@ -1947,6 +1985,7 @@ To every author whose work is here:
 - **VileR**: 103 families
 - **Vinícius Menézio**: Monogram
 - **viznut**: Unscii
+- **Warren2060**: Sevenmote
 - **Wiktor Kerr**: Leggie
 - **X Consortium contributors**: Micro Misc
 - **yzdnn and Keitarou Hiraki**: ChangBanDianSong 16

@@ -108,7 +108,7 @@ def segments(name):
             cur = debut
     return segs
 
-def rangs_de(name, W):
+def rangs_de(name, W, c0=0):
     """Each pixel centre is inside when the outline winds around it (nonzero rule), found row by
     row from where the horizontal line through the centres crosses the outline."""
     segs = segments(name)
@@ -121,7 +121,7 @@ def rangs_de(name, W):
                 cross.append((x0 + (y - y0) * (x1 - x0) / (y1 - y0), 1 if y1 > y0 else -1))
         cross.sort()
         row, w, i = [], 0, 0
-        for c in range(W):
+        for c in range(c0, c0 + W):
             x = phase + (c + 0.5) * unit
             while i < len(cross) and cross[i][0] <= x: w += cross[i][1]; i += 1
             row.append('#' if w != 0 else '.')
@@ -141,7 +141,16 @@ for cp in sorted(cmap):
     adv = f['hmtx'][name][0]
     W = max(1, round(adv / unit))
     if W > 64: continue  # pas un caractère de police pixel
-    rangs = rangs_de(name, W)
+    # a letter whose ink leaves its box (î in a narrow font) gets a wider box, or its accent would be
+    # cut. Combining marks and Arabic letters keep theirs: they are meant to overlap their neighbour.
+    c0, pts = 0, points(name)
+    if pts and unicodedata.category(chr(cp)) != 'Mn' and unicodedata.bidirectional(chr(cp)) != 'AL':
+        c0 = min(0, math.floor((min(x for x, _ in pts) - phase) / unit + 0.02))
+        c1 = max(W, math.ceil((max(x for x, _ in pts) - phase) / unit - 0.02))
+        # beyond half its width again, it is an overlay sign, not an accent
+        if c1 - c0 <= max(W + 2, W * 1.5): W = c1 - c0
+        else: c0 = 0
+    rangs = rangs_de(name, W, c0)
     glyphes.append((nom(cp), rangs))
 
 def trouve(n):

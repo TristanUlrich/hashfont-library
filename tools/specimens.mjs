@@ -16,8 +16,9 @@ const carreau = lire(await readFile(join(racine, 'fonts/carreau/carreau.txt'), '
 
 const MAX = 1840, MARGE = 52, ECART = 34;
 const FOND = [251, 251, 249], ENCRE = [23, 24, 28], GRIS = [150, 152, 160];
+// Arabic twice: with its letters joined first, for the fonts that draw the joined forms
 const ECRITURES = [['Japanese kana', 'いろはにほへと ちりぬるを'], ['Chinese characters', '我能吞下玻璃而不伤身体'], ['Korean', '다람쥐 헌 쳇바퀴에 타고파'],
-  ['Cyrillic', 'Съешь же ещё этих мягких булок'], ['Greek', 'Ξεσκεπάζω την ψυχοφθόρα'], ['Hebrew', 'דג סקרן שט בים מאוכזב'], ['Arabic', 'نص حكيم له سر قاطع'],
+  ['Cyrillic', 'Съешь же ещё этих мягких булок'], ['Greek', 'Ξεσκεπάζω την ψυχοφθόρα'], ['Hebrew', 'דג סקרן שט בים מאוכזב'], ['Arabic', '\uFEE7\uFEBA \uFEA3\uFEDC\uFEF4\uFEE2 \uFEDF\uFEEA \uFEB3\uFEAE \uFED7\uFE8E\uFEC3\uFECA'], ['Arabic', 'نص حكيم له سر قاطع'],
   ['Thai', 'เป็นมนุษย์สุดประเสริฐ'], ['Devanagari', 'ऋषियों को सताने वाले'], ['Georgian', 'გამარჯობა მსოფლიო'], ['Armenian', 'Բարեւ աշխարհ']];
 const a = (p, c) => p.glyphes.has(c) || p.composes.has(c);
 const manque = (p, t) => { const L = [...t].filter((c) => c.trim()); return L.filter((c) => !a(p, c)).length / Math.max(1, L.length); };
@@ -25,7 +26,7 @@ function capDe(p) { for (const c of 'HIE0') if (a(p, c)) { const r = grille(p, c
 // a block of text: the integer scale that brings the capitals closest to `cap` image pixels, wrapped to the width
 function bloc(p, texte, cap, couleur, maxLignes) {
   const t = Math.max(1, Math.round(cap / capDe(p)));
-  const rtl = /[֐-ࣿ]/.test(texte);
+  const rtl = /[\u0590-\u08FF\uFE70-\uFEFC]/.test(texte);
   const lmax = Math.floor((MAX - 2 * MARGE) / t);
   // a word longer than the width (the digits, in a wide font) is not wrapped: cut it to fit rather than run off the image
   const tenir = (l) => { let c = [...l]; while (c.length > 1 && poser(p, c.join('')).largeur > lmax) c.pop(); return c.join('').trimEnd(); };
@@ -43,7 +44,7 @@ for (const [nom, vs] of familles) {
   const cov = (x) => (x.coverage || {})['Basic Latin'] || 0;
   const style = (x) => (x.italic || /Italic|Oblique/.test(x.variant || '') ? 2 : 0) + (/Bold/.test(x.variant || '') ? 1 : 0);
   const f = [...vs].sort((x, y) => cov(y) - cov(x) || style(x) - style(y) || (Math.abs(x.height - 14) - Math.abs(y.height - 14)))[0];
-  const pAp = lire(await readFile(join(racine, f.preview || f.file), 'utf8'));
+  const pAp = lire(await readFile(join(racine, (!(f.scripts || []).includes('Arabic') && f.preview) || f.file), 'utf8'));
   const latin = manque(pAp, 'Sphinx of black quartz') < 0.3;
   const blocs = [];
   blocs.push(manque(pAp, nom) === 0 ? bloc(pAp, nom, 100, ENCRE, 1) : bloc(carreau, nom, 64, ENCRE, 1));

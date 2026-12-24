@@ -1,0 +1,25 @@
+{
+  "name": "Dewbead 16",
+  "author": "Astro_2539",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Dewbead 16 by Astro_2539, based on ZLabs RoundPix 16px, SIL Open Font License 1.1",
+  "source": "https://github.com/Astro-2539/ZLabs-RoundPix-16px",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-24",
+  "tags": [
+    "cjk",
+    "monospace",
+    "multiscript"
+  ],
+  "added": "2026-12-24",
+  "based_on": {
+    "name": "ZLabs RoundPix 16px",
+    "author": "Astro_2539",
+    "source": "https://github.com/Astro-2539/ZLabs-RoundPix-16px"
+  },
+  "family": "Dewbead",
+  "variant": "16",
+  "sample": "Chinese characters"
+}

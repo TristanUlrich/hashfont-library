@@ -1,0 +1,23 @@
+{
+  "name": "Elevenfold",
+  "author": "Astro_2539",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Elevenfold by Astro_2539, based on ZLabs Pixel 12px, SIL Open Font License 1.1",
+  "source": "https://github.com/Astro-2539/ZLabs-Pixel-12px",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-24",
+  "tags": [
+    "cjk",
+    "monospace",
+    "multiscript"
+  ],
+  "added": "2026-12-24",
+  "based_on": {
+    "name": "ZLabs Pixel 12px",
+    "author": "Astro_2539",
+    "source": "https://github.com/Astro-2539/ZLabs-Pixel-12px"
+  },
+  "sample": "Chinese characters"
+}

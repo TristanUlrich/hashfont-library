@@ -1,0 +1,23 @@
+{
+  "name": "Sevenmote",
+  "author": "Warren2060",
+  "license": "OFL-1.1",
+  "commercial": true,
+  "attribution": "Sevenmote by Warren2060, based on ChillBitmap 7px, SIL Open Font License 1.1",
+  "source": "https://github.com/Warren2060/ChillBitmap",
+  "original_format": "TTF",
+  "reserved_font_name": true,
+  "converted": "2026-12-24",
+  "tags": [
+    "cjk",
+    "small",
+    "multiscript"
+  ],
+  "added": "2026-12-24",
+  "based_on": {
+    "name": "ChillBitmap 7px",
+    "author": "Warren2060",
+    "source": "https://github.com/Warren2060/ChillBitmap"
+  },
+  "sample": "Chinese characters"
+}
