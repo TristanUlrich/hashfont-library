@@ -267,7 +267,7 @@ ${proches.length ? `<section class="bloc"><h2>Fonts that look like ${E(nom)}</h2
     isPartOf: { '@id': `${SITE}#library` } };
   await mkdir(join(racine, 'f', sl), { recursive: true });
   await writeFile(join(racine, 'f', sl, 'index.html'), page({ titre: `${nom} · free pixel font${F.scripts.includes('Korean') ? ' (Korean)' : F.scripts.includes('Japanese kana') ? ' (Japanese)' : F.scripts.includes('Chinese characters') ? ' (Chinese)' : ''} · hashfont library`,
-    description: desc, chemin: `f/${sl}/`, image: `${SITE}specimens/${sl}.png`, corps, head: head + `<link rel="alternate" type="text/markdown" href="index.md">`, jsonld: [oeuvre, fil([['Library', ''], ...(cats[0] ? [[cats[0].court, `c/${cats[0].slug}/`]] : []), [nom, `f/${sl}/`]])] }));
+    description: desc, chemin: `f/${sl}/`, image: `${SITE}social/${sl}.png`, corps, head: head + `<link rel="alternate" type="text/markdown" href="index.md">`, jsonld: [oeuvre, fil([['Library', ''], ...(cats[0] ? [[cats[0].court, `c/${cats[0].slug}/`]] : []), [nom, `f/${sl}/`]])] }));
   // the same page in Markdown, for coding agents (they read Markdown far more than HTML: veille 22)
   await writeFile(join(racine, 'f', sl, 'index.md'), `# ${nom}
 
@@ -319,7 +319,7 @@ for (const c of CATS) {
 <h2>Other lists</h2><ul class="cats">${CATS.filter((x) => x !== c).map((x) => `<li><a href="../${x.slug}/">${E(x.court)}</a></li>`).join('')}</ul>`;
   await mkdir(join(racine, 'c', c.slug), { recursive: true });
   await writeFile(join(racine, 'c', c.slug, 'index.html'), page({ titre: `${c.titre} · hashfont library`, description: `${c.titre}: ${c.fams.length} families, ${nf} fonts, free for commercial use. ${c.intro}`.slice(0, 300),
-    chemin: `c/${c.slug}/`, image: `${SITE}specimens/${c.fams[0].sl}.png`, corps,
+    chemin: `c/${c.slug}/`, image: `${SITE}social/${c.fams[0].sl}.png`, corps,
     jsonld: [{ '@type': 'CollectionPage', name: c.titre, url: `${SITE}c/${c.slug}/`, isPartOf: { '@id': `${SITE}#library` }, mainEntity: { '@type': 'ItemList', numberOfItems: c.fams.length, itemListElement: c.fams.map((F, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}f/${F.sl}/`, name: F.nom })) } },
       fil([['Library', ''], [c.court, `c/${c.slug}/`]])] }));
 }

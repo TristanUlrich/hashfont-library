@@ -7,7 +7,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { deflateSync } from 'node:zlib';
+import { png } from './png.mjs';
 const racine = resolve(new URL('..', import.meta.url).pathname);
 const outil = resolve(process.argv[2] || join(racine, '..', 'hashfont'));
 const { lire, hauteur, poser, couper, grille } = await import(pathToFileURL(join(outil, 'core/format.js')).href);
@@ -19,15 +19,6 @@ const FOND = [251, 251, 249], ENCRE = [23, 24, 28], GRIS = [150, 152, 160];
 const ECRITURES = [['Japanese kana', 'いろはにほへと ちりぬるを'], ['Chinese characters', '我能吞下玻璃而不伤身体'], ['Korean', '다람쥐 헌 쳇바퀴에 타고파'],
   ['Cyrillic', 'Съешь же ещё этих мягких булок'], ['Greek', 'Ξεσκεπάζω την ψυχοφθόρα'], ['Hebrew', 'דג סקרן שט בים מאוכזב'], ['Arabic', 'نص حكيم له سر قاطع'],
   ['Thai', 'เป็นมนุษย์สุดประเสริฐ'], ['Devanagari', 'ऋषियों को सताने वाले'], ['Georgian', 'გამარჯობა მსოფლიო'], ['Armenian', 'Բարեւ աշխարհ']];
-const crcT = new Int32Array(256).map((_, n) => { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; return c; });
-const crc = (b) => { let c = -1; for (const x of b) c = crcT[(c ^ x) & 255] ^ (c >>> 8); return (c ^ -1) >>> 0; };
-function png(w, h, rgb) {
-  const brut = Buffer.alloc((w * 3 + 1) * h);
-  for (let y = 0; y < h; y++) { brut[y * (w * 3 + 1)] = 0; rgb.copy(brut, y * (w * 3 + 1) + 1, y * w * 3, (y + 1) * w * 3); }
-  const bloc = (type, data) => { const t = Buffer.concat([Buffer.from(type), data]); const l = Buffer.alloc(4); l.writeUInt32BE(data.length); const c = Buffer.alloc(4); c.writeUInt32BE(crc(t)); return Buffer.concat([l, t, c]); };
-  const ihdr = Buffer.alloc(13); ihdr.writeUInt32BE(w, 0); ihdr.writeUInt32BE(h, 4); ihdr[8] = 8; ihdr[9] = 2;
-  return Buffer.concat([Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]), bloc('IHDR', ihdr), bloc('IDAT', deflateSync(brut, { level: 9 })), bloc('IEND', Buffer.alloc(0))]);
-}
 const a = (p, c) => p.glyphes.has(c) || p.composes.has(c);
 const manque = (p, t) => { const L = [...t].filter((c) => c.trim()); return L.filter((c) => !a(p, c)).length / Math.max(1, L.length); };
 function capDe(p) { for (const c of 'HIE0') if (a(p, c)) { const r = grille(p, c), ys = r.map((l, y) => (l.includes('#') ? y : -1)).filter((y) => y >= 0); if (ys.length) return ys[ys.length - 1] - ys[0] + 1; } return p.meta['cap-height'] || Math.round(hauteur(p) * 0.6); }

@@ -66,6 +66,7 @@ block of `#` and `.`. The [command line](https://github.com/TristanUlrich/hashfo
 builds the same files:
 
 ```sh
+npx hashfont get cozette                                       # the font and its license, in ./fonts/cozette
 npx hashfont build fonts/spleen-8x16/spleen-8x16.txt -o dist   # .ttf .woff2 .bdf .yaff .css .fnt .h
 npx hashfont render fonts/jersey-10/jersey-10.txt "GAME OVER" -o title.png
 ```
